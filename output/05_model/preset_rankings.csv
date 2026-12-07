@@ -1,0 +1,51 @@
+preset,rank,site_id,score,site_name,short_name
+Mass awareness,1,31,91.1,Footbridge Near Soi Rang Nam On Phayathai Road,Soi Rang Nam On Phayathai Road
+Mass awareness,2,80,86.5,Traffic Lights Near Soi Rajavithi 6 On Rajavithi Road,Soi Rajavithi 6 On Rajavithi Road
+Mass awareness,3,41,86.3,In Front Of Bangkokbank Worachak Branch On Worachak Road,Bangkokbank Worachak Branch On Woracha
+Mass awareness,4,75,85.4,Surasak Intersection,Surasak Intersection
+Mass awareness,5,74,84.1,Silom-Naradhiwas Intersection,Silom-Naradhiwas Intersection
+Mass awareness,6,28,82.9,Footbridge Near Soi Phetchaburi 27 On Phetchaburi Road,Soi Phetchaburi 27 On Phetchaburi Road
+Mass awareness,7,56,82.4,Near The Police Box On Thiam Ruam Mit Road,The Police Box On Thiam Ruam Mit Road
+Mass awareness,8,29,81.2,Footbridge Near Soi Phetchaburi 38 On Phetchaburi Road,Soi Phetchaburi 38 On Phetchaburi Road
+Mass awareness,9,22,81.1,Footbridge Near Entrance To Soi Convent On South Sathorn Road,Entrance To Soi Convent On South Satho
+Mass awareness,10,63,79.3,Pra Tu Num Intersection,Pra Tu Num Intersection
+Fashion & beauty,1,75,90.3,Surasak Intersection,Surasak Intersection
+Fashion & beauty,2,74,87.2,Silom-Naradhiwas Intersection,Silom-Naradhiwas Intersection
+Fashion & beauty,3,61,84.7,Pathum Wan Intersection,Pathum Wan Intersection
+Fashion & beauty,4,31,83.7,Footbridge Near Soi Rang Nam On Phayathai Road,Soi Rang Nam On Phayathai Road
+Fashion & beauty,5,63,83.5,Pra Tu Num Intersection,Pra Tu Num Intersection
+Fashion & beauty,6,35,81.8,Footbridge Near Soi Ratchaprarop 3 On Ratchaprarop Road,Soi Ratchaprarop 3 On Ratchaprarop Roa
+Fashion & beauty,7,22,80.7,Footbridge Near Entrance To Soi Convent On South Sathorn Road,Entrance To Soi Convent On South Satho
+Fashion & beauty,8,41,79.1,In Front Of Bangkokbank Worachak Branch On Worachak Road,Bangkokbank Worachak Branch On Woracha
+Fashion & beauty,9,28,78.7,Footbridge Near Soi Phetchaburi 27 On Phetchaburi Road,Soi Phetchaburi 27 On Phetchaburi Road
+Fashion & beauty,10,80,77.8,Traffic Lights Near Soi Rajavithi 6 On Rajavithi Road,Soi Rajavithi 6 On Rajavithi Road
+Food & beverage,1,75,91.0,Surasak Intersection,Surasak Intersection
+Food & beverage,2,74,85.3,Silom-Naradhiwas Intersection,Silom-Naradhiwas Intersection
+Food & beverage,3,61,81.5,Pathum Wan Intersection,Pathum Wan Intersection
+Food & beverage,4,22,81.2,Footbridge Near Entrance To Soi Convent On South Sathorn Road,Entrance To Soi Convent On South Satho
+Food & beverage,5,31,81.0,Footbridge Near Soi Rang Nam On Phayathai Road,Soi Rang Nam On Phayathai Road
+Food & beverage,6,41,80.6,In Front Of Bangkokbank Worachak Branch On Worachak Road,Bangkokbank Worachak Branch On Woracha
+Food & beverage,7,63,80.4,Pra Tu Num Intersection,Pra Tu Num Intersection
+Food & beverage,8,80,78.0,Traffic Lights Near Soi Rajavithi 6 On Rajavithi Road,Soi Rajavithi 6 On Rajavithi Road
+Food & beverage,9,35,76.5,Footbridge Near Soi Ratchaprarop 3 On Ratchaprarop Road,Soi Ratchaprarop 3 On Ratchaprarop Roa
+Food & beverage,10,28,75.7,Footbridge Near Soi Phetchaburi 27 On Phetchaburi Road,Soi Phetchaburi 27 On Phetchaburi Road
+Business / B2B,1,75,89.4,Surasak Intersection,Surasak Intersection
+Business / B2B,2,74,83.4,Silom-Naradhiwas Intersection,Silom-Naradhiwas Intersection
+Business / B2B,3,22,80.8,Footbridge Near Entrance To Soi Convent On South Sathorn Road,Entrance To Soi Convent On South Satho
+Business / B2B,4,31,80.7,Footbridge Near Soi Rang Nam On Phayathai Road,Soi Rang Nam On Phayathai Road
+Business / B2B,5,41,79.5,In Front Of Bangkokbank Worachak Branch On Worachak Road,Bangkokbank Worachak Branch On Woracha
+Business / B2B,6,61,78.5,Pathum Wan Intersection,Pathum Wan Intersection
+Business / B2B,7,80,76.3,Traffic Lights Near Soi Rajavithi 6 On Rajavithi Road,Soi Rajavithi 6 On Rajavithi Road
+Business / B2B,8,29,75.6,Footbridge Near Soi Phetchaburi 38 On Phetchaburi Road,Soi Phetchaburi 38 On Phetchaburi Road
+Business / B2B,9,63,75.1,Pra Tu Num Intersection,Pra Tu Num Intersection
+Business / B2B,10,72,74.1,Sao Chingcha Intersection,Sao Chingcha Intersection
+Automotive,1,56,88.5,Near The Police Box On Thiam Ruam Mit Road,The Police Box On Thiam Ruam Mit Road
+Automotive,2,22,86.3,Footbridge Near Entrance To Soi Convent On South Sathorn Road,Entrance To Soi Convent On South Satho
+Automotive,3,24,80.7,Footbridge Near Samsenwittayalai School On Rama 6 Road,Samsenwittayalai School On Rama 6 Road
+Automotive,4,13,77.7,Footbridge In Front Of Horwang School On Phahon Yothin Road,Horwang School On Phahon Yothin Road
+Automotive,5,67,77.7,Ratchada-Ratchaphruek Intersection,Ratchada-Ratchaphruek Intersection
+Automotive,6,9,77.1,Chit Lom Intersection,Chit Lom Intersection
+Automotive,7,75,75.4,Surasak Intersection,Surasak Intersection
+Automotive,8,45,74.4,Jor Por Ror Intersection,Jor Por Ror Intersection
+Automotive,9,54,74.2,Near The Police Box On Mahai Sawan Road (Inbound),The Police Box On Mahai Sawan Road (In
+Automotive,10,29,71.8,Footbridge Near Soi Phetchaburi 38 On Phetchaburi Road,Soi Phetchaburi 38 On Phetchaburi Road

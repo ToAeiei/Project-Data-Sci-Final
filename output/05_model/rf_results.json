@@ -1,0 +1,22 @@
+{
+ "cv": "GroupKFold(5) by camera",
+ "n_rows": 10129,
+ "n_cameras": 95,
+ "rf_r2": 0.3770016235697794,
+ "rf_mae": 0.2440277685020058,
+ "baseline_r2": 0.36064499124989224,
+ "baseline_mae": 0.24253621232470282,
+ "random_state": 42,
+ "default_weights": {
+  "traffic": 0.4,
+  "commercial": 0.3,
+  "people": 0.2,
+  "transit": 0.1
+ },
+ "n_weight_sims": 1000,
+ "n_clusters": 4,
+ "versions": {
+  "pandas": "3.0.5",
+  "sklearn": "1.9.0"
+ }
+}
