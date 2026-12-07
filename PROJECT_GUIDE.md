@@ -1,13 +1,10 @@
-# Project Guide: everything a teammate needs to know
+# Bangkok Smart Billboard Intelligence | Project guide
 
-> **Read this first.** It explains what we are building, what is already done, every important decision (and *why*), what every file and column means, the results so far, and what is left before the deadline.
-> The short public summary is in [`README.md`](README.md).
->
 > Last updated: **Mon 7 Dec 2026** · Deadline: **Thu 10 Dec 2026** (MyCourseVille)
 
 ---
 
-## 1. The assignment in one minute
+## 1. Assignment
 
 **Course:** 2190513 Data Science (ICE), 2026/1, *Bangkok CCTV Image Analysis* (20% of the grade).
 
@@ -169,7 +166,7 @@ Data Sci project/
 | **Ran on Colab T4 GPU** | On the Mac GPU (MPS) YOLO took ~9 s/image and the NMS step timed out → **lost detections**. CPU was too slow. Colab T4: ~1 hour for everything. |
 | **Saved raw boxes at conf ≥ 0.08** (+ max 100 boxes/image) | Lets us change counting thresholds later without re-running YOLO. 0.08 (not 0.05) + `max_det` keeps the NMS step fast and stable. |
 | **Per-class thresholds**: car 0.25, bus/truck 0.30, motorcycle 0.10, person 0.15 | Pretrained YOLO gives low confidence to the tiny, rear-facing Bangkok motorbikes, so they need a lower threshold. |
-| **`two_wheeler_or_person`** = overlapping motorcycle + person boxes merged into one | YOLO often detects the **rider as "person"** and misses the bike. Merging counts each motorbike once. Side effect: pedestrians on the footpath are counted too (honest name for the column). |
+| **`two_wheeler_or_person`** = overlapping motorcycle + person boxes merged into one | YOLO often detects the **rider as "person"** and misses the bike. Merging counts each motorbike once. Pedestrians on the footpath can also enter this count. |
 | Duplicates removed by **MD5 + same camera + same time** | 16 images were uploaded twice (`... (a2fb6251).jpg`). A repeated MD5 at a *later* time means a frozen camera instead (none found). |
 | Frame flags: `is_blank` (contrast < 8 or unreadable), `is_dark` (brightness < 50) | 0.8% of frames are invalid; result: 99.2% usable. |
 | **Camera names fixed**: 4 cameras named "connect BMAcctv", 1 with a "17/5000" Google-Translate artifact | Dirty data in the course file. |
@@ -246,7 +243,7 @@ All randomness: `RANDOM_STATE = 42`.
 
 ---
 
-## 7. Results so far (use these in the slides)
+## 7. Results
 
 The [EDA findings](output/04_eda/findings.md) report measured hourly peaks, matched rain comparisons, site traffic levels and vehicle mix. The [model summary](output/05_model/model_summary.md) reports the highest-scoring location, sensitivity to weights, cluster sizes and held-out-site results. Use the updated figures alongside those files for slides.
 
@@ -297,7 +294,7 @@ The [EDA findings](output/04_eda/findings.md) report measured hourly peaks, matc
 
 ---
 
-## 9. Limitations (put these on a slide; examiners like honesty)
+## 9. Limitations
 * **One week** of data (25–31 Aug 2026); each weekday is a single day.
 * Images only **06:00–21:00**, ~every 10 min.
 * Counts are **vehicles in view**, which depends on the camera angle; not true traffic flow.

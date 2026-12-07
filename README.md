@@ -2,12 +2,11 @@
 
 **2190513 Data Science (ICE), 2026/1 · Bangkok CCTV Image Analysis project**
 
-Where should an advertiser put a billboard in Bangkok, when should a digital billboard show the ad, and which kind of campaign fits each place?
-We turn ~61,000 raw CCTV images from 100 BMA traffic cameras into vehicle counts with YOLO, combine them with three external data sources, and produce a **Billboard Potential Score**, site types and best time slots, presented in a dashboard.
+Some Bangkok intersections are busy in the morning. Others see more traffic at lunch or in the evening. This project uses a week of CCTV observations to shortlist locations and time slots for a digital billboard campaign.
 
-> 📘 **Teammates: start with [`PROJECT_GUIDE.md`](PROJECT_GUIDE.md).** It covers the full context, every decision and why, a data dictionary, results, limitations and the to-do checklist.
+The analysis starts with about 61,000 images from 100 Bangkok traffic cameras. YOLO counts the vehicles in view. Nearby shops, offices and rail stations help distinguish sites with similar traffic levels. The score estimates potential exposure. The dataset does not tell us whether a billboard exists at a site, how many people would see it or what an ad would cost.
 
-> The score measures **potential exposure** (vehicles in view + what is around the site), not real impressions or ROI: we have no billboard positions, prices or passenger counts.
+The [project guide](PROJECT_GUIDE.md) covers the data, notebooks and remaining dashboard work.
 
 ## Pipeline
 
