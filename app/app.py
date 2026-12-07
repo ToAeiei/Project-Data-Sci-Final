@@ -121,7 +121,7 @@ def planner():
     st.dataframe(table, hide_index=True, column_config={"Score": st.column_config.NumberColumn(format="%.1f")})
     st.download_button("Download shortlist", table.round({"Score": 1}).to_csv(index=False),
                        "billboard_shortlist.csv", "text/csv")
-    st.caption("Commercial activity uses nearby shops, restaurants and malls. The people factor uses nearby offices, schools and hospitals as a proxy for activity.")
+    st.caption("Commercial activity uses nearby shops, restaurants and malls. The people factor uses nearby offices, schools, hospitals and hotels as a proxy for activity.")
 
 
 def insights():
