@@ -2,12 +2,11 @@
 
 **2190513 Data Science (ICE), 2026/1 · Bangkok CCTV Image Analysis project**
 
-Where should an advertiser put a billboard in Bangkok, when should a digital billboard show the ad, and which kind of campaign fits each place?
-We turn ~61,000 raw CCTV images from 100 BMA traffic cameras into vehicle counts with YOLO, combine them with three external data sources, and produce a **Billboard Potential Score**, site types and best time slots, presented in a dashboard.
+Some Bangkok intersections are busy in the morning. Others see more traffic at lunch or in the evening. This project uses a week of CCTV observations to shortlist locations and time slots for a digital billboard campaign.
 
-> 📘 **Teammates: start with [`PROJECT_GUIDE.md`](PROJECT_GUIDE.md).** It covers the full context, every decision and why, a data dictionary, results, limitations and the to-do checklist.
+The analysis starts with about 61,000 images from 100 Bangkok traffic cameras. YOLO counts the vehicles in view. Nearby shops, offices and rail stations help distinguish sites with similar traffic levels. The score estimates potential exposure. The dataset does not tell us whether a billboard exists at a site, how many people would see it or what an ad would cost.
 
-> The score measures **potential exposure** (vehicles in view + what is around the site), not real impressions or ROI: we have no billboard positions, prices or passenger counts.
+The [project guide](PROJECT_GUIDE.md) covers the data, notebooks and remaining dashboard work.
 
 ## Pipeline
 
@@ -16,7 +15,7 @@ We turn ~61,000 raw CCTV images from 100 BMA traffic cameras into vehicle counts
 | 1 | `01_yolo_vehicle_counting.ipynb` | YOLO11l counts cars, buses, trucks and two-wheelers in every image; cleaning (duplicates, frozen/blank/dark frames, camera names) | `output/01_counts/counts_clean.csv` |
 | 2 | `02_external_data.ipynb` | Collects 3 external sources (see below) | `output/02_external/` |
 | 3 | `03_integration_features.ipynb` | Joins everything; camera × hour table, traffic index, camera and site features | `output/03_features/` |
-| 4 | `04_eda_insights.ipynb` | 6 questions → 6 charts → written findings | `output/04_eda/findings.md` |
+| 4 | `04_eda_insights.ipynb` | 8 charts, including site traffic and vehicle mix, with computed findings | `output/04_eda/findings.md` |
 | 5 | `05_modeling.ipynb` | Potential Score + sensitivity analysis, campaign presets, K-Means site types, Random Forest, best hours | `output/05_model/recommendations.csv` |
 
 ```
@@ -44,7 +43,7 @@ Raw API/HTML responses are cached in `output/02_external/raw/`, so the exact res
 ## Key ideas
 
 * **Level vs shape.** Each camera sees the road from a different angle, so raw counts are not comparable between cameras. Time patterns use the **traffic index** (count ÷ the camera's own median); location comparisons use the traffic level only for cameras with a usable view.
-* **Camera review.** All 100 views were checked visually (`output/01_counts/review/`); 5 cameras whose view is too far or hazy for YOLO are excluded from location rankings.
+* **Camera review.** All 100 views were checked visually (`output/01_counts/review/`); 5 cameras whose view is too far or hazy for YOLO are excluded from traffic profiles, models and rankings.
 * **Robust ranking.** The default weights (traffic 40 / commercial 30 / people 20 / transit 10) are tested against 1,000 random weight sets.
 
 ## How to run
@@ -53,6 +52,8 @@ Raw API/HTML responses are cached in `output/02_external/raw/`, so the exact res
 pip install -r requirements.txt
 ```
 Run the notebooks in order (1 → 5) from this folder in VS Code / Jupyter, or in Google Colab (paths are set in each notebook's first cells).
+With the committed Step 1 and 2 datasets, run notebooks 03, 04 and 05 directly to rebuild the analysis offline. The Random Forest holds out entire sites in five folds.
+
 Step 1 needs a GPU (Colab T4: ~1 hour for all images); steps 2–5 run on a laptop in minutes.
 All random steps use `RANDOM_STATE = 42`, so results are reproducible.
 
@@ -64,4 +65,4 @@ All random steps use `RANDOM_STATE = 42`, so results are reproducible.
 
 ## Use of generative AI
 
-Claude (Anthropic) was used to help write and debug the notebooks, review the camera views and draft documentation. All results were run and checked by the team.
+Claude (Anthropic) was used to help write and debug the notebooks, review the camera views and draft documentation. OpenAI Codex revised and reran Steps 3–5 using the saved inputs, then checked the generated tables, metrics and figures.
