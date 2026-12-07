@@ -1,8 +1,10 @@
 ultralytics
-pandas
+pandas>=2.2
 pyarrow
 opencv-python
 matplotlib
 ipykernel
 requests
 beautifulsoup4
+scikit-learn>=1.2
+scipy

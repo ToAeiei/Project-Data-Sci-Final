@@ -54,8 +54,8 @@ We were given ~61,000 raw images from **100 BMA traffic cameras** (one week, 25�
 | 1. YOLO counting + cleaning | `01_yolo_vehicle_counting.ipynb` | ✅ done (ran on Colab T4, outputs saved in the notebook) | done |
 | 2. External data (3 sources) | `02_external_data.ipynb` | ✅ done | done |
 | 3. Integration + features | `03_integration_features.ipynb` | ✅ done | done |
-| 4. EDA + findings | `04_eda_insights.ipynb` | ✅ built & tested | run once more locally before submitting |
-| 5. Modeling + recommendations | `05_modeling.ipynb` | ✅ built & tested | run once more locally before submitting |
+| 4. EDA + findings | `04_eda_insights.ipynb` | ✅ rerun from saved inputs | outputs verified |
+| 5. Modeling + recommendations | `05_modeling.ipynb` | ✅ rerun from saved inputs | outputs verified |
 | 6. Streamlit dashboard | `app/` | ⏳ **to do (Tue 8 Dec)** | |
 | 7. Slides (PDF) | | ⏳ to do (Tue–Wed) | |
 | 8. 15-min video + YouTube | | ⏳ to do (Wed 9 Dec) | |
@@ -80,7 +80,7 @@ We were given ~61,000 raw images from **100 BMA traffic cameras** (one week, 25�
                           │
              ┌────────────┴────────────┐
              ▼                         ▼
-   4. EDA (6 charts,          5. Score + sensitivity, presets,
+   4. EDA (8 charts,          5. Score + sensitivity, presets,
       findings.md)               K-Means, Random Forest, best hours
              └────────────┬────────────┘
                           ▼
@@ -128,14 +128,14 @@ Data Sci project/
     │   ├── external_overview.png      map of cameras/shops/stations + rain heatmap
     │   └── raw/                       cached raw API/HTML responses → exact results reproducible offline
     ├── 03_features/
-    │   ├── hourly_features.csv        camera × date × hour (10,659 rows): main analysis table
+    │   ├── hourly_features.csv        camera × date × hour (9,699 eligible rows): main analysis table
     │   ├── camera_features.csv        1 row per camera (100)
     │   ├── site_features.csv          1 row per site (85)
     │   ├── site_hourly_profile.csv    site × weekday/weekend × hour
     │   └── overview.png
     ├── 04_eda/
     │   ├── findings.md                the written insights (auto-generated from data)
-    │   └── figures/01..06_*.png       the 6 EDA charts (use in slides)
+    │   └── figures/01..08_*.png       the 8 EDA charts (use in slides)
     └── 05_model/
         ├── scores.csv                 Potential Score + factor scores + robustness per site
         ├── preset_rankings.csv        top 10 sites for each campaign preset
@@ -180,7 +180,7 @@ Data Sci project/
 
 | Flag | Cameras | Meaning | Effect |
 |---|---|---|---|
-| `poor` | 1815, 1188, 939, 572, 170 | view too far/small/hazy, YOLO misses most vehicles | **excluded** from location rankings & level comparisons |
+| `poor` | 1815, 1188, 939, 572, 170 | view too far/small/hazy, YOLO misses most vehicles | **excluded** from all traffic estimates, EDA, ranking, clustering and time recommendations |
 | `partial` | 206, 529, 915, 938, 1408 | far lanes undercounted | kept, noted |
 | `pedestrian_heavy` | 603, 1361, 412 | walkers counted as two-wheeler/person | kept, noted |
 
@@ -211,13 +211,13 @@ The most important idea of the project, **level vs shape**:
 * **Level** → `traffic_level` = mean vehicles in view. Biased by the view. Used for *where*, only for cameras with a usable view.
 
 Other decisions:
-* Images aggregated to **camera × date × hour** (≈6 images/hour); hours with < 3 images flagged `low_coverage`.
+* Images aggregated to **camera × date × hour** (≈6 images/hour); hours with < 3 valid images excluded before computing camera medians. The camera inventory records each exclusion count. Of 10,659 observed hours, 450 failed coverage and a further 510 came from poor views.
 * Camera **1589 has no English name** in the course file (Thai แยกแม้นศรี) → named "Maen Si Intersection" and given its own site. Final: **100 cameras → 85 sites**. A check makes sure no camera is ever silently dropped.
-* Site features: traffic level = mean over the site's *usable* cameras; shape and mix = mean over all its cameras.
-* No randomness → identical results on any computer (verified: the Mac run matched the cloud run exactly).
+* Site features: level, shape and mix use eligible observations. Poor-only sites retain metadata and have no traffic estimates. Weather joins use camera and local datetime. Missing precipitation has unknown rain status and drops out of rain comparisons.
+* Step 3 uses deterministic aggregations.
 
 ### Step 4: EDA (`04_eda_insights.ipynb`)
-Six questions → six charts (`output/04_eda/figures/`) → findings written automatically from the numbers (`findings.md`). Poor-view cameras are excluded. Rain is tested fairly: each rainy hour vs dry hours at the **same camera, same hour, same day type**, daylight only, with a Wilcoxon test.
+Eight charts cover hourly and daily profiles, peaks, rain, POIs, weekend ratios, a traffic-level map and vehicle mix by site. The notebook derives findings from the data. Each daylight rainy camera-hour is compared with dry hours at the same camera, clock hour and day type. Repeated sites and weather cells limit inference.
 
 ### Step 5: Modeling (`05_modeling.ipynb`)
 
@@ -236,40 +236,19 @@ Score = 100 × weighted sum.
 
 **C. Campaign presets.** Different weight sets per campaign: Mass awareness, Fashion & beauty, Food & beverage, Business/B2B, Automotive (adds car share).
 
-**D. K-Means site types.** 9 standardised features: morning/midday/evening peak, weekend ratio, car share, two-wheeler share, commercial, offices, station closeness. k = 2…7 tested; silhouette is low for all k (≈0.15–0.19, normal for real city data); **k = 4** chosen because it separates a distinct weekday office corridor group. Cluster names are assigned from the data (e.g. lowest weekend ratio → "Weekday office corridor").
+**D. K-Means site types.** 9 standardised features: morning/midday/evening peak, weekend ratio, car share, two-wheeler share, commercial, offices, station closeness. The highest silhouette over k = 3–6 selects the fit. Names describe the two largest standardised centroid differences from different feature families. See `cluster_selection.csv` and `cluster_profiles.csv`.
 
-**E. Random Forest.** Target: `traffic_index` per camera-hour. Features: only things known *without* a camera (time, weather, POIs, stations); the cluster label is **not** used (leakage). **GroupKFold by camera (5 folds)**: always tested on cameras it has never seen. Baseline: average hourly pattern. Importance: permutation importance on the held-out cameras.
+**E. Random Forest.** Target: `traffic_index` per camera-hour. Features: only things known *without* a camera (time, weather, POIs, stations); the cluster label is **not** used (leakage). **GroupKFold by site_id (5 folds)** holds co-located cameras together. The baseline uses training-fold hour/day-type means. Weather imputation is fitted on the training fold. `rf_oof_predictions.csv` records each held-out prediction and site fold. Importance is measured on held-out sites.
 
 **F. Best hours.** Top-3 hours per site, weekday and weekend, 06:00–18:59 only (YOLO undercounts after dark).
 
-All randomness: `RANDOM_STATE = 42` (ran twice → byte-identical results).
+All randomness: `RANDOM_STATE = 42`.
 
 ---
 
 ## 7. Results so far (use these in the slides)
 
-### EDA findings (`output/04_eda/findings.md`)
-1. **Two weekday rush hours:** 1.24× normal at 07–09, 1.26× at 16–18; busiest single hour **17:00 (1.38×)**.
-2. **Weekends 24% quieter**, one gentle peak around 12:00; weekend 07:00 is only 0.66× normal.
-3. **Wednesday busiest (1.13×), Sunday quietest (0.79×)** (one week only, so one day each).
-4. **Peak time depends on the road:** 37 cameras peak at 07–09 (inbound), 34 at 16–18 (outbound), so choose time slots **per billboard**, not city-wide.
-5. **Rain barely changes traffic** (−2.9%, significant but small). A naive comparison suggests fewer motorbikes in rain (28% → 25%), but at the same camera and hour there is **no change** (25.6% vs 25.6%, p = 0.98). The naive drop is **confounding**. *Great slide: shows careful analysis.*
-6. **Busy roads ≠ shopping streets** (Spearman ρ = 0.15). Bang Lamphu and Sao Chingcha have the most shops but modest vehicle counts (walking-scale old town). This is *why* the score combines traffic with location data.
-7. **Business corridors empty at weekends** (Narathiwas Soi 20 keeps 20% of weekday traffic), old-town spots stay busy (Sao Chingcha 114%).
-
-### Model results (`output/05_model/model_summary.md`)
-* **Top sites (default weights):** 1 Surasak Intersection (score 89.4), 2 Silom-Naradhiwas, 3 Soi Rang Nam (Phayathai), 4 Worachak (Bangkok Bank), 5 Soi Rajavithi 6. Prime Silom/Sathorn/Siam/Pratunam areas come out on top **without any billboard price data**, a good sanity check.
-* **Robust picks** (top 10 under ≥70% of weight sets): Surasak, Silom-Naradhiwas, Soi Rang Nam, Worachak, South Sathorn (Soi Convent), Pratunam, Ratchaprarop 3, Pathum Wan.
-* **Site types:** 41 Car commuter arterials · 22 Commercial & transit hubs · 13 Motorbike-heavy local roads · 5 Weekday office corridors.
-
-| Site type | Profile | Campaign fit |
-|---|---|---|
-| Weekday office corridor | evening peak 2.4×, weekend at 40% | B2B, finance, careers, weekday-only |
-| Commercial & transit hub | most shops, near rail, flat all-day traffic | fashion, beauty, food & drink, entertainment |
-| Motorbike-heavy local road | 45% two-wheelers | mass-market goods, telecom, delivery apps |
-| Car commuter arterial | 68% cars | automotive, insurance, property, radio/streaming |
-
-* **Random Forest:** R² **0.38** on unseen cameras vs **0.36** for the simple hourly pattern. **Time of day dominates**; shops/stations/weather add little. **Message:** a location's traffic rhythm *can't be predicted from a map*; it has to be **measured**, and that is the value of CCTV data. (Present this honestly; it is a finding, not a failure.)
+The [EDA findings](output/04_eda/findings.md) report measured hourly peaks, matched rain comparisons, site traffic levels and vehicle mix. The [model summary](output/05_model/model_summary.md) reports the highest-scoring location, sensitivity to weights, cluster sizes and held-out-site results. Use the updated figures alongside those files for slides.
 
 ---
 
@@ -290,7 +269,7 @@ All randomness: `RANDOM_STATE = 42` (ran twice → byte-identical results).
 | Column | Meaning |
 |---|---|
 | `total_vehicles` … | mean counts in that hour |
-| `n_images`, `low_coverage` | images in the hour; < 3 = low coverage |
+| `n_images`, `low_coverage` | valid images in the retained hour (at least 3) |
 | `traffic_index` | hour ÷ camera median (**shape**, comparable across cameras) |
 | `car_share`, `two_wheeler_share`, `heavy_share` | vehicle mix |
 | `precip_mm`, `is_raining` (≥1 mm/h), `rain_level` | weather |
@@ -305,7 +284,7 @@ All randomness: `RANDOM_STATE = 42` (ran twice → byte-identical results).
 | `am_peak_index`, `pm_peak_index` | weekday 07–09 / 16–18 |
 | `weekend_ratio` | weekend ÷ weekday traffic |
 | `n_cameras`, `camera_ids` | cameras merged into the site |
-| `view_quality` | good / partial / poor |
+| `view_quality` | review labels for eligible cameras, or poor for a poor-only site. camera_flags retains all labels |
 
 **`recommendations.csv`** (final answer, 1 row = usable site)
 | Column | Meaning |
@@ -350,7 +329,7 @@ Claude (Anthropic) was used to:
 * do a first-pass visual review of the 100 camera views (**to be confirmed by the team**),
 * draft the README and this guide.
 
-All notebooks were **run by the team**, and results were checked against the data. Keep this section in the slides/report.
+OpenAI Codex revised and executed Steps 3–5 against the saved inputs and verified the generated outputs. Keep this section in the slides/report.
 
 ---
 
@@ -358,7 +337,7 @@ All notebooks were **run by the team**, and results were checked against the dat
 
 **Tue 8 Dec**
 - [ ] Everyone: flip through `output/01_counts/review/review_sheet_1..4.jpg` and agree with the camera flags
-- [ ] Run `04_eda_insights.ipynb` and `05_modeling.ipynb` locally, commit outputs
+- [x] Rerun Steps 3–5 from the saved datasets and verify outputs
 - [ ] Streamlit dashboard (`app/`): map, campaign planner (preset / weight sliders → top 5), site detail (hourly profile, vehicle mix, best hours), insights page
 - [ ] Start slides
 
@@ -386,6 +365,6 @@ All notebooks were **run by the team**, and results were checked against the dat
 
 **Why percentiles instead of min-max for the score?** Outliers (Bang Lamphu: 270 shops) would squash everyone else to near 0 under min-max.
 
-**Why GroupKFold by camera?** Hours from the same camera are very similar. A normal random split would leak them between train and test and give an over-optimistic score. Grouping tests on truly new locations.
+**Why GroupKFold by site?** Multiple cameras can observe the same location. Grouping by site keeps them together and evaluates relative traffic on held-out sites during the observed week.
 
 **Will I get the same numbers?** Yes: no randomness in steps 1–4 (except the 12 QA sample images, seeded), and seed 42 in step 5. Raw web data is cached. Tiny YOLO differences (±1 vehicle in rare frames) are possible only on different GPUs.
