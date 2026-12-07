@@ -16,7 +16,7 @@ We were given ~61,000 raw images from **100 BMA traffic cameras** (one week, 25�
 |---|---|---|
 | 1. Data Engineering | cleaning + preparation (scraping does **not** count here) | Steps 1 and 3 |
 | 2. Data Science | analytical methods for patterns / insights | Steps 4 and 5 |
-| 3. Visualization | Streamlit or a BI dashboard | Step 6 (dashboard), **to do** |
+| 3. Visualization | Streamlit or a BI dashboard | Step 7, [Streamlit dashboard](app/app.py) |
 | 4. Insights | the outcome of the analysis | `findings.md`, `model_summary.md`, recommendations |
 | **Required extra task** | data from **≥3 additional sources** via scraping/APIs | Step 2: OpenStreetMap, Open-Meteo, Wikipedia |
 
@@ -53,10 +53,11 @@ We were given ~61,000 raw images from **100 BMA traffic cameras** (one week, 25�
 | 3. Integration + features | `03_integration_features.ipynb` | ✅ done | done |
 | 4. EDA + findings | `04_eda_insights.ipynb` | ✅ rerun from saved inputs | outputs verified |
 | 5. Modeling + recommendations | `05_modeling.ipynb` | ✅ rerun from saved inputs | outputs verified |
-| 6. Streamlit dashboard | `app/` | ⏳ **to do (Tue 8 Dec)** | |
-| 7. Slides (PDF) | | ⏳ to do (Tue–Wed) | |
+| 6. Campaign recommendations | `06_recommendations.py` | Five ranked sites for each campaign, with hours | [CSV](app/data/campaign_shortlist.csv) |
+| 7. Streamlit dashboard | `app/app.py` | Map, planner, site detail and insights | [Run locally](README.md#run-the-campaign-planner) |
+| 8. Slides (PDF) | | ⏳ to do (Tue–Wed) | |
 | 8. 15-min video + YouTube | | ⏳ to do (Wed 9 Dec) | |
-| 9. Drive folder + MCV + Discord | | ⏳ to do (Thu 10 Dec) | |
+| 8. Drive folder + MCV + Discord | | ⏳ to do (Thu 10 Dec) | |
 
 ---
 
@@ -81,7 +82,7 @@ We were given ~61,000 raw images from **100 BMA traffic cameras** (one week, 25�
       findings.md)               K-Means, Random Forest, best hours
              └────────────┬────────────┘
                           ▼
-                 6. Streamlit dashboard  ──►  insights for the client
+                 6. Campaign shortlist  ──►  7. Streamlit dashboard
 ```
 
 Each step only reads the **output files** of the previous steps, so you can re-run any later step without re-running YOLO.
@@ -326,7 +327,7 @@ Claude (Anthropic) was used to:
 * do a first-pass visual review of the 100 camera views (**to be confirmed by the team**),
 * draft the README and this guide.
 
-OpenAI Codex revised and executed Steps 3–5 against the saved inputs and verified the generated outputs. Keep this section in the slides/report.
+OpenAI Codex revised and executed Steps 3–5 against the saved inputs and verified the generated outputs. It also built and tested the Step 6 shortlist and the Step 7 dashboard. Keep this section in the slides/report.
 
 ---
 
@@ -335,7 +336,8 @@ OpenAI Codex revised and executed Steps 3–5 against the saved inputs and verif
 **Tue 8 Dec**
 - [ ] Everyone: flip through `output/01_counts/review/review_sheet_1..4.jpg` and agree with the camera flags
 - [x] Rerun Steps 3–5 from the saved datasets and verify outputs
-- [ ] Streamlit dashboard (`app/`): map, campaign planner (preset / weight sliders → top 5), site detail (hourly profile, vehicle mix, best hours), insights page
+- [x] Create campaign shortlists with the three highest-index weekday and weekend hours
+- [x] Streamlit dashboard (`app/`): map, campaign planner (preset / weight sliders → top 5), site detail (hourly profile, vehicle mix, best hours), insights page
 - [ ] Start slides
 
 **Wed 9 Dec**

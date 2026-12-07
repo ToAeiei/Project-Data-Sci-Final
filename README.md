@@ -6,21 +6,23 @@ Some Bangkok intersections are busy in the morning. Others see more traffic at l
 
 The analysis starts with about 61,000 images from 100 Bangkok traffic cameras. YOLO counts the vehicles in view. Nearby shops, offices and rail stations help distinguish sites with similar traffic levels. The score estimates potential exposure. The dataset does not tell us whether a billboard exists at a site, how many people would see it or what an ad would cost.
 
-The [project guide](PROJECT_GUIDE.md) covers the data, notebooks and remaining dashboard work.
+The [project guide](PROJECT_GUIDE.md) covers the data, notebooks and dashboard.
 
 ## Pipeline
 
-| Step | Notebook | What it does | Main output |
+| Step | Entry point | What it does | Main output |
 |---|---|---|---|
 | 1 | `01_yolo_vehicle_counting.ipynb` | YOLO11l counts cars, buses, trucks and two-wheelers in every image; cleaning (duplicates, frozen/blank/dark frames, camera names) | `output/01_counts/counts_clean.csv` |
 | 2 | `02_external_data.ipynb` | Collects 3 external sources (see below) | `output/02_external/` |
 | 3 | `03_integration_features.ipynb` | Joins everything; camera × hour table, traffic index, camera and site features | `output/03_features/` |
 | 4 | `04_eda_insights.ipynb` | 8 charts, including site traffic and vehicle mix, with computed findings | `output/04_eda/findings.md` |
 | 5 | `05_modeling.ipynb` | Potential Score + sensitivity analysis, campaign presets, K-Means site types, Random Forest, best hours | `output/05_model/recommendations.csv` |
+| 6 | `06_recommendations.py` | Combines the top five sites per campaign with weekday and weekend hours | [Campaign shortlist](app/data/campaign_shortlist.csv) |
+| 7 | [Streamlit dashboard](app/app.py) | Site map, campaign planner, site detail and insights | Interactive app |
 
 ```
 CCTV images ─► [1] YOLO + cleaning ─┐
-OpenStreetMap ─┐                     ├─► [3] integration ─► [4] EDA ─► [5] models ─► dashboard
+OpenStreetMap ─┐                     ├─► [3] integration ─► [4] EDA ─► [5] models ─► [6] recommendations ─► [7] dashboard
 Open-Meteo ────┼─► [2] external data ┘
 Wikipedia ─────┘
 ```
@@ -57,6 +59,18 @@ With the committed Step 1 and 2 datasets, run notebooks 03, 04 and 05 directly t
 Step 1 needs a GPU (Colab T4: ~1 hour for all images); steps 2–5 run on a laptop in minutes.
 All random steps use `RANDOM_STATE = 42`, so results are reproducible.
 
+## Run the campaign planner
+
+From the repository root on Python 3.11 or newer:
+
+```bash
+python -m pip install -r app/requirements.txt
+python 06_recommendations.py
+python -m streamlit run app/app.py
+```
+
+The shortlist is already committed, so the dashboard can also start directly. Select a circle on the map or search the Site detail view for an intersection. The Campaign planner exports five sites and their best hours for the selected weights.
+
 ## Limitations
 
 * One week of data; images only 06:00–21:00.
@@ -65,4 +79,4 @@ All random steps use `RANDOM_STATE = 42`, so results are reproducible.
 
 ## Use of generative AI
 
-Claude (Anthropic) was used to help write and debug the notebooks, review the camera views and draft documentation. OpenAI Codex revised and reran Steps 3–5 using the saved inputs, then checked the generated tables, metrics and figures.
+Claude (Anthropic) was used to help write and debug the notebooks, review the camera views and draft documentation. OpenAI Codex revised and reran Steps 3–5 using the saved inputs, then checked the generated tables, metrics and figures. Codex also built and tested the campaign shortlist and dashboard.
