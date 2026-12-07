@@ -1,0 +1,101 @@
+camera_id,nearest_station,nearest_line,nearest_system,dist_station_m,n_stations_1km
+915,Wongwian Yai,Silom Line,BTS,678.0,1
+137,Lat Phrao (Blue),Blue Line (Bangkok),MRT,677.0,2
+219,Huai Khwang,Blue Line (Bangkok),MRT,372.0,2
+169,Bang Pho,Blue Line (Bangkok),MRT,1402.0,0
+332,Sanam Pao,Sukhumvit Line,BTS,2269.0,0
+542,Ratchadamri,Silom Line,BTS,623.0,2
+136,Lat Phrao (Blue),Blue Line (Bangkok),MRT,683.0,3
+1103,Talat Phlu,Silom Line,BTS,304.0,3
+32,Pho Nimit,Silom Line,BTS,909.0,1
+26,Talat Phlu,Silom Line,BTS,1791.0,0
+413,Sam Yot,Blue Line (Bangkok),MRT,728.0,1
+206,Saint Louis,Silom Line,BTS,2123.0,0
+18,Tao Poon (Blue),Blue Line (Bangkok),MRT,1427.0,0
+1361,Sirindhorn,Blue Line (Bangkok),MRT,1971.0,0
+126,Lat Phrao (Blue),Blue Line (Bangkok),MRT,473.0,1
+1070,Chatuchak Park,Blue Line (Bangkok),MRT,724.0,3
+301,Sirindhorn,Blue Line (Bangkok),MRT,2167.0,0
+158,Wongwian Yai,Silom Line,BTS,1264.0,0
+1195,Talat Phlu,Silom Line,BTS,1777.0,0
+70,Sirindhorn,Blue Line (Bangkok),MRT,1976.0,0
+224,Lat Phrao (Blue),Blue Line (Bangkok),MRT,1020.0,0
+1408,Thailand Cultural Centre,Blue Line (Bangkok),MRT,511.0,1
+603,Chong Nonsi,Silom Line,BTS,312.0,4
+124,Lat Phrao (Blue),Blue Line (Bangkok),MRT,210.0,2
+1589,Sam Yot,Blue Line (Bangkok),MRT,967.0,1
+177,Mo Chit,Sukhumvit Line,BTS,140.0,4
+595,Wongwian Yai,Silom Line,BTS,1073.0,0
+1132,Charoen Nakhon (ICONSIAM),Gold Line (Bangkok),MRL,284.0,4
+1112,Sutthisan,Blue Line (Bangkok),MRT,1328.0,0
+572,Bang Bamru,SRT Light Red Line,SRT,1833.0,0
+125,Lat Phrao (Blue),Blue Line (Bangkok),MRT,249.0,2
+112,Thailand Cultural Centre,Blue Line (Bangkok),MRT,488.0,1
+1078,Charoen Nakhon (ICONSIAM),Gold Line (Bangkok),MRL,285.0,4
+556,Bang Phlat,Blue Line (Bangkok),MRT,1364.0,0
+363,Victory Monument,Sukhumvit Line,BTS,2343.0,0
+75,Saint Louis,Silom Line,BTS,2750.0,0
+529,Taling Chan,SRT Light Red Line,SRT,4854.0,0
+604,Chong Nonsi,Silom Line,BTS,333.0,4
+150,Ari,Sukhumvit Line,BTS,1177.0,0
+432,Sam Yan,Blue Line (Bangkok),MRT,57.0,4
+178,Sanam Pao,Sukhumvit Line,BTS,384.0,2
+371,Sirindhorn,Blue Line (Bangkok),MRT,1951.0,0
+1039,Sam Yot,Blue Line (Bangkok),MRT,1221.0,0
+233,Victory Monument,Sukhumvit Line,BTS,2307.0,0
+939,Lat Phrao 101,Yellow Line (Bangkok),MRT,1662.0,0
+630,Ari,Sukhumvit Line,BTS,2223.0,0
+913,Wat Mangkon,Blue Line (Bangkok),MRT,352.0,2
+212,Thailand Cultural Centre,Blue Line (Bangkok),MRT,253.0,1
+11,Victory Monument,Sukhumvit Line,BTS,440.0,1
+82,Ratchaprarop,Airport Rail Link (Bangkok),ARL,189.0,3
+88,Saint Louis,Silom Line,BTS,1679.0,0
+251,Phloen Chit,Sukhumvit Line,BTS,798.0,1
+1804,Si Nut,Yellow Line (Bangkok),MRT,1574.0,0
+135,Phahon Yothin 24,Sukhumvit Line,BTS,720.0,2
+500,Ratchaprarop,Airport Rail Link (Bangkok),ARL,574.0,3
+1188,Taling Chan,SRT Light Red Line,SRT,3322.0,0
+576,Sam Yot,Blue Line (Bangkok),MRT,1690.0,0
+228,Wat Mangkon,Blue Line (Bangkok),MRT,576.0,2
+179,Sanam Pao,Sukhumvit Line,BTS,392.0,2
+250,Phetchaburi,Blue Line (Bangkok),MRT,328.0,3
+1076,Pho Nimit,Silom Line,BTS,247.0,2
+188,Khlong Toei,Blue Line (Bangkok),MRT,2317.0,0
+186,Saint Louis,Silom Line,BTS,2911.0,0
+1063,Victory Monument,Sukhumvit Line,BTS,2303.0,0
+120,Sutthisan,Blue Line (Bangkok),MRT,57.0,1
+414,Sanam Chai,Blue Line (Bangkok),MRT,536.0,3
+1060,Hua Lamphong,Blue Line (Bangkok),MRT,674.0,2
+127,Lat Phrao (Blue),Blue Line (Bangkok),MRT,462.0,1
+277,Victory Monument,Sukhumvit Line,BTS,242.0,4
+370,Sirindhorn,Blue Line (Bangkok),MRT,1931.0,0
+619,Sala Daeng,Silom Line,BTS,288.0,4
+1071,Kamphaeng Phet,Blue Line (Bangkok),MRT,307.0,4
+256,Ratchaprarop,Airport Rail Link (Bangkok),ARL,596.0,3
+395,Sam Yot,Blue Line (Bangkok),MRT,497.0,1
+1028,Tao Poon (Blue),Blue Line (Bangkok),MRT,1423.0,0
+569,Sam Yot,Blue Line (Bangkok),MRT,1568.0,0
+411,Bang Yi Khan,Blue Line (Bangkok),MRT,1886.0,0
+176,Mo Chit,Sukhumvit Line,BTS,121.0,4
+139,Ha Yaek Lat Phrao,Sukhumvit Line,BTS,198.0,3
+230,Tao Poon (Blue),Blue Line (Bangkok),MRT,2074.0,0
+123,Lat Phrao (Blue),Blue Line (Bangkok),MRT,245.0,2
+1368,Sam Yot,Blue Line (Bangkok),MRT,2203.0,0
+412,Bang Yi Khan,Blue Line (Bangkok),MRT,1886.0,0
+119,Sutthisan,Blue Line (Bangkok),MRT,34.0,1
+118,Sutthisan,Blue Line (Bangkok),MRT,24.0,1
+68,Sam Yot,Blue Line (Bangkok),MRT,707.0,2
+196,Saint Louis,Silom Line,BTS,1616.0,0
+194,Sala Daeng,Silom Line,BTS,572.0,3
+211,Phra Ram 9,Blue Line (Bangkok),MRT,526.0,2
+1362,Sanam Pao,Sukhumvit Line,BTS,1532.0,0
+239,National Stadium,Silom Line,BTS,746.0,3
+215,Huai Khwang,Blue Line (Bangkok),MRT,655.0,2
+36,Talat Phlu,Silom Line,BTS,153.0,3
+938,Ramkhamhaeng,Airport Rail Link (Bangkok),ARL,826.0,1
+599,Surasak,Silom Line,BTS,481.0,3
+141,Ha Yaek Lat Phrao,Sukhumvit Line,BTS,425.0,2
+225,Lat Phrao (Blue),Blue Line (Bangkok),MRT,1014.0,0
+546,Sam Yot,Blue Line (Bangkok),MRT,2201.0,0
+170,Ari,Sukhumvit Line,BTS,506.0,1
+1815,Phra Ram 9,Blue Line (Bangkok),MRT,146.0,3

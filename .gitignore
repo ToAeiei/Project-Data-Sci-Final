@@ -1,0 +1,20 @@
+# --- raw data: too large for GitHub (2 GB, ~61k images) -> link to the course Drive in the README ---
+cctv_images/
+
+# --- model weights (51 MB) -> downloaded automatically by ultralytics ---
+*.pt
+
+# --- intermediate / cache files ---
+output/01_counts/parts/
+output/cache/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+
+# --- course handout (not ours to redistribute) ---
+2190513_2026s1_Project.pdf
+
+# --- OS / editor junk ---
+.DS_Store
+.vscode/

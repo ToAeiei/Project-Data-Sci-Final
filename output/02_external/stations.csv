@@ -1,0 +1,191 @@
+code,station_en,station_th,line,line_name,opened,wiki_title,lat,lon,coord_source
+N16,11th Infantry Regiment,กรมทหารราบที่ 11,BTS,Sukhumvit Line,5 June 2020,11th Infantry Regiment BTS station,13.8677,100.592,wikipedia
+N5,Ari,อารีย์,BTS,Sukhumvit Line,5 December 1999,Ari BTS Station,13.77970278,100.54464167,wikipedia
+E4,Asok,อโศก,BTS,Sukhumvit Line,5 December 1999,Asok BTS Station,13.73703333,100.56041944,wikipedia
+A3,Ban Thap Chang,บ้านทับช้าง,ARL,Airport Rail Link (Bangkok),23 August 2010,Ban Thap Chang Station (Airport Rail Link),13.7328,100.6911,wikipedia
+RW05,Bang Bamru,บางบำหรุ,SRT,SRT Light Red Line,2 August 2021,Bang Bamru Station,13.7918,100.4776,wikipedia
+N15,Bang Bua,บางบัว,BTS,Sukhumvit Line,5 June 2020,Bang Bua BTS station,13.8561,100.5852,wikipedia
+E10,Bang Chak,บางจาก,BTS,Sukhumvit Line,12 August 2011,Bang Chak BTS Station,13.6969,100.6053,wikipedia
+PK27,Bang Chan,บางชัน,MRT,Pink Line (Bangkok),21 November 2023,Bang Chan MRT station,13.8127236,100.702937,openstreetmap
+YL8,Bang Kapi,บางกะปิ,MRT,Yellow Line (Bangkok),12 June 2023,Bang Kapi MRT station,13.7692,100.6396,wikipedia
+BL37,Bang Khae,บางแค,MRT,Blue Line (Bangkok),21 September 2019,Bang Khae MRT station,13.71208333,100.42286111,wikipedia
+RN04,Bang Khen,บางเขน,SRT,SRT Dark Red Line,2 August 2021,Bang Khen Station,13.8493,100.5618,wikipedia
+BL04,Bang Khun Non,บางขุนนนท์,MRT,Blue Line (Bangkok),23 December 2019,Bang Khun Non MRT Station,13.7633,100.4732,wikipedia
+PP10,Bang Krasor,บางกระสอ,MRT,Purple Line (Bangkok),12 August 2016,Bang Krasor MRT Station,13.8616,100.5048,wikipedia
+E13,Bang Na,บางนา,BTS,Sukhumvit Line,12 August 2011,Bang Na BTS Station,13.6682,100.6047,wikipedia
+BL08,Bang O,บางอ้อ,MRT,Blue Line (Bangkok),4 December 2019,Bang O MRT Station,13.7989,100.5097,wikipedia
+BL33,Bang Phai,บางไผ่,MRT,Blue Line (Bangkok),24 August 2019,Bang Phai MRT station,13.7246179,100.4650788,openstreetmap
+BL07,Bang Phlat,บางพลัด,MRT,Blue Line (Bangkok),4 December 2019,Bang Phlat MRT Station,13.7925,100.5049,wikipedia
+PP04,Bang Phlu,บางพลู,MRT,Purple Line (Bangkok),12 August 2016,Bang Phlu MRT Station,13.8758,100.4339,wikipedia
+BL09,Bang Pho,บางโพ,MRT,Blue Line (Bangkok),4 December 2019,Bang Pho MRT Station,13.8064,100.5209,wikipedia
+PP06,Bang Rak Noi Tha It,บางรักน้อย-ท่าอิฐ,MRT,Purple Line (Bangkok),12 August 2016,Bang Rak Noi Tha It MRT Station,13.8748,100.4559,wikipedia
+PP05,Bang Rak Yai,บางรักใหญ่,MRT,Purple Line (Bangkok),12 August 2016,Bang Rak Yai MRT Station,13.8766,100.4449,wikipedia
+PP15,Bang Son (Purple),บางซ่อน,MRT,Purple Line (Bangkok),12 August 2016,Bang Son MRT Station,13.8202,100.5324,wikipedia
+RW02,Bang Son (Light Red),บางซ่อน,SRT,SRT Light Red Line,2 August 2021,Bang Son MRT station,13.8202,100.5324,wikipedia
+BL11,Bang Sue (Blue),บางซื่อ,MRT,Blue Line (Bangkok),3 July 2004,Bang Sue MRT Station,13.8023925,100.5410464,openstreetmap
+S12,Bang Wa (BTS Silom),บางหว้า,BTS,Silom Line,5 December 2013,Bang Wa BTS Station,13.720625,100.45786944,wikipedia
+BL34,Bang Wa (Blue),บางหว้า,MRT,Blue Line (Bangkok),24 August 2019,Bang Wa MRT station,13.720625,100.45786944,wikipedia
+BL05,Bang Yi Khan,บางยี่ขัน,MRT,Blue Line (Bangkok),23 December 2019,Bang Yi Khan MRT Station,13.777305,100.485226,wikipedia
+E14,Bearing,แบริ่ง,BTS,Sukhumvit Line,12 August 2011,Bearing BTS Station,13.65933611,100.60105,wikipedia
+N21,Bhumibol Adulyadej Hospital,โรงพยาบาลภูมิพลอดุลยเดช,BTS,Sukhumvit Line,16 December 2020,Bhumibol Adulyadej Hospital BTS station,13.9108,100.6174,wikipedia
+PK08,Chaeng Watthana - Pak Kret 28,แจ้งวัฒนะ-ปากเกร็ด 28,MRT,Pink Line (Bangkok),21 November 2023,Chaeng Watthana - Pak Kret 28 MRT station,13.9042,100.5292,wikipedia
+PK11,Chaeng Watthana 14,แจ้งวัฒนะ 14,MRT,Pink Line (Bangkok),21 November 2023,Chaeng Watthana 14 MRT station,13.8933037,100.5601498,openstreetmap
+E17,Chang Erawan,ช้างเอราวัณ,BTS,Sukhumvit Line,6 December 2018,Chang Erawan BTS station,13.6216,100.5901,wikipedia
+BL02,Charan 13,จรัญฯ 13,MRT,Blue Line (Bangkok),23 December 2019,Charan 13 MRT Station,13.740196,100.470682,wikipedia
+G2,Charoen Nakhon (ICONSIAM),เจริญนคร (ไอคอนสยาม),MRL,Gold Line (Bangkok),16 December 2020,Charoen Nakhon BTS station,13.7265,100.509,wikipedia
+BL13,Chatuchak Park,สวนจตุจักร,MRT,Blue Line (Bangkok),3 July 2004,Chatuchak Park MRT Station,13.8027,100.554,wikipedia
+RN02,Chatuchak,จตุจักร,SRT,SRT Dark Red Line,2 August 2021,Chatuchak station,13.8266181,100.5494741,openstreetmap
+E1,Chit Lom,ชิดลม,BTS,Sukhumvit Line,5 December 1999,Chit Lom BTS Station,13.74410833,100.54309722,wikipedia
+YL3,Chok Chai 4,โชคชัย 4,MRT,Yellow Line (Bangkok),12 June 2023,Chok Chai 4 MRT station,13.7945,100.5943,wikipedia
+S3,Chong Nonsi,ช่องนนทรี,BTS,Silom Line,5 December 1999,Chong Nonsi BTS Station,13.72378611,100.52944444,wikipedia
+RN08,Don Mueang,ดอนเมือง,SRT,SRT Dark Red Line,2 August 2021,Don Mueang Station,13.919727,100.601072,wikipedia
+E7,Ekkamai,เอกมัย,BTS,Sukhumvit Line,5 December 1999,Ekkamai BTS Station,13.71955833,100.585175,wikipedia
+BL03,Fai Chai,ไฟฉาย,MRT,Blue Line (Bangkok),23 December 2019,Fai Chai MRT Station,13.7557,100.4693,wikipedia
+PK12,Government Complex,ศูนย์ราชการเฉลิมพระเกียรติ,MRT,Pink Line (Bangkok),21 November 2023,Government Complex MRT station,13.8907652,100.5673522,openstreetmap
+N9,Ha Yaek Lat Phrao,ห้าแยกลาดพร้าว,BTS,Sukhumvit Line,9 August 2019,Ha Yaek Lat Phrao BTS Station,13.8166807,100.5620359,openstreetmap
+BL28,Hua Lamphong,หัวลำโพง,MRT,Blue Line (Bangkok),3 July 2004,Hua Lamphong MRT Station,13.7373,100.518,wikipedia
+A4,Hua Mak (ARL),หัวหมาก,ARL,Airport Rail Link (Bangkok),23 August 2010,Hua Mak Station (Airport Rail Link),13.737512500000001,100.64205876666665,openstreetmap
+YL11,Hua Mak (Yellow),หัวหมาก,MRT,Yellow Line (Bangkok),3 June 2023,Hua Mak station,13.737512500000001,100.64205876666665,openstreetmap
+BL18,Huai Khwang,ห้วยขวาง,MRT,Blue Line (Bangkok),3 July 2004,Huai Khwang MRT Station,13.7786,100.574,wikipedia
+MT01,Impact Muang Thong Thani,อิมแพ็ค เมืองทองธานี,MRT,Pink Line (Bangkok),17 June 2025,Impact Muang Thong Thani station,13.9104,100.5443,wikipedia
+BL32,Itsaraphap,อิสรภาพ,MRT,Blue Line (Bangkok),29 July 2019,Itsaraphap MRT Station,13.73841667,100.48530556,wikipedia
+YL12,Kalantan,กลันตัน,MRT,Yellow Line (Bangkok),3 June 2023,Kalantan MRT station,13.7253,100.6418,wikipedia
+BL12,Kamphaeng Phet,กำแพงเพชร,MRT,Blue Line (Bangkok),3 July 2004,Kamphaeng Phet MRT Station,13.797693,100.548361,wikipedia
+RN07,Kan Kheha,การเคหะ,SRT,SRT Dark Red Line,2 August 2021,Kan Kheha Station,13.898657,100.5888732,openstreetmap
+N13,Kasetsart University,มหาวิทยาลัยเกษตรศาสตร์,BTS,Sukhumvit Line,4 December 2019,Kasetsart University BTS Station,13.8424,100.5771,wikipedia
+PK02,Khae Rai,แคราย,MRT,Pink Line (Bangkok),21 November 2023,Khae Rai MRT station,13.8626,100.5207,wikipedia
+E23,Kheha,เคหะฯ,BTS,Sukhumvit Line,6 December 2018,Kheha BTS station,13.5677,100.6077,wikipedia
+PP01,Khlong Bang Phai,คลองบางไผ่,MRT,Purple Line (Bangkok),12 August 2016,Khlong Bang Phai MRT Station,13.8924,100.4081,wikipedia
+G3,Khlong San,คลองสาน,MRL,Gold Line (Bangkok),16 December 2020,Khlong San BTS station,13.7304,100.5076,wikipedia
+BL24,Khlong Toei,คลองเตย,MRT,Blue Line (Bangkok),3 July 2004,Khlong Toei MRT Station,13.7224,100.554,wikipedia
+PK23,Khu Bon,คู้บอน,MRT,Pink Line (Bangkok),21 November 2023,Khu Bon MRT station,13.8406246,100.6587866,openstreetmap
+N24,Khu Khot,คูคต,BTS,Sukhumvit Line,16 December 2020,Khu Khot BTS station,13.9324,100.6466,wikipedia
+RN01,Krung Thep Aphiwat Central (Dark Red),กลางกรุงเทพอภิวัฒน์,SRT,SRT Dark Red Line,2 August 2021,Krung Thep Aphiwat Central Terminal,13.805,100.54166667,wikipedia
+S7,Krung Thon Buri (BTS Silom),กรุงธนบุรี,BTS,Silom Line,15 May 2009,Krung Thonburi BTS Station,13.72083333,100.50277778,wikipedia
+RN09,Lak Hok (Rangsit University),หลักหก (มหาวิทยาลัยรังสิต),SRT,SRT Dark Red Line,2 August 2021,Lak Hok (Rangsit University) station,13.9656,100.6054,wikipedia
+RN06,Lak Si (Dark Red),หลักสี่,SRT,SRT Dark Red Line,2 August 2021,Lak Si Station,13.884348,100.580793,wikipedia
+PK14,Lak Si (Pink),หลักสี่,MRT,Pink Line (Bangkok),21 November 2023,Lak Si station,13.884348,100.580793,wikipedia
+MT02,Lake Muang Thong Thani,ทะเลสาบเมืองทองธานี,MRT,Pink Line (Bangkok),17 June 2025,Lake Muang Thong Thani station,13.9183,100.5457,wikipedia
+BL38,Lak Song,หลักสอง,MRT,Blue Line (Bangkok),21 September 2019,Lak Song MRT station,13.7108,100.4095,wikipedia
+A2,Lat Krabang,ลาดกระบัง,ARL,Airport Rail Link (Bangkok),23 August 2010,Lat Krabang Station (Airport Rail Link),13.72761944,100.74861111,wikipedia
+YL4,Lat Phrao 71,ลาดพร้าว 71,MRT,Yellow Line (Bangkok),12 June 2023,Lat Phrao 71 MRT station,13.7872,100.6074,wikipedia
+YL5,Lat Phrao 83,ลาดพร้าว 83,MRT,Yellow Line (Bangkok),12 June 2023,Lat Phrao 83 MRT station,13.7837,100.6136,wikipedia
+YL7,Lat Phrao 101,ลาดพร้าว 101,MRT,Yellow Line (Bangkok),12 June 2023,Lat Phrao 101 MRT station,13.7747,100.6298,wikipedia
+BL15,Lat Phrao (Blue),ลาดพร้าว,MRT,Blue Line (Bangkok),3 July 2004,Lat Phrao MRT Station,13.8064,100.573,wikipedia
+PK18,Lat Pla Khao,ลาดปลาเค้า,MRT,Pink Line (Bangkok),21 November 2023,Lat Pla Khao MRT station,13.8627961,100.617815,openstreetmap
+BL25,Lumphini,ลุมพินี,MRT,Blue Line (Bangkok),3 July 2004,Lumphini MRT Station,13.7256,100.546,wikipedia
+YL6,Mahat Thai,มหาดไทย,MRT,Yellow Line (Bangkok),12 June 2023,Mahat Thai MRT station,13.7784,100.6231,wikipedia
+PK20,Maiyalap,มัยลาภ,MRT,Pink Line (Bangkok),21 November 2023,Maiyalap MRT station,13.855015,100.6322263,openstreetmap
+A6,Makkasan,มักกะสัน,ARL,Airport Rail Link (Bangkok),23 August 2010,Makkasan station (Airport Rail Link),13.751,100.5613,wikipedia
+PK30,Min Buri,มีนบุรี,MRT,Pink Line (Bangkok),21 November 2023,Min Buri MRT station,13.80861111,100.73277778,wikipedia
+PK29,Min Buri Market,ตลาดมีนบุรี,MRT,Pink Line (Bangkok),21 November 2023,Min Buri Market MRT station,13.8125125,100.7258382,openstreetmap
+PP12,Ministry of Public Health,กระทรวงสาธารณสุข,MRT,Purple Line (Bangkok),12 August 2016,Ministry of Public Health MRT Station,13.8485286,100.5147188,openstreetmap
+N8,Mo Chit,หมอชิต,BTS,Sukhumvit Line,5 December 1999,Mo Chit BTS Station,13.80258333,100.55383333,wikipedia
+PK10,Muang Thong Thani,เมืองทองธานี,MRT,Pink Line (Bangkok),21 November 2023,Muang Thong Thani MRT station,13.8974,100.5484,wikipedia
+E3,Nana,นานา,BTS,Sukhumvit Line,5 December 1999,Nana BTS Station,13.74060278,100.55539722,wikipedia
+W1,National Stadium,สนามกีฬาแห่งชาติ,BTS,Silom Line,5 December 1999,National Stadium BTS Station,13.74651389,100.52910833,wikipedia
+PK13,National Telecom,โทรคมนาคมแห่งชาติ,MRT,Pink Line (Bangkok),21 November 2023,National Telecom MRT station,13.8875764,100.5757143,openstreetmap
+PP11,Nonthaburi Civic Center (Purple),ศูนย์ราชการนนทบุรี,MRT,Purple Line (Bangkok),12 August 2016,Nonthaburi Civic Center MRT Station,13.8602,100.513,wikipedia
+PK01,Nonthaburi Civic Center (Pink),ศูนย์ราชการนนทบุรี,MRT,Pink Line (Bangkok),21 November 2023,Nonthaburi Civic Center MRT station,13.8602,100.513,wikipedia
+PK26,Nopparat,นพรัตน์,MRT,Pink Line (Bangkok),21 November 2023,Nopparat MRT station,13.8165312,100.685651,openstreetmap
+E9,On Nut,อ่อนนุช,BTS,Sukhumvit Line,5 December 1999,On Nut BTS Station,13.70561111,100.60108333,wikipedia
+PK25,Outer Ring Road - Ram Inthra,วงแหวนรามอินทรา,MRT,Pink Line (Bangkok),21 November 2023,Outer Ring Road - Ram Inthra MRT station,13.8244533,100.6772099,openstreetmap
+PK07,Pak Kret Bypass,เลี่ยงเมืองปากเกร็ด,MRT,Pink Line (Bangkok),21 November 2023,Pak Kret Bypass MRT station,13.9065,100.5155,wikipedia
+E19,Pak Nam,ปากน้ำ,BTS,Sukhumvit Line,6 December 2018,Pak Nam BTS station,13.6022,100.5971,wikipedia
+BL14,Phahon Yothin,พหลโยธิน,MRT,Blue Line (Bangkok),3 July 2004,Phahon Yothin MRT Station,13.8129,100.562,wikipedia
+N10,Phahon Yothin 24,พหลโยธิน 24,BTS,Sukhumvit Line,4 December 2019,Phahon Yothin 24 BTS station,13.8243,100.5665,wikipedia
+N18,Phahon Yothin 59,พหลโยธิน 59,BTS,Sukhumvit Line,16 December 2020,Phahon Yothin 59 BTS station,13.8825,100.6008,wikipedia
+BL36,Phasi Charoen,ภาษีเจริญ,MRT,Blue Line (Bangkok),21 September 2019,Phasi Charoen MRT station,13.71291667,100.43519444,wikipedia
+YL2,Phawana,ภาวนา,MRT,Yellow Line (Bangkok),12 June 2023,Phawana MRT station,13.8002,100.5841,wikipedia
+N2,Phaya Thai (BTS Sukhumvit),พญาไท,BTS,Sukhumvit Line,5 December 1999,Phaya Thai BTS Station,13.75694167,100.53384444,wikipedia
+A8,Phaya Thai (ARL),พญาไท,ARL,Airport Rail Link (Bangkok),23 August 2010,Phaya Thai Station,13.75694167,100.53384444,wikipedia
+BL21,Phetchaburi,เพชรบุรี,MRT,Blue Line (Bangkok),3 July 2004,Phetchaburi MRT Station,13.7491,100.563,wikipedia
+BL35,Phetkasem 48,เพชรเกษม 48,MRT,Blue Line (Bangkok),21 September 2019,Phetkasem 48 MRT station,13.71552778,100.44547222,wikipedia
+E2,Phloen Chit,เพลินจิต,BTS,Sukhumvit Line,5 December 1999,Phloen Chit BTS Station,13.74308056,100.54901944,wikipedia
+S9,Pho Nimit,โพธิ์นิมิตร,BTS,Silom Line,12 January 2013,Pho Nimit BTS Station,13.71916667,100.48591667,wikipedia
+E8,Phra Khanong,พระโขนง,BTS,Sukhumvit Line,5 December 1999,Phra Khanong BTS Station,13.71519444,100.59128333,wikipedia
+PP08,Phra Nang Klao Bridge,สะพานพระนั่งเกล้า,MRT,Purple Line (Bangkok),12 August 2016,Phra Nang Klao Bridge MRT Station,13.8703,100.4803,wikipedia
+BL20,Phra Ram 9,พระราม 9,MRT,Blue Line (Bangkok),3 July 2004,Phra Ram 9 MRT Station,13.75722222,100.56527778,wikipedia
+E21,Phraek Sa,แพรกษา,BTS,Sukhumvit Line,6 December 2018,Phraek Sa BTS station,13.5844,100.6079,wikipedia
+E5,Phrom Phong,พร้อมพงษ์,BTS,Sukhumvit Line,5 December 1999,Phrom Phong BTS Station,13.73043889,100.56973056,wikipedia
+E16,Pu Chao,ปู่เจ้า,BTS,Sukhumvit Line,6 December 2018,Pu Chao BTS station,13.6374,100.592,wikipedia
+E11,Punnawithi,ปุณณวิถี,BTS,Sukhumvit Line,12 August 2011,Punnawithi BTS Station,13.68891944,100.60921111,wikipedia
+BL23,Queen Sirikit National Convention Centre,ศูนย์การประชุมแห่งชาติสิริกิติ์,MRT,Blue Line (Bangkok),3 July 2004,Queen Sirikit National Convention Centre MRT Station,13.7231,100.56,wikipedia
+PK15,Rajabhat Phranakhon,ราชภัฏพระนคร,MRT,Pink Line (Bangkok),21 November 2023,Rajabhat Phranakhon MRT station,13.879939,100.5892957,openstreetmap
+PK17,Ram Inthra 3,รามอินทรา 3,MRT,Pink Line (Bangkok),21 November 2023,Ram Inthra 3 MRT station,13.8709544,100.6026204,openstreetmap
+PK19,Ram Inthra Kor Mor 4,รามอินทรา ก.ม.4,MRT,Pink Line (Bangkok),21 November 2023,Ram Inthra Kor Mor 4 MRT station,13.8583122,100.6261305,openstreetmap
+PK22,Ram Inthra Kor Mor 6,รามอินทรา ก.ม.6,MRT,Pink Line (Bangkok),21 November 2023,Ram Inthra Kor Mor 6 MRT station,13.845267,100.6502444,openstreetmap
+PK24,Ram Inthra Kor Mor 9,รามอินทรา ก.ม.9,MRT,Pink Line (Bangkok),21 November 2023,Ram Inthra Kor Mor 9 MRT station,13.8337874,100.6675745,openstreetmap
+A5,Ramkhamhaeng,รามคำแหง,ARL,Airport Rail Link (Bangkok),23 August 2010,Ramkhamhaeng Station (Airport Rail Link),13.7429,100.6,wikipedia
+RN10,Rangsit,รังสิต,SRT,SRT Dark Red Line,2 August 2021,Rangsit Station,13.9905,100.6022,wikipedia
+S1,Ratchadamri,ราชดำริ,BTS,Silom Line,5 December 1999,Ratchadamri BTS Station,13.73919167,100.53940833,wikipedia
+BL16,Ratchadaphisek,รัชดาภิเษก,MRT,Blue Line (Bangkok),3 July 2004,Ratchadaphisek MRT Station,13.7991,100.575,wikipedia
+A7,Ratchaprarop,ราชปรารภ,ARL,Airport Rail Link (Bangkok),23 August 2010,Ratchaprarop Station (Airport Rail Link),13.7548,100.543,wikipedia
+N1,Ratchathewi,ราชเทวี,BTS,Sukhumvit Line,5 December 1999,Ratchathewi BTS Station,13.751875,100.531575,wikipedia
+N11,Ratchayothin,รัชโยธิน,BTS,Sukhumvit Line,4 December 2019,Ratchayothin BTS Station,13.8297,100.5697,wikipedia
+N14,Royal Forest Department,กรมป่าไม้,BTS,Sukhumvit Line,5 June 2020,Royal Forest Department BTS station,13.8504,100.5819,wikipedia
+PK05,Royal Irrigation Department,กรมชลประทาน,MRT,Pink Line (Bangkok),21 November 2023,Royal Irrigation Department MRT station,13.8986,100.5071,wikipedia
+N22,Royal Thai Air Force Museum,พิพิธภัณฑ์กองทัพอากาศ,BTS,Sukhumvit Line,16 December 2020,Royal Thai Air Force Museum BTS station,13.918,100.6217,wikipedia
+E18,Royal Thai Naval Academy,โรงเรียนนายเรือ,BTS,Sukhumvit Line,6 December 2018,Royal Thai Naval Academy BTS station,13.6086,100.5948,wikipedia
+E22,Sai Luat,สายลวด,BTS,Sukhumvit Line,6 December 2018,Sai Luat BTS station,13.5775,100.60527778,wikipedia
+PP07,Sai Ma,ไทรม้า,MRT,Purple Line (Bangkok),12 August 2016,Sai Ma MRT Station,13.8705,100.4666,wikipedia
+N19,Sai Yud,สายหยุด,BTS,Sukhumvit Line,16 December 2020,Sai Yud BTS station,13.8885,100.6043,wikipedia
+S4,Saint Louis,เซนต์หลุยส์,BTS,Silom Line,8 February 2021,Saint Louis BTS station,13.7209,100.5268,wikipedia
+S2,Sala Daeng,ศาลาแดง,BTS,Silom Line,5 December 1999,Sala Daeng BTS Station,13.72850833,100.53413333,wikipedia
+PP03,Sam Yaek Bang Yai,สามแยกบางใหญ่,MRT,Purple Line (Bangkok),12 August 2016,Sam Yaek Bang Yai MRT Station,13.8747,100.4192,wikipedia
+BL27,Sam Yan,สามย่าน,MRT,Blue Line (Bangkok),3 July 2004,Sam Yan MRT Station,13.73277778,100.52944444,wikipedia
+BL30,Sam Yot,สามยอด,MRT,Blue Line (Bangkok),29 July 2019,Sam Yot MRT Station,13.74725,100.50133333,wikipedia
+PK04,Samakkhi,สามัคคี,MRT,Pink Line (Bangkok),21 November 2023,Samakkhi MRT station,13.8894,100.5105,wikipedia
+E15,Samrong (BTS Sukhumvit),สำโรง,BTS,Sukhumvit Line,3 April 2017,Samrong BTS Station,13.64575165,100.59619475,openstreetmap
+YL23,Samrong (Yellow),สำโรง,MRT,Yellow Line (Bangkok),3 June 2023,Samrong station,13.64575165,100.59619475,openstreetmap
+BL31,Sanam Chai,สนามไชย,MRT,Blue Line (Bangkok),29 July 2019,Sanam Chai MRT Station,13.74388889,100.49475,wikipedia
+N4,Sanam Pao,สนามเป้า,BTS,Sukhumvit Line,5 December 1999,Sanam Pao BTS Station,13.77262222,100.54209167,wikipedia
+PK03,Sanambin Nam,สนามบินน้ำ,MRT,Pink Line (Bangkok),21 November 2023,Sanambin Nam MRT station,13.8741,100.5163,wikipedia
+N7,Saphan Khwai,สะพานควาย,BTS,Sukhumvit Line,5 December 1999,Saphan Khwai BTS Station,13.7938,100.54973056,wikipedia
+N20,Saphan Mai,สะพานใหม่,BTS,Sukhumvit Line,16 December 2020,Saphan Mai BTS station,13.8966,100.6091,wikipedia
+S6,Saphan Taksin,สะพานตากสิน,BTS,Silom Line,5 December 1999,Saphan Taksin BTS Station,13.718775,100.51410556,wikipedia
+N12,Sena Nikhom,เสนานิคม,BTS,Sukhumvit Line,4 December 2019,Sena Nikhom BTS Station,13.8364,100.5736,wikipedia
+PK28,Setthabutbamphen,เศรษฐบุตรบำเพ็ญ,MRT,Pink Line (Bangkok),21 November 2023,Setthabutbamphen MRT station,13.812694,100.7126294,openstreetmap
+YL19,Si Bearing,ศรีแบริ่ง,MRT,Yellow Line (Bangkok),3 June 2023,Si Bearing MRT station,13.6435,100.6362,wikipedia
+YL20,Si Dan,ศรีด่าน,MRT,Yellow Line (Bangkok),3 June 2023,Si Dan MRT station,13.6331,100.6301,wikipedia
+YL17,Si Iam,ศรีเอี่ยม,MRT,Yellow Line (Bangkok),3 June 2023,Si Iam MRT station,13.6677,100.6451,wikipedia
+YL10,Si Kritha,ศรีกรีฑา,MRT,Yellow Line (Bangkok),12 June 2023,Si Kritha MRT station,13.7503,100.6447,wikipedia
+YL18,Si La Salle,ศรีลาซาล,MRT,Yellow Line (Bangkok),3 June 2023,Si La Salle MRT station,13.6549,100.6421,wikipedia
+BL26,Si Lom,สีลม,MRT,Blue Line (Bangkok),3 July 2004,Si Lom MRT Station,13.7292,100.5375,wikipedia
+YL13,Si Nut,ศรีนุช,MRT,Yellow Line (Bangkok),3 June 2023,Si Nut MRT station,13.711,100.6441,wikipedia
+PK09,Si Rat,ศรีรัช,MRT,Pink Line (Bangkok),21 November 2023,Si Rat MRT station,13.9006,100.54,wikipedia
+YL21,Si Thepha,ศรีเทพา,MRT,Yellow Line (Bangkok),3 June 2023,Si Thepha MRT station,13.6299,100.6227,wikipedia
+YL16,Si Udom,ศรีอุดม,MRT,Yellow Line (Bangkok),3 June 2023,Si Udom MRT station,13.6766,100.6461,wikipedia
+CEN,Siam,สยาม,BTS BTS,Silom Line,5 December 1999,Siam BTS Station,13.74561944,100.53422778,wikipedia
+BL06,Sirindhorn,สิรินธร,MRT,Blue Line (Bangkok),4 December 2019,Sirindhorn MRT Station,13.783797,100.493356,wikipedia
+YL14,Srinagarindra 38,ศรีนครินทร์ 38,MRT,Yellow Line (Bangkok),3 June 2023,Srinagarindra 38 MRT station,13.701,100.6465,wikipedia
+E20,Srinagarindra,ศรีนครินทร์,BTS,Sukhumvit Line,6 December 2018,Srinagarindra BTS station,13.5922,100.6089,wikipedia
+YL15,Suan Luang Rama IX,สวนหลวง ร.9,MRT,Yellow Line (Bangkok),3 June 2023,Suan Luang Rama IX MRT station,13.6908,100.647,wikipedia
+BL22,Sukhumvit,สุขุมวิท,MRT,Blue Line (Bangkok),3 July 2004,Sukhumvit MRT Station,13.738524,100.561446,wikipedia
+S5,Surasak,สุรศักดิ์,BTS,Silom Line,5 December 1999,Surasak BTS Station,13.7193,100.5214,wikipedia
+BL17,Sutthisan,สุทธิสาร,MRT,Blue Line (Bangkok),3 July 2004,Sutthisan MRT Station,13.79,100.574,wikipedia
+A1,Suvarnabhumi,สุวรรณภูมิ,ARL,Airport Rail Link (Bangkok),23 August 2010,Suvarnabhumi Station,13.6942,100.7511,wikipedia
+PP02,Talad Bang Yai,ตลาดบางใหญ่,MRT,Purple Line (Bangkok),12 August 2016,Talad Bang Yai MRT Station,13.8811,100.4092,wikipedia
+S10,Talat Phlu,ตลาดพลู,BTS,Silom Line,14 February 2013,Talat Phlu BTS Station,13.71417222,100.47669722,wikipedia
+RW06,Taling Chan,ตลิ่งชัน,SRT,SRT Light Red Line,2 August 2021,Taling Chan Station,13.7893,100.4393,wikipedia
+BL10,Tao Poon (Blue),เตาปูน,MRT,Blue Line (Bangkok),11 August 2017,Tao Poon MRT Station,13.8062,100.5308,wikipedia
+BL01,Tha Phra,ท่าพระ,MRT,Blue Line (Bangkok),29 July 2019,Tha Phra MRT Station,13.7296466,100.4740422,openstreetmap
+BL19,Thailand Cultural Centre,ศูนย์วัฒนธรรมแห่งประเทศไทย,MRT,Blue Line (Bangkok),3 July 2004,Thailand Cultural Centre MRT Station,13.7661,100.57,wikipedia
+YL22,Thipphawan,ทิพวัล,MRT,Yellow Line (Bangkok),3 June 2023,Thipphawan MRT station,13.6368,100.6099,wikipedia
+E6,Thong Lo,ทองหล่อ,BTS,Sukhumvit Line,5 December 1999,Thong Lo BTS Station,13.72424444,100.57855833,wikipedia
+RN05,Thung Song Hong,ทุ่งสองห้อง,SRT,SRT Dark Red Line,2 August 2021,Thung Song Hong Station,13.8601,100.5674,wikipedia
+E12,Udom Suk,อุดมสุข,BTS,Sukhumvit Line,12 August 2011,Udom Suk BTS Station,13.68031667,100.60965833,wikipedia
+PK21,Vacharaphol,วัชรพล,MRT,Pink Line (Bangkok),21 November 2023,Vacharaphol MRT station,13.8492636,100.6428787,openstreetmap
+N3,Victory Monument,อนุสาวรีย์ชัยสมรภูมิ,BTS,Sukhumvit Line,5 December 1999,Victory Monument BTS Station,13.76274444,100.53708694,wikipedia
+BL29,Wat Mangkon,วัดมังกร,MRT,Blue Line (Bangkok),29 July 2019,Wat Mangkon MRT Station,13.742625,100.50673333,wikipedia
+N17,Wat Phra Sri Mahathat (BTS Sukhumvit),วัดพระศรีมหาธาตุ,BTS,Sukhumvit Line,5 June 2020,Wat Phra Sri Mahathat BTS station,13.8752,100.5967,wikipedia
+PK16,Wat Phra Sri Mahathat (Pink),วัดพระศรีมหาธาตุ,MRT,Pink Line (Bangkok),21 November 2023,Wat Phra Sri Mahathat station,13.8752,100.5967,wikipedia
+RN03,Wat Samian Nari,วัดเสมียนนารี,SRT,SRT Dark Red Line,2 August 2021,Wat Samian Nari Station,13.8415,100.5574,wikipedia
+PP14,Wong Sawang,วงศ์สว่าง,MRT,Purple Line (Bangkok),12 August 2016,Wong Sawang MRT Station,13.8299,100.5265,wikipedia
+S8,Wongwian Yai,วงเวียนใหญ่,BTS,Silom Line,15 May 2009,Wongwian Yai BTS Station,13.72111111,100.49527778,wikipedia
+S11,Wutthakat,วุฒากาศ,BTS,Silom Line,5 December 2013,Wutthakat BTS Station,13.7123,100.471,wikipedia
+N23,Yaek Kor Por Aor,แยก คปอ.,BTS,Sukhumvit Line,16 December 2020,Yaek Kor Por Aor BTS station,13.9249,100.6259,wikipedia
+YL9,Yaek Lam Sali,แยกลำสาลี,MRT,Yellow Line (Bangkok),12 June 2023,Yaek Lam Sali MRT station,13.7617,100.6455,wikipedia
+PP09,Yaek Nonthaburi 1,แยกนนทบุรี 1,MRT,Purple Line (Bangkok),12 August 2016,Yaek Nonthaburi 1 MRT Station,13.8659,100.4943,wikipedia
+PK06,Yaek Pak Kret,แยกปากเกร็ด,MRT,Pink Line (Bangkok),21 November 2023,Yaek Pak Kret MRT station,13.9063,100.5054,wikipedia
+PP13,Yaek Tiwanon,แยกติวานนท์,MRT,Purple Line (Bangkok),12 August 2016,Yaek Tiwanon MRT Station,13.8396,100.5149,wikipedia

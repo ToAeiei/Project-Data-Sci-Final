@@ -1,0 +1,14 @@
+camera_id,view_quality,note
+1815,poor,road is a thin shaded strip under the expressway; dense motorcycles ~8x13 px mostly missed
+1188,poor,very wide distant expressway view; vehicles too small to detect
+939,poor,long distant view down a flyover; vehicles tiny
+572,poor,distant expressway view; most vehicles too small
+170,poor,hazy backlit view; long queues visible but counts stay ~2
+206,partial,wide far view; distant vehicles missed
+529,partial,distant expressway view; undercounts far lanes
+915,partial,far roundabout view; small vehicles missed
+938,partial,elevated flyover view; far traffic missed
+1408,partial,far queue on one side often missed
+603,pedestrian_heavy,crosswalk view; pedestrians counted in two_wheeler_or_person
+1361,pedestrian_heavy,sidewalk pedestrians counted in two_wheeler_or_person
+412,pedestrian_heavy,sidewalk pedestrians counted in two_wheeler_or_person

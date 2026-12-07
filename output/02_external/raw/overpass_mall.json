@@ -1,0 +1,4441 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T17:55:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1700049265,
+  "lat": 13.7458135,
+  "lon": 100.5298492,
+  "tags": {
+    "branch": "MBK Center",
+    "check_date:opening_hours": "2025-07-19",
+    "level": "0;1;2;3",
+    "name": "Tokyu",
+    "name:en": "Tokyu",
+    "name:ja": "東急百貨店",
+    "name:th": "โตคิว",
+    "opening_hours": "Mo-Su,PH 10:00-21:30",
+    "shop": "department_store",
+    "short_name:ja": "東急",
+    "wikidata": "Q863194",
+    "wikipedia": "en:Tokyu Department Store"
+  }
+},
+{
+  "type": "node",
+  "id": 1754044843,
+  "lat": 13.7593840,
+  "lon": 100.5661710,
+  "tags": {
+    "name": "Robinson",
+    "opening_hours": "PH,Mo-Su 10:00-22:00",
+    "shop": "department_store",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2093040116,
+  "lat": 13.7806362,
+  "lon": 100.4228063,
+  "tags": {
+    "layer": "0",
+    "name": "SC Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 2108520181,
+  "lat": 13.7280144,
+  "lon": 100.5352007,
+  "tags": {
+    "name": "Central Silom Complex",
+    "name:en": "Central Silom Complex",
+    "name:th": "เซ็นทรัล สีลม คอมเพล็กซ์",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 2428973176,
+  "lat": 13.7590635,
+  "lon": 100.4966169,
+  "tags": {
+    "name": "D&D Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 3280551361,
+  "lat": 13.7709713,
+  "lon": 100.5409546,
+  "tags": {
+    "name": "SM Tower",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 3500010492,
+  "lat": 13.7256246,
+  "lon": 100.5443570,
+  "tags": {
+    "name": "ไลฟ์ เซ็นเตอร์",
+    "name:en": "Life Center",
+    "name:th": "ไลฟ์ เซ็นเตอร์",
+    "opening_hours": "10:00-22:00",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4410702935,
+  "lat": 13.7454380,
+  "lon": 100.5382485,
+  "tags": {
+    "name": "Groove @ CentralWorld",
+    "name:th": "Groove @ CentralWorld（Harnn)",
+    "opening_hours": "Mo-Su 11:00-01:00",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4410702936,
+  "lat": 13.7453911,
+  "lon": 100.5393508,
+  "tags": {
+    "name": "Zen",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4411938763,
+  "lat": 13.7227881,
+  "lon": 100.5201355,
+  "tags": {
+    "name": "Jewelry Trade Center Thailand",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4505593689,
+  "lat": 13.7080635,
+  "lon": 100.4801551,
+  "tags": {
+    "name": "ร้านซ่อมแหวนทองเพชร",
+    "name:th": "ร้านซ่อมแหวนทองเพชร",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4592386490,
+  "lat": 13.7414079,
+  "lon": 100.5022804,
+  "tags": {
+    "name": "แหลมสินไทย",
+    "name:ca": "Ferreteria",
+    "name:en": "Lam Zin Thai",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4705860692,
+  "lat": 13.8236174,
+  "lon": 100.5895696,
+  "tags": {
+    "addr:street": "ถนนลาดพร้าววังหิน",
+    "name": "โลตัสวังหิน",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 4809929722,
+  "lat": 13.7505129,
+  "lon": 100.5724754,
+  "tags": {
+    "name:en": "SHOW DC",
+    "name:zh": "SHOW DC",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 5038747122,
+  "lat": 13.7213722,
+  "lon": 100.5310362,
+  "tags": {
+    "name:en": "muteki",
+    "opening_hours": "Mo-Fr 11:00-22:00; Sa-Su 10:00-22:00",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 5325125821,
+  "lat": 13.7453742,
+  "lon": 100.5337589,
+  "tags": {
+    "name": "Daiso",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 6391901497,
+  "lat": 13.7790061,
+  "lon": 100.5076603,
+  "tags": {
+    "addr:city": "แขวงวชิรพยาบาล",
+    "addr:housenumber": "157 6",
+    "addr:postcode": "10300",
+    "addr:street": "ถนนราชวิถี",
+    "branch": "Dusit",
+    "name": "Market Place Dusit",
+    "name:en": "Market Place Dusit",
+    "opening_hours": "Mo-Su 11:00-21:00",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 6514682143,
+  "lat": 13.8328358,
+  "lon": 100.5005018,
+  "tags": {
+    "name": "Big Garden Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 6653372286,
+  "lat": 13.7204322,
+  "lon": 100.5159837,
+  "tags": {
+    "name:en": "everything store",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 7676727386,
+  "lat": 13.7368137,
+  "lon": 100.5763867,
+  "tags": {
+    "name:en": "Norse Rebuplics",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 9553459685,
+  "lat": 13.7180796,
+  "lon": 100.5703019,
+  "tags": {
+    "name": "บิ๊กซี พลาซ่า พระราม 4",
+    "name:en": "Big C Plaza Rama 4",
+    "name:th": "บิ๊กซี พลาซ่า พระราม 4",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 9553894582,
+  "lat": 13.7276907,
+  "lon": 100.5741047,
+  "tags": {
+    "name": "เรนฮิลล์",
+    "name:en": "Rain Hill",
+    "name:th": "เรนฮิลล์",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 10568083534,
+  "lat": 13.7262661,
+  "lon": 100.5100157,
+  "tags": {
+    "name": "สุขสยาม",
+    "name:en": "SOOKSIAM",
+    "name:ko": "쑥싸얌",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 10690941211,
+  "lat": 13.7477393,
+  "lon": 100.5395920,
+  "tags": {
+    "name": "MUJI",
+    "name:en": "MUJI",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 10821981905,
+  "lat": 13.7459650,
+  "lon": 100.5299417,
+  "tags": {
+    "check_date": "2024-03-09",
+    "name:en": "Don Don: Donki",
+    "opening_hours": "24/7",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 10831679805,
+  "lat": 13.7060075,
+  "lon": 100.6009433,
+  "tags": {
+    "name:en": "Kerry Express",
+    "opening_hours": "Mo-Sa 09:00-19:00",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 11127493338,
+  "lat": 13.7303351,
+  "lon": 100.5316360,
+  "tags": {
+    "name": "มณเฑียรมอลล์",
+    "name:en": "Montien Mall",
+    "name:th": "มณเฑียรมอลล์",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 11250481188,
+  "lat": 13.7333588,
+  "lon": 100.5813950,
+  "tags": {
+    "addr:housenumber": "251/1 Thong Lo 13 Alley",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "Khlong Tan Nuea, Watthana,",
+    "name": "SEENSPACE Thong Lor 13",
+    "operator": "Seenspace",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 11323123669,
+  "lat": 13.7417461,
+  "lon": 100.5089544,
+  "tags": {
+    "name:en": "Soil 6 : Wet Market",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 12328333927,
+  "lat": 13.6939262,
+  "lon": 100.4081626,
+  "tags": {
+    "name": "The Explace",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 12713942842,
+  "lat": 13.7469256,
+  "lon": 100.5385430,
+  "tags": {
+    "level": "0",
+    "level:ref": "1F",
+    "name": "Hug Thai Zone",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 25505429,
+  "center": {
+    "lat": 13.7300757,
+    "lon": 100.5688421
+  },
+  "tags": {
+    "addr:housenumber": "622",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนสุขุมวิท",
+    "building:levels": "7",
+    "building:part": "retail",
+    "height": "30 m",
+    "name": "Emporium",
+    "name:en": "Emporium",
+    "name:th": "เอ็มโพเรียม",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "shop": "mall",
+    "wikidata": "Q2521716",
+    "wikipedia": "th:เอ็มโพเรียม"
+  }
+},
+{
+  "type": "way",
+  "id": 25699980,
+  "center": {
+    "lat": 13.7291237,
+    "lon": 100.5721966
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "Sukhumvit 41",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "building": "yes",
+    "name": "Miracle Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 25701334,
+  "center": {
+    "lat": 13.7462767,
+    "lon": 100.5327979
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:housenumber": "979",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนพระรามที่ 1",
+    "addr:subdistrict": "ปทุมวัน",
+    "alt_name:ja": "サイアム・ディスカバリー",
+    "building": "yes",
+    "building:levels": "6",
+    "name": "Siam Center",
+    "name:en": "Siam Center",
+    "name:ja": "サイアム・センター",
+    "name:ko": "싸얌 센터",
+    "name:th": "สยามเซ็นเตอร์",
+    "name:zh-Hant": "暹羅購物中心",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "operator": "บริษัท สยามพิวรรธน์ จำกัด",
+    "phone": "+66 2 658 1000",
+    "shop": "mall",
+    "start_date": "1973",
+    "toilets:wheelchair": "yes",
+    "website": "https://www.siamcenter.co.th/",
+    "wheelchair": "yes",
+    "wikidata": "Q913929",
+    "wikipedia": "th:สยามเซ็นเตอร์",
+    "wikipedia:th": "สยามเซ็นเตอร์"
+  }
+},
+{
+  "type": "way",
+  "id": 25745689,
+  "center": {
+    "lat": 13.7470519,
+    "lon": 100.5416309
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ลุมพินี",
+    "branch": "ราชดำริ",
+    "building": "yes",
+    "building:levels": "8",
+    "name": "Big C Supercenter",
+    "name:en": "Big C Supercenter",
+    "name:ko": "빅C 슈퍼센터",
+    "name:th": "บิ๊กซี ซูเปอร์เซ็นเตอร์",
+    "opening_hours": "Mo-Su 09:00-23:00",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 25787548,
+  "center": {
+    "lat": 13.7435258,
+    "lon": 100.5412997
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:housenumber": "496-502",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "Phloen Chit Road",
+    "addr:subdistrict": "ลุมพินี",
+    "building": "yes",
+    "building:levels": "14",
+    "name": "Gaysorn Amarin",
+    "name:en": "Gaysorn Amarin",
+    "name:th": "เกษรอัมรินทร์",
+    "shop": "mall",
+    "website": "www.amarinplaza.com",
+    "wikidata": "Q4740292",
+    "wikimedia_commons": "Category:Amarin Plaza",
+    "wikipedia": "en:Amarin Plaza"
+  }
+},
+{
+  "type": "way",
+  "id": 25829186,
+  "center": {
+    "lat": 13.7320882,
+    "lon": 100.5760648
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "building": "yes",
+    "name": "The 49 Terrace",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 25829369,
+  "center": {
+    "lat": 13.7384009,
+    "lon": 100.5594348
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองเตยเหนือ",
+    "building": "yes",
+    "layer": "1",
+    "name": "Robinson",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 25829679,
+  "center": {
+    "lat": 13.7435313,
+    "lon": 100.5405969
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:housenumber": "494",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "Thanon Ratchadamri",
+    "addr:subdistrict": "ลุมพินี",
+    "building": "yes",
+    "name": "Erawan Bangkok",
+    "name:ko": "에라완 방콕",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 25972563,
+  "center": {
+    "lat": 13.7704217,
+    "lon": 100.5720903
+  },
+  "tags": {
+    "addr:district": "ดินแดง",
+    "addr:postcode": "10400",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ดินแดง",
+    "building": "retail",
+    "building:levels": "4",
+    "check_date": "2023-01-05",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "เดอะ สตรีท รัชดา",
+    "name:en": "The Street Ratchada",
+    "nohousenumber": "yes",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "roof:levels": "1",
+    "shop": "department_store",
+    "toilets": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 27644094,
+  "center": {
+    "lat": 13.7439234,
+    "lon": 100.5479335
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ลุมพินี",
+    "building": "yes",
+    "name": "Wave Place",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 30135300,
+  "center": {
+    "lat": 13.7281476,
+    "lon": 100.5351099
+  },
+  "tags": {
+    "addr:housenumber": "191",
+    "addr:street": "ถนนสีลม",
+    "building": "retail",
+    "name": "Silom Complex",
+    "name:th": "สีลมคอมเพล็กซ์",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "shop": "mall",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 30754265,
+  "center": {
+    "lat": 13.7135660,
+    "lon": 100.4800008
+  },
+  "tags": {
+    "addr:city": "ธนบุรี",
+    "addr:district": "ธนบุรี",
+    "addr:housename": "เดอะมอลล์ท่าพระ",
+    "addr:housenumber": "129",
+    "addr:postcode": "10600",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนรัชดาภิเษก",
+    "addr:subdistrict": "ดาวคนอง",
+    "building": "yes",
+    "name": "The Mall Lifestore Tha Phra",
+    "name:en": "The Mall Lifestore Tha Phra",
+    "name:th": "เดอะมอลล์ไลฟ์สโตร์ ท่าพระ",
+    "opening_hours": "Mo-Fr 10:00-21:00, Sa,Su 09:00-21:00",
+    "shop": "mall",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 31141565,
+  "center": {
+    "lat": 13.7504428,
+    "lon": 100.5372723
+  },
+  "tags": {
+    "addr:district": "ราชเทวี",
+    "addr:postcode": "10400",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนเพชรบุรี",
+    "addr:subdistrict": "ถนนเพชรบุรี",
+    "alt_name:en": "Panthip Plaza",
+    "branch": "ประตูน้ำ",
+    "building": "retail",
+    "description": "ศูนย์การค้าคอมพิวเตอร์และไอที",
+    "description:en": "Computer and IT mall",
+    "image": "https://images.mapillary.com/vns3-TNccFTn_f5a4IQLCA/thumb-2048.jpg",
+    "mapillary": "164497658855418",
+    "name": "พันธุ์ทิพย์พลาซ่า",
+    "name:en": "Phenix",
+    "name:ru": "Пантип Плаза (Компьютерный магазин)",
+    "name:th": "พันธุ์ทิพย์พลาซ่า",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "payment:cash": "yes",
+    "shop": "mall",
+    "short_name:th": "พันธุ์ทิพย์",
+    "website": "https://www.pantipplaza.com",
+    "wikidata": "Q2800701",
+    "wikimedia_commons": "Category:Pantip Plaza",
+    "wikipedia": "th:พันธุ์ทิพย์พลาซ่า"
+  }
+},
+{
+  "type": "way",
+  "id": 31141613,
+  "center": {
+    "lat": 13.7499969,
+    "lon": 100.5396899
+  },
+  "tags": {
+    "addr:district": "ราชเทวี",
+    "addr:housenumber": "222/1398",
+    "addr:postcode": "10400",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนเพชรบุรี",
+    "addr:subdistrict": "ถนนเพชรบุรี",
+    "building": "yes",
+    "building:levels": "8",
+    "check_date": "2026-03-11",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "layer": "1",
+    "name": "Platinum Fashion Mall",
+    "name:en": "Platinum Fashion Mall",
+    "name:ko": "더 플래티넘 패션몰",
+    "name:th": "เดอะ แพลทินัม แฟชั่น มอลล์",
+    "name:zh": "水門市場",
+    "opening_hours": "Mo-Fr 09:00-20:00",
+    "shop": "mall",
+    "source": "https://platinumfashionmall.com/",
+    "toilets": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q686825",
+    "wikimedia_commons": "Category:Platinum Fashion Mall",
+    "wikipedia": "en:Platinum Fashion Mall"
+  }
+},
+{
+  "type": "way",
+  "id": 33071027,
+  "center": {
+    "lat": 13.7330001,
+    "lon": 100.5302003
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ปทุมวัน",
+    "building:levels": "4",
+    "building:part": "yes",
+    "height": "20",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 34134556,
+  "center": {
+    "lat": 13.7857450,
+    "lon": 100.6124709
+  },
+  "tags": {
+    "addr:housenumber": "2539",
+    "addr:postcode": "10310",
+    "addr:street": "Ladprao Road",
+    "building": "yes",
+    "name": "อิมพีเรียลเวิลด์ ลาดพร้าว",
+    "name:en": "Imperial World Ladprao",
+    "name:th": "อิมพีเรียลเวิลด์ ลาดพร้าว",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 39724262,
+  "center": {
+    "lat": 13.7294587,
+    "lon": 100.5358424
+  },
+  "tags": {
+    "addr:district": "บางรัก",
+    "addr:housenumber": "2",
+    "addr:postcode": "10500",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนสีลม",
+    "addr:subdistrict": "สุริยวงศ์",
+    "building": "yes",
+    "name": "บางรัก",
+    "name:en": "Silom Edge",
+    "name:th": "สีลม เอจ",
+    "opening_hours": "Mo-Fr 08:00-18:00",
+    "phone": "+66 2 764 6999",
+    "shop": "mall",
+    "source": "https://www.silomedge.com/silom-edge-office/",
+    "website": "https://www.silomedge.com/en/;https://l.facebook.com"
+  }
+},
+{
+  "type": "way",
+  "id": 43268017,
+  "center": {
+    "lat": 13.7287166,
+    "lon": 100.5336953
+  },
+  "tags": {
+    "addr:district": "บางรัก",
+    "addr:housenumber": "52",
+    "addr:postcode": "10500",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนสีลม",
+    "addr:subdistrict": "สุริยวงศ์",
+    "alt_name": "Thaniya Plaza",
+    "building": "yes",
+    "name": "Thaniya Building",
+    "name:en": "Thaniya Building",
+    "name:th": "ธนิยะพลาซา บีทีเอส วิง",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 62216205,
+  "center": {
+    "lat": 13.7417887,
+    "lon": 100.5514168
+  },
+  "tags": {
+    "addr:district": "คลองเตย",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองเตย",
+    "building": "yes",
+    "building:levels": "6",
+    "name": "Ploenchit Center",
+    "name:en": "Ploenchit Center",
+    "name:th": "เพลินจิต​ เซ็นเตอร์",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 96359391,
+  "center": {
+    "lat": 13.7132740,
+    "lon": 100.4078613
+  },
+  "tags": {
+    "addr:city": "บางแค",
+    "addr:district": "บางแค",
+    "addr:housenumber": "518",
+    "addr:postcode": "10160",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนเพชรเกษม",
+    "addr:subdistrict": "บางแคเหนือ",
+    "air_conditioning": "yes",
+    "brand": "The Mall",
+    "building": "yes",
+    "building:levels": "8",
+    "layer": "-1",
+    "name": "The Mall Bangkae",
+    "name:en": "The Mall Bangkae",
+    "name:th": "เดอะมอลล์ บางแค",
+    "opening_hours": "10:30-22:00",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 101521052,
+  "center": {
+    "lat": 13.8267307,
+    "lon": 100.5275958
+  },
+  "tags": {
+    "building": "yes",
+    "shop": "mall",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 101521915,
+  "center": {
+    "lat": 13.8135689,
+    "lon": 100.5619080
+  },
+  "tags": {
+    "building": "retail",
+    "building:levels": "6",
+    "building:levels:underground": "1",
+    "name": "Union Mall",
+    "name:en": "Union Mall",
+    "name:th": "ยูเนี่ยน มอลล์",
+    "shop": "mall",
+    "wikidata": "Q7885824",
+    "wikimedia_commons": "Category:Union Mall",
+    "wikipedia": "en:Union Mall"
+  }
+},
+{
+  "type": "way",
+  "id": 113135414,
+  "center": {
+    "lat": 13.7116669,
+    "lon": 100.6081521
+  },
+  "tags": {
+    "address": "Sukhumvit 77",
+    "name": "People Park Community Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 113135445,
+  "center": {
+    "lat": 13.7056092,
+    "lon": 100.6017787
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "พระโขนงเหนือ",
+    "building": "yes",
+    "building:levels": "6",
+    "name": "Century The Movie Plaza Sukhumvit",
+    "name:th": "เซ็นจูรี่ เดอะมูฟวี่ พลาซ่า สุขุมวิท",
+    "opening_hours": "Mo-Su 10:00-21:30",
+    "operator": "Century The Movie Plaza",
+    "phone": "+66 2 023 2222",
+    "shop": "mall",
+    "website": "https://www.centurythemovieplaza.com/movie-detail.php?id=678"
+  }
+},
+{
+  "type": "way",
+  "id": 121239918,
+  "center": {
+    "lat": 13.8019522,
+    "lon": 100.5491083
+  },
+  "tags": {
+    "addr:country": "TH",
+    "addr:district": "จตุจักร",
+    "addr:housenumber": "588",
+    "addr:postcode": "10900",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนกำแพงเพชร 2",
+    "addr:subdistrict": "จตุจักร",
+    "building": "retail",
+    "contact:email": "jjmall@www.jjmall.co.th",
+    "contact:phone": "+66 2 265 9999",
+    "name": "เจเจ มอลล์",
+    "name:en": "JJ Mall",
+    "name:th": "เจเจมอลล์",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa-Su 10:00-20:00",
+    "operator": "JJ Mall Company Limited",
+    "shop": "mall",
+    "source": "https://www.jjmall.co.th/contact-us/",
+    "toilets": "yes",
+    "website": "https://www.jjmall.co.th",
+    "wikidata": "Q2097170",
+    "wikipedia": "en:J.J Mall"
+  }
+},
+{
+  "type": "way",
+  "id": 121462566,
+  "center": {
+    "lat": 13.7585463,
+    "lon": 100.4985013
+  },
+  "tags": {
+    "addr:district": "พระนคร",
+    "addr:postcode": "10200",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ตลาดยอด",
+    "building": "yes",
+    "name": "บัดดี้ช็อปปิงพลาซ่า",
+    "name:en": "Buddy Shopping Plaza",
+    "name:th": "บัดดี้ช็อปปิงพลาซ่า",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 121554541,
+  "center": {
+    "lat": 13.7459816,
+    "lon": 100.5002292
+  },
+  "tags": {
+    "addr:district": "พระนคร",
+    "addr:postcode": "10200",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "วังบูรพาภิรมย์",
+    "building": "yes",
+    "layer": "1",
+    "name": "ดิโอลด์สยามพลาซ่า",
+    "name:en": "The Old Siam Plaza",
+    "name:he": "קניון סיאם פלאזה",
+    "name:th": "ดิโอลด์สยามพลาซ่า",
+    "shop": "mall",
+    "short_name:th": "ดิโอลด์สยาม",
+    "toilets": "yes",
+    "website": "https://www.theoldsiam.co.th/"
+  }
+},
+{
+  "type": "way",
+  "id": 121554545,
+  "center": {
+    "lat": 13.7449198,
+    "lon": 100.5018086
+  },
+  "tags": {
+    "addr:district": "พระนคร",
+    "addr:postcode": "10200",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "วังบูรพาภิรมย์",
+    "building": "yes",
+    "name": "ไชน่าเวิลด์",
+    "name:en": "China world",
+    "name:th": "ไชน่าเวิลด์",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 121554548,
+  "center": {
+    "lat": 13.7438214,
+    "lon": 100.5011517
+  },
+  "tags": {
+    "addr:district": "พระนคร",
+    "addr:postcode": "10200",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "วังบูรพาภิรมย์",
+    "building": "yes",
+    "name": "อินเดีย เอ็มโพเรียม",
+    "name:en": "India Emporium",
+    "name:th": "อินเดีย เอ็มโพเรียม",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 127851223,
+  "center": {
+    "lat": 13.7413218,
+    "lon": 100.6250945
+  },
+  "tags": {
+    "addr:district": "Suan Luang",
+    "addr:housenumber": "999, 999/1-4",
+    "addr:postcode": "10250",
+    "addr:province": "Bangkok",
+    "addr:street": "ถนนพระราม 9",
+    "addr:subdistrict": "Suan Luang",
+    "alt_name": "The Nine Neighborhood Center",
+    "building": "yes",
+    "email": "mbkcontactcenter@mbkgroup.co.th",
+    "name": "The Nine Center Rama 9",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "shop": "mall",
+    "source": "https://www.thenine.co.th/rama9/",
+    "website": "https://www.thenine.co.th"
+  }
+},
+{
+  "type": "way",
+  "id": 149587223,
+  "center": {
+    "lat": 13.7125620,
+    "lon": 100.4248720
+  },
+  "tags": {
+    "building": "yes",
+    "name": "ไอทีแกรนด์บางแค",
+    "name:en": "IT Grand Bangkae",
+    "name:th": "ไอทีแกรนด์บางแค",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 151111598,
+  "center": {
+    "lat": 13.7529568,
+    "lon": 100.6093793
+  },
+  "tags": {
+    "addr:district": "บางกะปิ",
+    "addr:housenumber": "49",
+    "addr:postcode": "10240",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนรามคำแหง",
+    "addr:subdistrict": "หัวหมาก",
+    "building": "yes",
+    "name": "1981 Soul & Sold",
+    "name:en": "1981 Soul & Sold",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 154773946,
+  "center": {
+    "lat": 13.6979071,
+    "lon": 100.5375968
+  },
+  "tags": {
+    "addr:city": "Bangkok",
+    "addr:district": "ยานนาวา",
+    "addr:housenumber": "79",
+    "addr:postcode": "10120",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "Sathupradit Road",
+    "addr:subdistrict": "ช่องนนทรี",
+    "air_conditioning": "yes",
+    "branch": "พระราม 3",
+    "brand": "เซ็นทรัล",
+    "building": "yes",
+    "building:levels": "10",
+    "contact:email": "prom.rama3@centralpattana.co.th",
+    "contact:facebook": "https://www.facebook.com/CentralRama3Fanpage",
+    "contact:phone": "+66 (0) 2-649-6000",
+    "contact:website": "https://shoppingcenter.centralpattana.co.th/th/branch/central-rama-3",
+    "mobile": "+662 649 6000",
+    "name": "เซ็นทรัล พระราม 3",
+    "name:en": "Central Rama 3",
+    "name:th": "เซ็นทรัล พระราม 3",
+    "opening_hours": "Fr 10:30-22:00; Mo-Th 10:30-21:00; Sa-Su 10:00-22:00",
+    "shop": "mall",
+    "source": "http://www.centralplaza.co.th/aboutUs.aspx:https://shoppingcenter.centralpattana.co.th/branch/central-rama-3/contact-us",
+    "wikidata": "Q5060220",
+    "wikipedia": "th:เซ็นทรัลพลาซา พระราม 3"
+  }
+},
+{
+  "type": "way",
+  "id": 156977223,
+  "center": {
+    "lat": 13.8042221,
+    "lon": 100.6175122
+  },
+  "tags": {
+    "addr:district": "บางกะปิ",
+    "addr:postcode": "10240",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองจั่น",
+    "building": "yes",
+    "name": "คริสตัล ดีไซน์ เซ็นเตอร์",
+    "name:en": "Crystal Design Center",
+    "name:th": "คริสตัล ดีไซน์ เซ็นเตอร์",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 157482067,
+  "center": {
+    "lat": 13.7465211,
+    "lon": 100.5390066
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:housenumber": "999/9",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนราชดำริ",
+    "addr:subdistrict": "ปทุมวัน",
+    "alt_name:en": "Central World",
+    "alt_name:th": "เซ็นทรัลเวิลด์พลาซ่า;เซ็นทรัลเวิล์ดพลาซา",
+    "building": "yes",
+    "building:levels": "7",
+    "contact:email": "prom.ctw01@centralpattana.co.th",
+    "contact:facebook": "https://www.facebook.com/CentralwOrld",
+    "contact:phone": "+66 2 640 7000",
+    "contact:website": "https://www.centralworld.co.th",
+    "description": "Central World",
+    "height": "35",
+    "name": "centralwOrld",
+    "name:en": "Central world",
+    "name:kn": "ಕೇಂದ್ರ ಪ್ರಪಂಚ",
+    "name:ko": "센트럴월드",
+    "name:th": "เซ็นทรัลเวิลด์",
+    "name:zh": "中央世界购物广场",
+    "old_name:en": "World Trade Center",
+    "old_name:th": "เวิลด์เทรด;เวิล์ดเทรดเซ็นเตอร์",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "shop": "mall",
+    "source": "https://www.centralworld.co.th/en/services",
+    "toilets": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q3270302",
+    "wikimedia_commons": "Category:CentralWorld",
+    "wikipedia": "th:เซ็นทรัลเวิลด์"
+  }
+},
+{
+  "type": "way",
+  "id": 157487610,
+  "center": {
+    "lat": 13.7445119,
+    "lon": 100.5298569
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนพญาไท",
+    "addr:subdistrict": "วังใหม่",
+    "alt_name": "เอ็มบีเค",
+    "alt_name:en": "Mahboonkrong",
+    "alt_name:th": "เอ็มบีเค",
+    "building": "retail",
+    "building:levels": "8",
+    "check_date": "2025-07-19",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "is_in:city": "Bangkok",
+    "is_in:country": "Thailand",
+    "is_in:district": "Pathum Wan District",
+    "is_in:iso_3166_2": "TH-10",
+    "name": "MBK Center",
+    "name:en": "MBK Center",
+    "name:ko": "마분크롱",
+    "name:th": "เอ็มบีเคเซ็นเตอร์",
+    "old_name:th": "มาบุญครองเซ็นเตอร์",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "operator": "MBK Plc.",
+    "phone": "+66 2 620 9000",
+    "shop": "mall",
+    "short_name": "มาบุญครอง",
+    "short_name:th": "มาบุญครอง",
+    "start_date": "1985",
+    "toilets": "yes",
+    "website": "https://www.mbk-center.co.th/",
+    "wheelchair": "yes",
+    "width": "330",
+    "wikidata": "Q1926372",
+    "wikipedia": "th:เอ็มบีเคเซ็นเตอร์"
+  }
+},
+{
+  "type": "way",
+  "id": 157591121,
+  "center": {
+    "lat": 13.7342412,
+    "lon": 100.5282306
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:housenumber": "944",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนพระรามที่ 4",
+    "addr:subdistrict": "วังใหม่",
+    "air_conditioning": "yes",
+    "building": "retail",
+    "building:levels": "6",
+    "check_date": "2023-01-27",
+    "email": "contact@samyan-mitrtown.com",
+    "name": "สามย่านมิตรทาวน์",
+    "name:en": "Samyan Mitrtown",
+    "name:nod": "ᩈᩣ᩠ᨾᨿ᩵ᩣ᩠ᨶᨾᩥ᩠ᨯᨳᩣ᩠ᩅ",
+    "name:th": "สามย่านมิตรทาวน์",
+    "opening_hours": "10:00-22:00",
+    "operator": "บริษัท เกษมทรัพย์ภักดี จำกัด",
+    "phone": "+66 2 033 8900",
+    "shop": "mall",
+    "source": "https://www.samyan-mitrtown.com/",
+    "start_date": "2019-09-20",
+    "toilets": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q97230694",
+    "wikipedia": "th:สามย่านมิตรทาวน์"
+  }
+},
+{
+  "type": "way",
+  "id": 157593033,
+  "center": {
+    "lat": 13.7451031,
+    "lon": 100.5332791
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ปทุมวัน",
+    "building": "yes",
+    "building:levels": "8",
+    "name": "Center Point Siam Square",
+    "name:en": "Center Point Siam Square",
+    "name:ko": "센터 포인트 싸얌 스퀘어",
+    "name:th": "เซ็นเตอร์พอยต์ สยามสแควร์",
+    "name:zh": "邏罗广场",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "operator": "สํานักงานจัดการทรัพย์สินจุฬาลงกรณ์มหาวิทยาลัย",
+    "shop": "mall",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 157656710,
+  "center": {
+    "lat": 13.7379237,
+    "lon": 100.5604208
+  },
+  "tags": {
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "Sukhumvit Soi 16",
+    "alt_name": "Terminal21 Asok Shopping Mall",
+    "building": "retail",
+    "building:height": "177 m",
+    "building:levels": "32",
+    "name": "Terminal 21",
+    "name:en": "Terminal 21",
+    "name:ko": "터미널 21",
+    "name:th": "เทอร์มินอล 21",
+    "name:zh": "航站21百貨",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "shop": "mall",
+    "toilets": "yes",
+    "website": "https://www.terminal21.co.th/",
+    "wikidata": "Q3278033",
+    "wikimedia_commons": "Category:Terminal 21",
+    "wikipedia": "en:Terminal 21"
+  }
+},
+{
+  "type": "way",
+  "id": 157668553,
+  "center": {
+    "lat": 13.8165939,
+    "lon": 100.5608517
+  },
+  "tags": {
+    "addr:city": "จตุจักร",
+    "addr:district": "จตุจักร",
+    "addr:housenumber": "1693",
+    "addr:postcode": "10900",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนพหลโยธิน",
+    "addr:subdistrict": "จตุจักร",
+    "air_conditioning": "yes",
+    "alt_name": "Central Lardprao;Central Lat Phrao",
+    "building": "retail",
+    "check_date": "2023-01-02",
+    "contact:email": "Prom.LP@centralpattana.co.th",
+    "contact:facebook": "https://www.facebook.com/CentralLadpraoFanpage",
+    "contact:phone": "+66 2 793 6000",
+    "contact:website": "https://shoppingcenter.centralpattana.co.th/th/branch/central-ladprao",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Central Ladprao",
+    "name:en": "Central Ladprao",
+    "name:ja": "セントラルプラザ・ラプラオ",
+    "name:th": "เซ็นทรัล ลาดพร้าว",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "operator": "Central Pattana",
+    "operator:en": "Central Pattana",
+    "operator:th": "เซ็นทรัลพัฒนา",
+    "operator:wikidata": "Q5061633",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "shop": "mall",
+    "source": "https://shoppingcenter.centralpattana.co.th/th/branch/central-ladprao/contact-us",
+    "toilets": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q5060214",
+    "wikimedia_commons": "Category:CentralPlaza Latprao",
+    "wikipedia": "en:CentralPlaza Lardprao"
+  }
+},
+{
+  "type": "way",
+  "id": 157668564,
+  "center": {
+    "lat": 13.8155003,
+    "lon": 100.5607454
+  },
+  "tags": {
+    "building": "yes",
+    "name": "The One Park",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 157718389,
+  "center": {
+    "lat": 13.7051974,
+    "lon": 100.4911042
+  },
+  "tags": {
+    "addr:city": "ธนบุรี",
+    "addr:housenumber": "257",
+    "addr:postcode": "10600",
+    "addr:street": "ถนนเจริญนคร",
+    "building": "retail",
+    "name": "ริเวอร์ไซด์ พลาซ่า",
+    "name:en": "Riverside Plaza",
+    "name:th": "ริเวอร์ไซด์ พลาซ่า",
+    "opening_hours": "10:00-22:00",
+    "shop": "mall",
+    "website": "https://www.riverside-plaza.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 157770877,
+  "center": {
+    "lat": 13.7466796,
+    "lon": 100.5314992
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:housenumber": "194",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนพญาไท",
+    "addr:subdistrict": "ปทุมวัน",
+    "alt_name:th": "ดิสคัฟเวอรี่",
+    "building": "yes",
+    "building:levels": "8",
+    "image": "https://images.mapillary.com/r3e7bgdhJLzhWJQCF5YThA/thumb-2048.jpg",
+    "mapillary": "469788877418601",
+    "name": "Siam Discovery",
+    "name:en": "Siam Discovery",
+    "name:ko": "싸얌 디스커버리",
+    "name:th": "สยามดิสคัฟเวอรี่",
+    "shop": "mall",
+    "short_name:th": "สยามดิสคัฟเวอรี่",
+    "website": "https://www.siamdiscovery.co.th/",
+    "wikidata": "Q1833446",
+    "wikipedia": "th:สยามดิสคัฟเวอรี"
+  }
+},
+{
+  "type": "way",
+  "id": 157770925,
+  "center": {
+    "lat": 13.7454129,
+    "lon": 100.5325222
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ปทุมวัน",
+    "building": "retail",
+    "name": "ลิโด้",
+    "name:en": "Lido",
+    "name:th": "ลิโด้",
+    "old_name:en": "Lido Multiplex",
+    "old_name:th": "ลิโด มัลติเพล็กซ์",
+    "opening_hours": "Mo-Su,PH 10:00-22:00",
+    "operator": "LOVEiS Entertainment",
+    "operator:wikidata": "Q6666784",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 158185684,
+  "center": {
+    "lat": 13.7616777,
+    "lon": 100.5371138
+  },
+  "tags": {
+    "addr:district": "ราชเทวี",
+    "addr:postcode": "10400",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนพญาไท",
+    "addr:subdistrict": "ถนนพญาไท",
+    "alt_name": "Century The Movie Plaza Victory Monument",
+    "building": "retail",
+    "name": "เซ็นจูรี่ เดอะ มูฟวี่ พลาซ่า",
+    "name:en": "Century The Movie Plaza",
+    "opening_hours": "PH,Mo-Su 10:30-21:30",
+    "shop": "mall",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 158470345,
+  "center": {
+    "lat": 13.8264771,
+    "lon": 100.5284444
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Big C",
+    "shop": "mall",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 158470352,
+  "center": {
+    "lat": 13.8275210,
+    "lon": 100.5283557
+  },
+  "tags": {
+    "building": "yes",
+    "name": "บิ๊กซี วงศ์สว่าง",
+    "name:th": "บิ๊กซี วงศ์สว่าง",
+    "shop": "mall",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 158656127,
+  "center": {
+    "lat": 13.8057455,
+    "lon": 100.5238327
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Gateway Bangsue",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 160080887,
+  "center": {
+    "lat": 13.7664585,
+    "lon": 100.5694265
+  },
+  "tags": {
+    "addr:district": "ดินแดง",
+    "addr:postcode": "10400",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ดินแดง",
+    "building": "commercial",
+    "name": "เอสพละนาด รัชดาภิเษก",
+    "name:en": "Esplanade Ratchadapisek",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 163729716,
+  "center": {
+    "lat": 13.7197347,
+    "lon": 100.5148353
+  },
+  "tags": {
+    "addr:district": "บางรัก",
+    "addr:housenumber": "1522",
+    "addr:postcode": "10500",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "Soi Charoen Krung 46",
+    "addr:street:th": "ซอยเจริญกรุง 46",
+    "addr:subdistrict": "บางรัก",
+    "building": "yes",
+    "building:levels": "8",
+    "name": "เซ็นทรัล บางรัก",
+    "name:en": "Central Bangrak",
+    "name:ja": "セントラル・バーンラック",
+    "name:th": "เซ็นทรัล บางรัก",
+    "opening_hours": "PH,Mo-Su 10:30-21:30; Mo-Su 11:00-21:00; Sa-Su 10:00-21:00",
+    "operator": "Central Pattana",
+    "operator:en": "Central Pattana",
+    "operator:th": "เซ็นทรัลพัฒนา",
+    "operator:wikidata": "Q5061633",
+    "phone": "+66 2 238 0052",
+    "shop": "mall",
+    "toilets": "yes",
+    "toilets:access": "yes",
+    "website": "http://www.central.co.th/"
+  }
+},
+{
+  "type": "way",
+  "id": 164625405,
+  "center": {
+    "lat": 13.7798576,
+    "lon": 100.5451989
+  },
+  "tags": {
+    "addr:country": "TH",
+    "addr:district": "พญาไท",
+    "addr:housenumber": "356",
+    "addr:postcode": "10400",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนพหลโยธิน",
+    "addr:subdistrict": "สามเสนใน",
+    "building": "yes",
+    "building:levels": "4",
+    "contact:phone": "+66 91 818 4196",
+    "name": "La Villa",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "shop": "mall",
+    "source": "https://mindtrip.ai/attraction/bangkok-thailand/la-villa/at-L7e5Mbtv"
+  }
+},
+{
+  "type": "way",
+  "id": 176298722,
+  "center": {
+    "lat": 13.7186522,
+    "lon": 100.5853402
+  },
+  "tags": {
+    "addr:housenumber": "982/22",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "Sukhumvit road",
+    "building": "yes",
+    "building:levels": "8",
+    "level": "1",
+    "name": "Gateway Ekkamai",
+    "shop": "mall",
+    "website": "https://www.facebook.com/gatewayekamai"
+  }
+},
+{
+  "type": "way",
+  "id": 176298723,
+  "center": {
+    "lat": 13.7308082,
+    "lon": 100.5817134
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "building": "yes",
+    "name": "Ei8t Thonglor",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 176298727,
+  "center": {
+    "lat": 13.7475373,
+    "lon": 100.5786297
+  },
+  "tags": {
+    "name": "Office Depot",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 176298728,
+  "center": {
+    "lat": 13.7585857,
+    "lon": 100.5660869
+  },
+  "tags": {
+    "addr:city": "Bangkok",
+    "addr:district": "Huai Khwang",
+    "addr:housenumber": "9/9",
+    "addr:postcode": "10320",
+    "addr:street": "Rama IX Road",
+    "addr:subdistrict": "Huai Khwang",
+    "building": "retail",
+    "building:levels": "14",
+    "contact:email": "prom.r9@centralpattana.co.th",
+    "contact:facebook": "https://www.facebook.com/CentralRama9",
+    "contact:phone": "+66 2 103 5999",
+    "contact:website": "https://shoppingcenter.centralpattana.co.th/th/branch/central-rama-9",
+    "name": "Central Rama 9",
+    "name:de": "Central Rama 9",
+    "name:en": "Central Rama 9",
+    "name:th": "เซ็นทรัล พระราม 9",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "operator": "Central Pattana",
+    "operator:en": "Central Pattana",
+    "operator:th": "เซ็นทรัลพัฒนา",
+    "operator:wikidata": "Q5061633",
+    "shop": "mall",
+    "source": "https://shoppingcenter.centralpattana.co.th/th/branch/central-rama-9/contact-us",
+    "wikidata": "Q5060212",
+    "wikipedia": "en:CentralPlaza Grand Rama IX"
+  }
+},
+{
+  "type": "way",
+  "id": 176298731,
+  "center": {
+    "lat": 13.7269243,
+    "lon": 100.5859184
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "พระโขนงเหนือ",
+    "alt_name": "Big C Supercenter Ekkamai",
+    "building": "yes",
+    "building:levels": "6",
+    "name": "Big C",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 176298733,
+  "center": {
+    "lat": 13.7471280,
+    "lon": 100.5796878
+  },
+  "tags": {
+    "name": "RCA Plaza",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 176298735,
+  "center": {
+    "lat": 13.7587419,
+    "lon": 100.5651381
+  },
+  "tags": {
+    "addr:district": "ดินแดง",
+    "addr:housename": "Fortune Town",
+    "addr:postcode": "10400",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนรัชดาภิเษก",
+    "addr:subdistrict": "ดินแดง",
+    "alt_name": "ซี.พี.ทาวเวอร์ 2",
+    "alt_name:en": "CP Tower 2",
+    "alt_name:th": "ซี.พี.ทาวเวอร์ 2",
+    "building": "commercial",
+    "building:levels": "14",
+    "changing_table": "no",
+    "description": "ศูนย์การค้าคอมพิวเตอร์ ไอที อุปกรณ์ถ่ายภาพ และเครื่องใช้ไฟฟ้า",
+    "description:en": "Computer, IT, photography, and electronics mall",
+    "layer": "1",
+    "name": "Fortune Town",
+    "name:en": "Fortune Town",
+    "name:th": "ฟอร์จูนทาวน์",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "phone": "+66 2 248 5855",
+    "shop": "mall",
+    "short_name": "ฟอร์จูน",
+    "short_name:th": "ฟอร์จูน",
+    "toilets": "yes",
+    "toilets:wheelchair": "limited",
+    "website": "https://fortunetown.co.th/",
+    "wikidata": "Q16434515",
+    "wikipedia": "th:ฟอร์จูนทาวน์"
+  }
+},
+{
+  "type": "way",
+  "id": 176332761,
+  "center": {
+    "lat": 13.7639534,
+    "lon": 100.5392557
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "4",
+    "name": "เซ็นเตอร์วัน",
+    "name:en": "Center One",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 176761917,
+  "center": {
+    "lat": 13.7116118,
+    "lon": 100.4341157
+  },
+  "tags": {
+    "addr:city": "ภาษีเจริญ",
+    "addr:postcode": "10160",
+    "addr:street": "ถนนเพชรเกษม",
+    "building": "yes",
+    "name": "ซีคอนบางแค",
+    "name:en": "Seacon Bangkae",
+    "name:th": "ซีคอนบางแค",
+    "shop": "mall",
+    "wikidata": "Q16304075",
+    "wikimedia_commons": "Category:Seacon Bangkae",
+    "wikipedia": "en:Seacon Bangkae"
+  }
+},
+{
+  "type": "way",
+  "id": 196107455,
+  "center": {
+    "lat": 13.7041944,
+    "lon": 100.5027687
+  },
+  "tags": {
+    "addr:city": "กรุงเทพมหานคร",
+    "addr:country": "TH",
+    "alt_name": "Asiatique: The Riverfront",
+    "amenity": "marketplace",
+    "designation": "community mall",
+    "image_1": "http://www.flickr.com/photos/92264318@N06/8384228136/in/photostream/",
+    "is_in:city": "Bangkok",
+    "is_in:country": "Thailand",
+    "is_in:country_code": "TH",
+    "is_in:iso_3166_2": "TH-10",
+    "landuse": "retail",
+    "name": "Asiatique The Riverfront",
+    "name:en": "Asiatique The Riverfront",
+    "name:he": "מתחם בילויים אסיאנטיק",
+    "name:ja": "アジアティーク",
+    "name:th": "เอเชียทีค เดอะ ริเวอร์ฟร้อนท์",
+    "name:zh": "河滨码头夜市",
+    "shop": "mall",
+    "start_date": "2012",
+    "website": "https://web.archive.org/web/20141105061449/http://www.thaiasiatique.com/index.php/en",
+    "wikidata": "Q13026076",
+    "wikimedia_commons": "Category:Asiatique",
+    "wikipedia": "th:เอเชียทีค เดอะ ริเวอร์ฟร้อนท์",
+    "wikipedia:en": "Asiatique"
+  }
+},
+{
+  "type": "way",
+  "id": 196113865,
+  "center": {
+    "lat": 13.7421020,
+    "lon": 100.5438050
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ลุมพินี",
+    "building": "yes",
+    "name": "The Portico Langsuan",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 197310919,
+  "center": {
+    "lat": 13.8336116,
+    "lon": 100.6119977
+  },
+  "tags": {
+    "name": "Nawamin Festival Walk",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 198458856,
+  "center": {
+    "lat": 13.7611957,
+    "lon": 100.4975650
+  },
+  "tags": {
+    "addr:district": "พระนคร",
+    "addr:housenumber": "172-182",
+    "addr:postcode": "10200",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ตลาดยอด",
+    "building": "retail",
+    "name": "ห้างสรรพสินค้าตั้งฮั่วเส็ง",
+    "name:en": "Tang Hua Seng",
+    "name:th": "ห้างสรรพสินค้าตั้งฮั่วเส็ง",
+    "official_name:en": "Tang Hua Seng Company Limited",
+    "official_name:th": "บริษัท สรรพสินค้าตั้งฮั่วเส็ง จำกัด",
+    "opening_hours": "Mo-Su 08:00-20:30; PH open",
+    "shop": "mall",
+    "short_name:th": "ตั้งฮั่วเส็ง"
+  }
+},
+{
+  "type": "way",
+  "id": 199924029,
+  "center": {
+    "lat": 13.8345709,
+    "lon": 100.6106995
+  },
+  "tags": {
+    "address": "30/20 หมู่4 นวมินทร์ซิตี้อเวนิว จรเข้บัว ลาดพร้าว กรุงเทพฯ",
+    "name": "Nawamin City Avenue",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 200890475,
+  "center": {
+    "lat": 13.7290998,
+    "lon": 100.5333477
+  },
+  "tags": {
+    "addr:district": "บางรัก",
+    "addr:housenumber": "52",
+    "addr:postcode": "10500",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนสีลม",
+    "addr:subdistrict": "สุริยวงศ์",
+    "building": "yes",
+    "name": "ศูนย์การค้าธนิยะ",
+    "name:en": "Thaniya Tower",
+    "name:th": "ศูนย์การค้าธนิยะ",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 203906311,
+  "center": {
+    "lat": 13.7650091,
+    "lon": 100.5394606
+  },
+  "tags": {
+    "building": "yes",
+    "name": "วิคตอรี่ ฮับ",
+    "name:en": "Victory Hub",
+    "name:th": "วิคตอรี่ ฮับ",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 209558878,
+  "center": {
+    "lat": 13.7990594,
+    "lon": 100.5477082
+  },
+  "tags": {
+    "addr:city": "Bangkok",
+    "addr:district": "จตุจักร",
+    "addr:housenumber": "511",
+    "addr:postcode": "10900",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนกำแพงเพชร 2",
+    "addr:subdistrict": "จตุจักร",
+    "building": "yes",
+    "loc_name": "ตึกแดง",
+    "loc_name:th": "ตึกแดง",
+    "name": "บางซื่อ จังชั่น",
+    "name:en": "Bangsue Junction",
+    "name:th": "บางซื่อ จังชั่น",
+    "opening_hours": "Tu-Th 10:00-20:00; Fr-Su 10:00-22:00",
+    "shop": "mall",
+    "source": "https://www.tripadvisor.com/Attraction_Review-g293916-d22831484-Reviews-Bangsue_Junction_Shopping_Center-Bangkok.html"
+  }
+},
+{
+  "type": "way",
+  "id": 229875823,
+  "center": {
+    "lat": 13.7775017,
+    "lon": 100.4759222
+  },
+  "tags": {
+    "addr:city": "แขวงอรุณอมรินทร์",
+    "addr:district": "บางกอกน้อย",
+    "addr:housenumber": "7/222",
+    "addr:postcode": "10700",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนบรมราชชนนี",
+    "addr:subdistrict": "อรุณอมรินทร์",
+    "alt_name:en": "Central Plaza Pinklao;CentralPlaza Pinklao",
+    "building": "yes",
+    "building:levels": "6",
+    "contact:email": "Prom.PIN@centralpattana.co.th",
+    "contact:facebook": "https://www.facebook.com/CentralPinklaoFanpage",
+    "contact:phone": "+66 2 877 5000",
+    "contact:website": "https://www.centralpinklao.com",
+    "name": "เซ็นทรัล ปิ่นเกล้า",
+    "name:en": "Central Pinklao",
+    "name:th": "เซ็นทรัล ปิ่นเกล้า",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 229970775,
+  "center": {
+    "lat": 13.7505107,
+    "lon": 100.5422258
+  },
+  "tags": {
+    "addr:district": "ราชเทวี",
+    "addr:housenumber": "555",
+    "addr:postcode": "10400",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนราชปรารภ",
+    "addr:subdistrict": "มักกะสัน",
+    "building": "yes",
+    "building:levels": "10",
+    "image": "https://images.mapillary.com/ALR_Zp4PeOvi7RHrGnO8Wg/thumb-2048.jpg",
+    "mapillary": "531425684897714",
+    "name": "The Palladium World Shopping",
+    "name:en": "The Palladium World Shopping",
+    "name:th": "เดอะพาลาเดียม เวิลด์ ช้อปปิ้ง",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "phone": "+66 2 309 9000",
+    "shop": "mall",
+    "source": "https://berkeleypratunam.com/the-palladium-world-shopping-mall/",
+    "website": "https://meechaitravel.com"
+  }
+},
+{
+  "type": "way",
+  "id": 230860264,
+  "center": {
+    "lat": 13.7511800,
+    "lon": 100.5396269
+  },
+  "tags": {
+    "addr:district": "ราชเทวี",
+    "addr:postcode": "10400",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนเพชรบุรี",
+    "addr:subdistrict": "ถนนเพชรบุรี",
+    "building": "yes",
+    "name": "ซิตี้ คอมเพล็กซ์ ประตูน้ำ",
+    "name:en": "City Complex Pratunam",
+    "name:th": "ซิตี้ คอมเพล็กซ์ ประตูน้ำ",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 230860266,
+  "center": {
+    "lat": 13.7511035,
+    "lon": 100.5391389
+  },
+  "tags": {
+    "addr:district": "ราชเทวี",
+    "addr:postcode": "10400",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนเพชรบุรี",
+    "addr:subdistrict": "ถนนเพชรบุรี",
+    "alt_name": "Krung Thong Plaza",
+    "building": "yes",
+    "name": "กรุงทองพลาซ่า",
+    "name:en": "Krungthong Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 230860267,
+  "center": {
+    "lat": 13.7524892,
+    "lon": 100.5353874
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Metro Fashion Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 230903171,
+  "center": {
+    "lat": 13.7599034,
+    "lon": 100.5379406
+  },
+  "tags": {
+    "alt_name": "King Power Rangnam",
+    "building": "yes",
+    "name": "คิง เพาเวอร์ รางน้ำ",
+    "name:en": "King Power Duty Free Complex",
+    "name:th": "คิง เพาเวอร์ รางน้ำ",
+    "name:zh": "王权免税购物中心",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 231405192,
+  "center": {
+    "lat": 13.7243930,
+    "lon": 100.5155207
+  },
+  "tags": {
+    "addr:district": "บางรัก",
+    "addr:housenumber": "30/1",
+    "addr:postcode": "10500",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ซอยเจริญกรุง 38",
+    "addr:subdistrict": "บางรัก",
+    "building": "yes",
+    "name": "O.P. Place",
+    "name:en": "O.P. Place",
+    "name:th": "โอ.พี.เพลส",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 234856668,
+  "center": {
+    "lat": 13.7606557,
+    "lon": 100.4983922
+  },
+  "tags": {
+    "addr:district": "พระนคร",
+    "addr:postcode": "10200",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ตลาดยอด",
+    "building": "yes",
+    "description": "จำหน่ายเสื้อผ้า, เปิดบริการชั้น 1 เพียงชั้นเดียว",
+    "description:en": "Sells clothes, only the ground floor is open for business",
+    "name": "บางลำภูสรรพสินค้า",
+    "name:ko": "방랑푸 시장",
+    "name:th": "บางลำภูสรรพสินค้า",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 241883576,
+  "center": {
+    "lat": 13.7505558,
+    "lon": 100.5385257
+  },
+  "tags": {
+    "image": "https://images.mapillary.com/CyJay8P_14geb80mLJPo-g/thumb-2048.jpg",
+    "layer": "-1",
+    "mapillary": "4042619569137512",
+    "name": "Grand Diamond Plaza",
+    "name:en": "Grand Diamond Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 244115004,
+  "center": {
+    "lat": 13.7440166,
+    "lon": 100.5466890
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ลุมพินี",
+    "building": "yes",
+    "building:levels": "8",
+    "name": "Central Embassy",
+    "name:en": "Central Embassy",
+    "name:th": "เซ็นทรัล เอ็มบาสซี",
+    "operator": "Central Pattana",
+    "operator:en": "Central Pattana",
+    "operator:th": "เซ็นทรัลพัฒนา",
+    "operator:wikidata": "Q5061633",
+    "shop": "mall",
+    "website": "https://www.centralembassy.com/",
+    "wikidata": "Q13024979",
+    "wikimedia_commons": "Category:Central Embassy",
+    "wikipedia": "en:Central Embassy"
+  }
+},
+{
+  "type": "way",
+  "id": 263469894,
+  "center": {
+    "lat": 13.7439433,
+    "lon": 100.5547352
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:housenumber": "14",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ซอยสุขุมวิท 5",
+    "addr:subdistrict": "คลองเตยเหนือ",
+    "building": "commercial",
+    "building:levels": "12",
+    "name": "MedAsia Healthcare Complex",
+    "name:en": "MedAsia Healthcare Complex",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 267939923,
+  "center": {
+    "lat": 13.7270821,
+    "lon": 100.4947954
+  },
+  "tags": {
+    "addr:city": "คลองสาน",
+    "addr:district": "คลองสาน",
+    "addr:housenumber": "99",
+    "addr:postcode": "10600",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนลาดหญ้า",
+    "addr:subdistrict": "สมเด็จเจ้าพระยา",
+    "building": "yes",
+    "name": "แพลทฟอร์ม วงเวียนใหญ่",
+    "name:en": "Platform Wongwian yai",
+    "name:th": "แพลทฟอร์ม วงเวียนใหญ่",
+    "opening_hours": "10:00-21:00",
+    "operator": "CPN",
+    "phone": "02-4370240",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 279109756,
+  "center": {
+    "lat": 13.7114265,
+    "lon": 100.6356911
+  },
+  "tags": {
+    "addr:postcode": "10250",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "อ่อนนุช",
+    "building": "commercial",
+    "check_date": "2026-07-14",
+    "check_date:opening_hours": "2026-07-14",
+    "name": "Pickadaily Bangkok Mall",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "shop": "mall",
+    "website": "https://pickadailybkk.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 286264760,
+  "center": {
+    "lat": 13.7193602,
+    "lon": 100.5076540
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Sena Fest",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 303230139,
+  "center": {
+    "lat": 13.7513765,
+    "lon": 100.5382520
+  },
+  "tags": {
+    "addr:district": "ราชเทวี",
+    "addr:housenumber": "919",
+    "addr:postcode": "10400",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนเพชรบุรี",
+    "addr:subdistrict": "ถนนเพชรบุรี",
+    "alt_name": "Shibuya Pratunam",
+    "building": "yes",
+    "building:levels": "16",
+    "name": "Shibuya 19",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 303502123,
+  "center": {
+    "lat": 13.7806736,
+    "lon": 100.5445787
+  },
+  "tags": {
+    "building": "yes",
+    "name": "สนั่นสภามาร์เก็ต",
+    "name:en": "Sanunnapa Market",
+    "name:th": "สนั่นสภามาร์เก็ต",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 304092130,
+  "center": {
+    "lat": 13.7786547,
+    "lon": 100.4780861
+  },
+  "tags": {
+    "building": "yes",
+    "name": "เมเจอร์ ซีนีเพล็กซ์ - ปิ่นเกล้า",
+    "name:en": "Major Cineplex Pinklao",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 317216211,
+  "center": {
+    "lat": 13.7206947,
+    "lon": 100.5840240
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "building": "yes",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 318127935,
+  "center": {
+    "lat": 13.7346433,
+    "lon": 100.5820030
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "building": "yes",
+    "name": "Market Place Thonglor",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 318785712,
+  "center": {
+    "lat": 13.7319619,
+    "lon": 100.5695423
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:housenumber": "693-695",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนสุขุมวิท",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "building": "yes",
+    "building:levels": "11",
+    "height": "42",
+    "name": "EmQuartier",
+    "name:en": "EmQuartier",
+    "name:th": "เอ็มควอเทียร์",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "shop": "mall",
+    "smoking": "no",
+    "wikidata": "Q20585985",
+    "wikimedia_commons": "Category:EmQuartier",
+    "wikipedia": "en:EmQuartier"
+  }
+},
+{
+  "type": "way",
+  "id": 319158843,
+  "center": {
+    "lat": 13.7400686,
+    "lon": 100.5246252
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:housenumber": "355",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนเจริญเมือง",
+    "addr:subdistrict": "วังใหม่",
+    "building": "retail",
+    "name": "แอมพาร์ค",
+    "name:en": "I'm Park",
+    "name:th": "แอมพาร์ค",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 319318023,
+  "center": {
+    "lat": 13.7343199,
+    "lon": 100.5796893
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "building": "yes",
+    "name": "Nihonmura",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 319318735,
+  "center": {
+    "lat": 13.7333711,
+    "lon": 100.5814004
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "building": "yes",
+    "name": "Seenspace 13",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 320617483,
+  "center": {
+    "lat": 13.7003128,
+    "lon": 100.5404736
+  },
+  "tags": {
+    "addr:district": "ยานนาวา",
+    "addr:postcode": "10120",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ช่องนนทรี",
+    "building": "yes",
+    "name": "The Up Rama 3",
+    "name:th": "ดิอัพ พระราม 3",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 320897908,
+  "center": {
+    "lat": 13.8204888,
+    "lon": 100.4501800
+  },
+  "tags": {
+    "building": "commercial",
+    "building:levels": "2",
+    "name": "เดอะวอล์ค ราชพฤกษ์",
+    "name:en": "The Walk Shopping Center Ratchaphruek",
+    "name:th": "เดอะวอล์ค ราชพฤกษ์",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 320898597,
+  "center": {
+    "lat": 13.8045688,
+    "lon": 100.4482380
+  },
+  "tags": {
+    "addr:city": "ตำบลมหาสวัสดิ์",
+    "addr:district": "Bang Kruai",
+    "addr:housenumber": "999",
+    "addr:postcode": "11130",
+    "addr:province": "Nonthaburi",
+    "addr:street": "ถนนราชพฤกษ์",
+    "addr:subdistrict": "Maha Sawat",
+    "building": "commercial",
+    "building:levels": "2",
+    "contact:email": "prom.rcp@centralpattana.co.th",
+    "contact:facebook": "https://www.facebook.com/CentralWestville",
+    "contact:phone": "+66 2 572 0999",
+    "contact:website": "https://www.centralwestville.com",
+    "layer": "1",
+    "name": "เซ็นทรัล เวสต์วิลล์",
+    "name:en": "Central Westville",
+    "name:th": "เซ็นทรัล เวสต์วิลล์",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "operator": "Central Pattana",
+    "operator:en": "Central Pattana",
+    "operator:th": "เซ็นทรัลพัฒนา",
+    "operator:wikidata": "Q5061633",
+    "shop": "mall",
+    "source": "https://www.centralwestville.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 321882295,
+  "center": {
+    "lat": 13.7260780,
+    "lon": 100.5803883
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "building": "yes",
+    "name": "Fifty Fifth",
+    "shop": "mall",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 323032139,
+  "center": {
+    "lat": 13.7325614,
+    "lon": 100.5823994
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "building": "yes",
+    "name": "The Third Place",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 324275303,
+  "center": {
+    "lat": 13.7233608,
+    "lon": 100.5841848
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "building": "yes",
+    "check_date": "2026-07-14",
+    "check_date:opening_hours": "2026-07-14",
+    "name": "Park Lane",
+    "opening_hours": "Mo-Su 06:00-02:00",
+    "shop": "mall",
+    "website": "https://parklanebangkok.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 325613818,
+  "center": {
+    "lat": 13.7349649,
+    "lon": 100.5821642
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:housenumber": "335",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "Thong Lor Soi 17",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "alt_name": "theCOMMONS Thonglor",
+    "building": "yes",
+    "building:levels": "3",
+    "name": "The Commons",
+    "name:ko": "더 커먼즈",
+    "shop": "mall",
+    "stroller": "yes",
+    "toilets": "yes",
+    "website": "https://www.thecommonsbkk.com/thonglor",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 325613916,
+  "center": {
+    "lat": 13.7307689,
+    "lon": 100.5856830
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "building": "yes",
+    "name": "Donki Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 329428592,
+  "center": {
+    "lat": 13.7365381,
+    "lon": 100.5762589
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "alt_name": "The Racquet Club",
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Racquet @ 49",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 330244577,
+  "center": {
+    "lat": 13.7425849,
+    "lon": 100.5526503
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองเตยเหนือ",
+    "building": "yes",
+    "name": "นานาสแควร์",
+    "name:ar": "ساحة نانا",
+    "name:en": "Nana Square",
+    "name:ja": "ナナ・スクエア",
+    "name:th": "นานาสแควร์",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 331967736,
+  "center": {
+    "lat": 13.7416240,
+    "lon": 100.5431959
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ลุมพินี",
+    "building": "yes",
+    "building:levels": "7",
+    "name": "Vivre Langsuan",
+    "name:en": "Vivre Langsuan",
+    "name:th": "วีฟร์ หลังสวน",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 332191998,
+  "center": {
+    "lat": 13.7437698,
+    "lon": 100.5619899
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองเตยเหนือ",
+    "building": "yes",
+    "name": "Midtown Asoke",
+    "opening_hours": "Mo-Su 07:00-21:00",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 332648156,
+  "center": {
+    "lat": 13.7278687,
+    "lon": 100.5740855
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "building": "yes",
+    "name": "Rain Hill Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 332655881,
+  "center": {
+    "lat": 13.7376696,
+    "lon": 100.5491787
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ลุมพินี",
+    "building": "yes",
+    "building:levels": "6",
+    "name": "Urbis",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 333223549,
+  "center": {
+    "lat": 13.7473858,
+    "lon": 100.5079641
+  },
+  "tags": {
+    "addr:district": "ป้อมปราบศัตรูพ่าย",
+    "addr:postcode": "10100",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ป้อมปราบ",
+    "building": "yes",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 334038120,
+  "center": {
+    "lat": 13.7293157,
+    "lon": 100.5866217
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "building": "yes",
+    "name": "Ekkamai Shopping Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 340477772,
+  "center": {
+    "lat": 13.7347245,
+    "lon": 100.5719233
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "building": "yes",
+    "name": "The Manor",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 341153128,
+  "center": {
+    "lat": 13.7425937,
+    "lon": 100.5676215
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองเตยเหนือ",
+    "building": "yes",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 341154446,
+  "center": {
+    "lat": 13.7424608,
+    "lon": 100.5673496
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองเตยเหนือ",
+    "building": "yes",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 342182317,
+  "center": {
+    "lat": 13.7303493,
+    "lon": 100.5132623
+  },
+  "tags": {
+    "addr:district": "สัมพันธวงศ์",
+    "addr:housenumber": "23",
+    "addr:postcode": "10100",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ซอยเจริญกรุง 24",
+    "addr:subdistrict": "ตลาดน้อย",
+    "building": "yes",
+    "building:levels": "4",
+    "height": "15",
+    "name": "ริเวอร์ซิตี",
+    "name:en": "River City",
+    "name:th": "ริเวอร์ซิตี",
+    "name:zh": "河城购物中心",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "phone": "+66 2 237 0077",
+    "shop": "mall",
+    "website": "https://rivercitybangkok.com",
+    "wikidata": "Q16434075",
+    "wikimedia_commons": "Category:River City Shopping Complex",
+    "wikipedia": "th:ริเวอร์ซิตี"
+  }
+},
+{
+  "type": "way",
+  "id": 342271324,
+  "center": {
+    "lat": 13.7220277,
+    "lon": 100.5203576
+  },
+  "tags": {
+    "addr:district": "บางรัก",
+    "addr:district:en": "Bang Rak",
+    "addr:district:th": "บางรัก",
+    "addr:postcode": "10500",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "สีลม",
+    "building": "retail",
+    "building:levels": "19",
+    "name": "Bangkok Fashion Outlet",
+    "name:en": "Bangkok Fashion Outlet",
+    "name:th": "บางกอก แฟชั่น เอ้าท์เล็ต",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 356193680,
+  "center": {
+    "lat": 13.7466163,
+    "lon": 100.5243705
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "วังใหม่",
+    "building": "house",
+    "name": "สเตเดียมวัน",
+    "name:en": "Stadium One",
+    "name:th": "สเตเดียมวัน",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 364438978,
+  "center": {
+    "lat": 13.7548924,
+    "lon": 100.4886985
+  },
+  "tags": {
+    "addr:district": "พระนคร",
+    "addr:postcode": "10200",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "พระบรมมหาราชวัง",
+    "building": "yes",
+    "name": "ท่ามหาราช",
+    "name:en": "Tha Maharaj",
+    "name:th": "ท่ามหาราช",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 365999406,
+  "center": {
+    "lat": 13.7449598,
+    "lon": 100.5337607
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ปทุมวัน",
+    "building": "yes",
+    "description": "สยามสแควร์วัน “Urban Shopping Center” ที่เป็นพื้นที่ทางธุรกิจและวัฒนธรรมร่วมสมัยบนทำเลทองที่ดีที่สุดในแหล่งช้อปปิ้งใจกลางสยามสแควร์ บนพื้นที่ 8 ไร่ เป็นศูนย์รวมและจุดนัดพบที่ได้ออกแบบให้ตอบสนองความต้องการไว้อย่างครบถ้วน ทั้งนวัตกรรม ศิลปะ แฟชั่น อาหาร และ",
+    "name": "สยามสแควร์วัน",
+    "name:en": "Siam Square One",
+    "name:ko": "쌰암스퀘어",
+    "name:th": "สยามสแควร์วัน",
+    "name:zh": "暹罗广场一号",
+    "operator": "สํานักงานจัดการทรัพย์สินจุฬาลงกรณ์มหาวิทยาลัย",
+    "shop": "mall",
+    "website": "https://pmcu.co.th/?page_id=9435"
+  }
+},
+{
+  "type": "way",
+  "id": 370558293,
+  "center": {
+    "lat": 13.8286548,
+    "lon": 100.6270339
+  },
+  "tags": {
+    "branch": "เกษตร-นวมินทร์",
+    "building": "yes",
+    "name": "เดอะวอล์ค",
+    "name:en": "The Walk",
+    "name:th": "เดอะวอล์ค",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 376797216,
+  "center": {
+    "lat": 13.7239708,
+    "lon": 100.5285924
+  },
+  "tags": {
+    "addr:district": "บางรัก",
+    "addr:district:en": "Bang Rak",
+    "addr:district:th": "บางรัก",
+    "addr:housenumber": "96",
+    "addr:postcode": "10500",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนนราธิวาสราชนครินทร์",
+    "addr:subdistrict": "สีลม",
+    "building": "yes",
+    "building:levels": "7",
+    "name": "MahaNakhon CUBE",
+    "name:en": "MahaNakhon CUBE",
+    "name:th": "มหานคร คิวบ์",
+    "shop": "mall",
+    "website": "https://kingpowermahanakhon.co.th/cube/"
+  }
+},
+{
+  "type": "way",
+  "id": 386222340,
+  "center": {
+    "lat": 13.7217134,
+    "lon": 100.5681723
+  },
+  "tags": {
+    "addr:district": "คลองเตย",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองตัน",
+    "building": "yes",
+    "name": "Warehouse 26",
+    "name:en": "Warehouse 26",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 389266254,
+  "center": {
+    "lat": 13.7327976,
+    "lon": 100.5817603
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "building": "yes",
+    "name": "The Taste Thonglor",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 389907865,
+  "center": {
+    "lat": 13.8014954,
+    "lon": 100.5506909
+  },
+  "tags": {
+    "building": "yes",
+    "name": "มิกซ์ จตุจักร",
+    "name:en": "Mixture Chatuchak",
+    "name:ko": "믹스 짜뚜짝",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 390602112,
+  "center": {
+    "lat": 13.7556321,
+    "lon": 100.6128299
+  },
+  "tags": {
+    "addr:district": "บางกะปิ",
+    "addr:postcode": "10240",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "หัวหมาก",
+    "building": "yes",
+    "building:levels": "5",
+    "name": "หัวหมากทาวน์เซ็นเตอร์",
+    "name:en": "Huamark Town Center",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 390603929,
+  "center": {
+    "lat": 13.7573439,
+    "lon": 100.6142764
+  },
+  "tags": {
+    "addr:district": "บางกะปิ",
+    "addr:postcode": "10240",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "หัวหมาก",
+    "building": "yes",
+    "name": "Major Hollywood Ramkhamhaeng",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 390611241,
+  "center": {
+    "lat": 13.7430895,
+    "lon": 100.6007699
+  },
+  "tags": {
+    "building": "yes",
+    "name": "A-Link Square",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 405853851,
+  "center": {
+    "lat": 13.7321821,
+    "lon": 100.5660575
+  },
+  "tags": {
+    "addr:district": "คลองเตย",
+    "addr:housenumber": "628",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนสุขุมวิท",
+    "addr:subdistrict": "คลองตัน",
+    "air_conditioning": "yes",
+    "building": "yes",
+    "building:levels": "5",
+    "name": "EMSPHERE",
+    "name:en": "EMSPHERE",
+    "name:th": "เอ็มสเฟียร์",
+    "opening_hours": "10.00 - 22.00",
+    "phone": "022691000",
+    "shop": "mall",
+    "start_date": "2023-12-01",
+    "toilets": "yes",
+    "website": "https://emsphere.co.th",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 406447104,
+  "center": {
+    "lat": 13.7524576,
+    "lon": 100.5405372
+  },
+  "tags": {
+    "building": "yes",
+    "name": "ใบหยก แกลลอรี",
+    "name:en": "Baiyoke Gallery",
+    "name:th": "ใบหยก แกลลอรี",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 438794335,
+  "center": {
+    "lat": 13.7128115,
+    "lon": 100.6009388
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:housenumber": "45/19",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ซอยอ่อนนุช 1/1",
+    "addr:subdistrict": "พระโขนงเหนือ",
+    "building": "yes",
+    "building:levels": "4",
+    "name": "Habito",
+    "opening_hours": "Mo-Su 00:00-24:00",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 445167456,
+  "center": {
+    "lat": 13.7379237,
+    "lon": 100.5604208
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:housenumber": "88",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนสุขุมวิท",
+    "addr:subdistrict": "คลองเตยเหนือ",
+    "building": "retail",
+    "building:part": "yes",
+    "contact:fax": "+66 2 108 0800",
+    "contact:phone": "+66 2 108 0888",
+    "height": "50",
+    "name": "Terminal 21",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "shop": "mall",
+    "source": "https://www.terminal21.co.th/asok/contactus/th"
+  }
+},
+{
+  "type": "way",
+  "id": 450148992,
+  "center": {
+    "lat": 13.7025591,
+    "lon": 100.6015078
+  },
+  "tags": {
+    "building": "yes",
+    "name": "The Phyll",
+    "name:en": "The Phyll",
+    "shop": "mall",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 451111259,
+  "center": {
+    "lat": 13.7668997,
+    "lon": 100.4061879
+  },
+  "tags": {
+    "name": "The Paseo Park",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 500230827,
+  "center": {
+    "lat": 13.7198807,
+    "lon": 100.5673259
+  },
+  "tags": {
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "Sukumvit 26 road (Soi Ari),",
+    "landuse": "retail",
+    "name": "A Square",
+    "name:en": "A Square",
+    "opening_hours": "09:00-24:00",
+    "shop": "mall",
+    "website": "https://asquarebangkok.com"
+  }
+},
+{
+  "type": "way",
+  "id": 506906052,
+  "center": {
+    "lat": 13.7145140,
+    "lon": 100.5916789
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "5",
+    "construction": "building",
+    "name": "Summer Hill",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 520943039,
+  "center": {
+    "lat": 13.7256638,
+    "lon": 100.5691028
+  },
+  "tags": {
+    "addr:district": "คลองเตย",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "สุขุมวิท 26",
+    "addr:subdistrict": "คลองตัน",
+    "building": "yes",
+    "building:levels": "3",
+    "name": "The Twenty Six",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 520945960,
+  "center": {
+    "lat": 13.7513015,
+    "lon": 100.5716942
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Bravo BKK",
+    "name:en": "Bravo BKK",
+    "name:th": "บราโว บีเคเค",
+    "old_name": "Show DC",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 539806478,
+  "center": {
+    "lat": 13.7480945,
+    "lon": 100.5420539
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:housenumber": "111",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนราชดำริ",
+    "addr:subdistrict": "ลุมพินี",
+    "building": "commercial",
+    "building:levels": "32",
+    "building:levels:underground": "1",
+    "name": "Platinum Pop",
+    "name:en": "Platinum Pop",
+    "name:th": "แพลทินัม ป๊อป",
+    "old_name": "The Market Bangkok",
+    "opening_hours": "Mo-Su,PH 10:00-22:00",
+    "shop": "mall",
+    "start_date": "2026-06-30",
+    "website": "https://laijie.platinumpopbangkok.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 539808416,
+  "center": {
+    "lat": 13.7463785,
+    "lon": 100.5445909
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ลุมพินี",
+    "building": "retail",
+    "building:levels": "3",
+    "name": "เดอะ​ ​​ไนน์ทีน​ แอท​ ชิดลม",
+    "name:en": "The 19th @ Chidlom",
+    "name:th": "เดอะ​ ​​ไนน์ทีน​ แอท​ ชิดลม",
+    "opening_hours:signed": "no",
+    "shop": "mall",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 546023194,
+  "center": {
+    "lat": 13.7232834,
+    "lon": 100.5209928
+  },
+  "tags": {
+    "email": "info@baan-silom.com",
+    "landuse": "retail",
+    "name": "บ้านสีลม",
+    "name:en": "Baan Silom",
+    "name:th": "บ้านสีลม",
+    "phone": "+66 2 630 1000",
+    "shop": "mall",
+    "website": "https://www.baan-silom.com"
+  }
+},
+{
+  "type": "way",
+  "id": 560437005,
+  "center": {
+    "lat": 13.7427426,
+    "lon": 100.6146640
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Homepro พระราม9",
+    "name:en": "Homepro Rama 9",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 563205916,
+  "center": {
+    "lat": 13.7653288,
+    "lon": 100.4436053
+  },
+  "tags": {
+    "addr:district": "ตลิ่งชัน",
+    "addr:postcode": "10170",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "บางระมาด",
+    "building": "yes",
+    "name": "Food Villa Ratchaphruek",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 565659976,
+  "center": {
+    "lat": 13.7094821,
+    "lon": 100.4515404
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "Metro West Town",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 613461637,
+  "center": {
+    "lat": 13.7164788,
+    "lon": 100.5715594
+  },
+  "tags": {
+    "addr:district": "คลองเตย",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองตัน",
+    "building": "yes",
+    "name": "สวนเพลิน มาร์เก็ต",
+    "name:en": "Suan Plern Market",
+    "name:th": "สวนเพลิน มาร์เก็ต",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 616131774,
+  "center": {
+    "lat": 13.7459392,
+    "lon": 100.4981963
+  },
+  "tags": {
+    "addr:district": "พระนคร",
+    "addr:postcode": "10200",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "วังบูรพาภิรมย์",
+    "building": "retail",
+    "name": "บ้านหม้อพลาซ่า",
+    "name:en": "Banmoh Plaza",
+    "name:th": "บ้านหม้อพลาซ่า",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 680735864,
+  "center": {
+    "lat": 13.7268256,
+    "lon": 100.5103251
+  },
+  "tags": {
+    "addr:district": "คลองสาน",
+    "addr:housenumber": "168;259;289;299",
+    "addr:postcode": "10600",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนเจริญนคร",
+    "addr:subdistrict": "คลองต้นไทร",
+    "alt_name": "ไอคอน สยาม",
+    "alt_name:en": "Icon Siam",
+    "alt_name:ko": "아이콘시암",
+    "alt_name:th": "ไอคอน สยาม",
+    "building": "retail",
+    "building:levels": "8",
+    "check_date": "2022-10-14",
+    "name": "ICONSIAM",
+    "name:en": "ICONSIAM",
+    "name:ko": "아이콘싸얌",
+    "name:th": "ไอคอนสยาม",
+    "nohousenumber": "yes",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "operator": "บริษัท ไอคอนสยาม จำกัด;บริษัท ไอซีเอส จำกัด",
+    "shop": "mall",
+    "toilets": "yes",
+    "website": "https://www.iconsiam.com/",
+    "wheelchair": "yes",
+    "wikidata": "Q20585880",
+    "wikimedia_commons": "Category:Iconsiam",
+    "wikipedia": "th:ไอคอนสยาม"
+  }
+},
+{
+  "type": "way",
+  "id": 683130396,
+  "center": {
+    "lat": 13.8090398,
+    "lon": 100.4480209
+  },
+  "tags": {
+    "layer": "1",
+    "name": "เดอะ คริสตัล เอสบี ราชพฤกษ์",
+    "name:en": "The Crystal SB Ratchapruek",
+    "name:th": "เดอะ คริสตัล เอสบี ราชพฤกษ์",
+    "shop": "mall",
+    "website": "http://www.thecrystal.co.th"
+  }
+},
+{
+  "type": "way",
+  "id": 708163333,
+  "center": {
+    "lat": 13.8238873,
+    "lon": 100.4794455
+  },
+  "tags": {
+    "landuse": "retail",
+    "name": "คอมมูนิตี้มอลล์ สี่แยกบางสีทอง",
+    "name:en": "Bang Si Thong Intersection Community Mall",
+    "name:th": "คอมมูนิตี้มอลล์ สี่แยกบางสีทอง",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 723505090,
+  "center": {
+    "lat": 13.7262586,
+    "lon": 100.5084168
+  },
+  "tags": {
+    "addr:city": "แขวงคลองต้นไทร",
+    "addr:district": "คลองสาน",
+    "addr:housenumber": "112;168",
+    "addr:postcode": "10600",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนเจริญนคร",
+    "addr:subdistrict": "คลองต้นไทร",
+    "air_conditioning": "yes",
+    "building": "retail",
+    "name": "ICS",
+    "name:en": "ICS",
+    "name:th": "ไอซีเอส",
+    "phone": "+6624957164",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 781138575,
+  "center": {
+    "lat": 13.7468007,
+    "lon": 100.5349375
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:housenumber": "991",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนพระรามที่ 1",
+    "addr:subdistrict": "ปทุมวัน",
+    "building": "yes",
+    "name": "Siam Paragon",
+    "name:en": "Siam Paragon",
+    "name:th": "สยามพารากอน",
+    "shop": "mall",
+    "wikidata": "Q972334",
+    "wikipedia": "en:Siam Paragon"
+  }
+},
+{
+  "type": "way",
+  "id": 1037863907,
+  "center": {
+    "lat": 13.7315028,
+    "lon": 100.5784716
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "building": "yes",
+    "import": "grabremote",
+    "name": "9:53 Community Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1040727945,
+  "center": {
+    "lat": 13.7283834,
+    "lon": 100.5810659
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองตันเหนือ",
+    "building": "yes",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1086882861,
+  "center": {
+    "lat": 13.7789398,
+    "lon": 100.5078041
+  },
+  "tags": {
+    "addr:district": "ดุสิต",
+    "addr:housenumber": "157 6",
+    "addr:postcode": "10300",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนราชวิถี",
+    "addr:subdistrict": "วชิรพยาบาล",
+    "branch": "Dusit",
+    "building": "yes",
+    "layer": "1",
+    "name": "Market Place Dusit",
+    "opening_hours": "Mo-Su 11:00-21:00",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1113078832,
+  "center": {
+    "lat": 13.6887161,
+    "lon": 100.5054320
+  },
+  "tags": {
+    "addr:district": "บางคอแหลม",
+    "addr:postcode": "10120",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "บางโคล่",
+    "building": "yes",
+    "name": "เทอร์มินอล 21 พระราม 3",
+    "name:en": "TERMINAL 21 RAMA 3",
+    "name:th": "เทอร์มินอล 21 พระราม 3",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1193692161,
+  "center": {
+    "lat": 13.7370608,
+    "lon": 100.5429171
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ลุมพินี",
+    "building": "retail",
+    "building:levels": "1",
+    "name": "Velaa Sindhorn Village",
+    "roof:shape": "flat",
+    "shop": "mall",
+    "website": "https://velaalangsuan.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1193791842,
+  "center": {
+    "lat": 13.7215084,
+    "lon": 100.5093535
+  },
+  "tags": {
+    "landuse": "retail",
+    "name": "Vue Lifestyle",
+    "operator": "The River",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1211921466,
+  "center": {
+    "lat": 13.7262437,
+    "lon": 100.5224682
+  },
+  "tags": {
+    "addr:district": "บางรัก",
+    "addr:housenumber": "28;26;30;32;34;36",
+    "addr:postcode": "10500",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ซอยประชุม",
+    "addr:subdistrict": "สุริยวงศ์",
+    "building": "yes",
+    "building:levels": "3",
+    "name": "อะกิฮาบารา",
+    "name:en": "Akihabara",
+    "name:th": "อะกิฮาบารา",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1213667349,
+  "center": {
+    "lat": 13.7249036,
+    "lon": 100.5218692
+  },
+  "tags": {
+    "landuse": "retail",
+    "name": "Silom Village Trade Center",
+    "name:en": "Silom Village Trade Center",
+    "name:th": "สีลมวิลเลจ เทรดเซนเตอร์",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1214129114,
+  "center": {
+    "lat": 13.7238275,
+    "lon": 100.5203820
+  },
+  "tags": {
+    "addr:district": "บางรัก",
+    "addr:housenumber": "306",
+    "addr:postcode": "10500",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ซอยสีลม 30",
+    "addr:subdistrict": "สุริยวงศ์",
+    "building": "yes",
+    "building:levels": "11",
+    "name": "เซ็นทรัล สีลม ทาวเวอร์",
+    "name:en": "Central Silom Tower",
+    "name:th": "เซ็นทรัล สีลม ทาวเวอร์",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1216875457,
+  "center": {
+    "lat": 13.6940527,
+    "lon": 100.5420732
+  },
+  "tags": {
+    "addr:district": "ยานนาวา",
+    "addr:postcode": "10120",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ช่องนนทรี",
+    "building": "yes",
+    "name": "@Area",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1222804930,
+  "center": {
+    "lat": 13.7102916,
+    "lon": 100.5426830
+  },
+  "tags": {
+    "addr:district": "ยานนาวา",
+    "addr:postcode": "10120",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ช่องนนทรี",
+    "building": "retail",
+    "name": "มาร์เก็ตเพลส นางลิ้นจี่",
+    "name:en": "Market Place Nanglinchee",
+    "name:th": "มาร์เก็ตเพลส นางลิ้นจี่",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1231334530,
+  "center": {
+    "lat": 13.7259690,
+    "lon": 100.5385700
+  },
+  "tags": {
+    "addr:district": "บางรัก",
+    "addr:district:en": "Bang Rak",
+    "addr:district:th": "บางรัก",
+    "addr:housenumber": "126",
+    "addr:postcode": "10500",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ซอยศาลาแดง 1",
+    "addr:subdistrict": "สีลม",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/thecommonssaladaeng",
+    "description": "theCOMMONS is a gathering ground for quality producers who take pride in what they do and do it with utmost care. Our intention is simple. We want to bring people together and build wholesome, meaningful communities in this beautiful city that we love.",
+    "email": "info@thecommonsbkk.com",
+    "name": "The Commons Saladaeng",
+    "name:en": "The Commons Saladaeng",
+    "name:th": "เดอะคอมมอนส์ ศาลาแดง",
+    "phone": "+66 84 091 5421",
+    "shop": "mall",
+    "website": "https://www.thecommonsbkk.com/saladaeng"
+  }
+},
+{
+  "type": "way",
+  "id": 1232407770,
+  "center": {
+    "lat": 13.7244851,
+    "lon": 100.5161976
+  },
+  "tags": {
+    "addr:district": "บางรัก",
+    "addr:housenumber": "1266",
+    "addr:postcode": "10500",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนเจริญกรุง",
+    "addr:subdistrict": "บางรัก",
+    "building": "commercial",
+    "building:levels": "4",
+    "email": "centraltheoriginalstore@central.co.th",
+    "name": "Central: The Original Store",
+    "name:en": "Central: The Original Store",
+    "name:th": "เซ็นทรัล: ดิ ออริจินัล สโตร์",
+    "phone": "+662 267 0412",
+    "shop": "mall",
+    "website": "https://www.centraltheoriginalstore.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1232561877,
+  "center": {
+    "lat": 13.7320541,
+    "lon": 100.5150785
+  },
+  "tags": {
+    "addr:district": "สัมพันธวงศ์",
+    "addr:postcode": "10100",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ตลาดน้อย",
+    "alt_name": "ชัยพัฒนศิลป์",
+    "alt_name:en": "The Corner House",
+    "building": "yes",
+    "building:levels": "4",
+    "historic": "building",
+    "name": "อาคารชัยพัฒนศิลป์",
+    "name:en": "Chai Phatthanasilp Building",
+    "name:th": "อาคารชัยพัฒนศิลป์",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1234514616,
+  "center": {
+    "lat": 13.7269300,
+    "lon": 100.5417644
+  },
+  "tags": {
+    "addr:district": "บางรัก",
+    "addr:district:en": "Bang Rak",
+    "addr:district:th": "บางรัก",
+    "addr:flats": "1/3-9",
+    "addr:postcode": "10500",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "สีลม",
+    "building": "yes",
+    "name": "WOOF PACK",
+    "name:en": "WOOF PACK",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1235161355,
+  "center": {
+    "lat": 13.7325158,
+    "lon": 100.5145638
+  },
+  "tags": {
+    "addr:district": "สัมพันธวงศ์",
+    "addr:postcode": "10100",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ตลาดน้อย",
+    "building": "commercial",
+    "height": "7",
+    "name": "ห้างพัฒนาการบิลเลียด",
+    "name:en": "Pattanakarn Billiard Mall",
+    "name:th": "ห้างพัฒนาการบิลเลียด",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1237792120,
+  "center": {
+    "lat": 13.7246513,
+    "lon": 100.5293191
+  },
+  "tags": {
+    "addr:district": "บางรัก",
+    "addr:district:en": "Bang Rak",
+    "addr:district:th": "บางรัก",
+    "addr:postcode": "10500",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "สีลม",
+    "building": "commercial",
+    "building:levels": "2",
+    "name": "Silom Connect",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1239588030,
+  "center": {
+    "lat": 13.7025124,
+    "lon": 100.5220969
+  },
+  "tags": {
+    "addr:district": "บางคอแหลม",
+    "addr:housenumber": "88/8",
+    "addr:postcode": "10120",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ซอยจันทน์ 43",
+    "addr:subdistrict": "บางโคล่",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/GreenPlacePlaza/",
+    "name": "Green Place",
+    "name:en": "Green Place",
+    "name:th": "กรีนเพลส",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1264152503,
+  "center": {
+    "lat": 13.7260137,
+    "lon": 100.5472592
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ลุมพินี",
+    "building": "retail",
+    "building:levels": "9",
+    "name": "Parade",
+    "name:en": "Parade",
+    "name:th": "พาเหรด",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1264152505,
+  "center": {
+    "lat": 13.7282401,
+    "lon": 100.5466949
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ลุมพินี",
+    "building": "yes",
+    "name": "Post 1928",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1271219126,
+  "center": {
+    "lat": 13.7248104,
+    "lon": 100.4919565
+  },
+  "tags": {
+    "building": "yes",
+    "name": "อาคารเอ็มเพลส",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 1271219610,
+  "center": {
+    "lat": 13.7252517,
+    "lon": 100.4933794
+  },
+  "tags": {
+    "abandoned": "yes",
+    "building": "yes",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 1274783724,
+  "center": {
+    "lat": 13.7418132,
+    "lon": 100.5543903
+  },
+  "tags": {
+    "addr:district": "วัฒนา",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองเตยเหนือ",
+    "building": "yes",
+    "name": "Grand5 Shopping Mall",
+    "name:en": "Grand 5 Shopping Mall",
+    "name:th": "แกนรด์ ไฟฟ์ ชอปปิง มอลล์",
+    "opening_hours": "Mo-Su 10:00-02:00",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1300952649,
+  "center": {
+    "lat": 13.7362288,
+    "lon": 100.6292730
+  },
+  "tags": {
+    "addr:postcode": "10250",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ซอยพัฒนาการ 42",
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "Anne's Place",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1300952658,
+  "center": {
+    "lat": 13.7367134,
+    "lon": 100.6345164
+  },
+  "tags": {
+    "building": "yes",
+    "name": "London Street",
+    "name:en": "London Street",
+    "name:th": "ลอนดอน สตรีท",
+    "name:zh": "倫敦風情街",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1319840898,
+  "center": {
+    "lat": 13.7511891,
+    "lon": 100.5178577
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "รองเมือง",
+    "building": "yes",
+    "name": "โบ๊เบ๊สเตชั่น",
+    "name:en": "Bobae Station",
+    "name:th": "โบ๊เบ๊สเตชั่น",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1324084977,
+  "center": {
+    "lat": 13.7312253,
+    "lon": 100.5666982
+  },
+  "tags": {
+    "addr:district": "คลองเตย",
+    "addr:housenumber": "628",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนสุขุมวิท",
+    "addr:subdistrict": "คลองตัน",
+    "air_conditioning": "yes",
+    "building": "yes",
+    "name": "EM TOWER at EMSPHERE",
+    "name:en": "EM TOWER at EMSPHERE",
+    "opening_hours": "10.00 - 22.00",
+    "phone": "022691000",
+    "shop": "mall",
+    "start_date": "2023-12-01",
+    "toilets": "yes",
+    "website": "https://emsphere.co.th",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1327268980,
+  "center": {
+    "lat": 13.7715838,
+    "lon": 100.4843706
+  },
+  "tags": {
+    "building": "yes",
+    "name": "พาต้า ปื่นเกล้า",
+    "name:en": "PATA Pinklao",
+    "name:th": "พาต้า ปื่นเกล้า",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "phone": "024243333",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 1346389305,
+  "center": {
+    "lat": 13.7381294,
+    "lon": 100.5578953
+  },
+  "tags": {
+    "addr:district": "คลองเตย",
+    "addr:postcode": "10110",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "คลองเตย",
+    "building": "yes",
+    "name": "Korean Town",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1354933660,
+  "center": {
+    "lat": 13.7271152,
+    "lon": 100.5459490
+  },
+  "tags": {
+    "building": "yes",
+    "name": "The Storeys",
+    "name:en": "The Storeys",
+    "name:th": "เดอะ สตอรี่ส์",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1370803919,
+  "center": {
+    "lat": 13.7810915,
+    "lon": 100.5494329
+  },
+  "tags": {
+    "addr:district": "พญาไท",
+    "addr:housenumber": "4",
+    "addr:postcode": "10400",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ซอยสายลม 1",
+    "addr:subdistrict": "สามเสนใน",
+    "building": "yes",
+    "building:levels": "2",
+    "name": "ธนชาญวิศิษฐ์",
+    "name:th": "ธนชาญวิศิษฐ์",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1382955986,
+  "center": {
+    "lat": 13.7896088,
+    "lon": 100.5154923
+  },
+  "tags": {
+    "addr:district": "ดุุสิต",
+    "addr:housenumber": "1024",
+    "addr:postcode": "10300",
+    "addr:province": "กรุุงเทพมหานคร",
+    "addr:street": "ถนนสามเสน",
+    "addr:subdistrict": "ถนนนครไชยศรี",
+    "building": "yes",
+    "name": "ศูนย์การค้าสุพรีม",
+    "name:en": "Supreme",
+    "name:th": "ศูนย์การค้าสุพรีม",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1382955993,
+  "center": {
+    "lat": 13.7837943,
+    "lon": 100.5112752
+  },
+  "tags": {
+    "building": "yes",
+    "name": "เอดิสัน",
+    "name:th": "เอดิสัน",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1423494591,
+  "center": {
+    "lat": 13.7284262,
+    "lon": 100.5375665
+  },
+  "tags": {
+    "building": "mall",
+    "contact:email": "Call_Center@centralpattana.co.th",
+    "contact:facebook": "https://www.facebook.com/CentralParkBangkok",
+    "contact:phone": "+66 2 407 0111",
+    "contact:website": "https://www.centralparkbangkok.com",
+    "layer": "-1",
+    "name": "Central Park Bangkok",
+    "name:en": "Central Park Bangkok",
+    "name:th": "เซ็นทรัล พาร์ค",
+    "opening_date": "2025-09-04",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "operator": "Central Pattana",
+    "operator:en": "Central Pattana",
+    "operator:th": "เซ็นทรัลพัฒนา",
+    "operator:wikidata": "Q5061633",
+    "shop": "mall",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1427711804,
+  "center": {
+    "lat": 13.7775084,
+    "lon": 100.5431152
+  },
+  "tags": {
+    "addr:district": "พญาไท",
+    "addr:housenumber": "105",
+    "addr:postcode": "10400",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ซอยพหลโยธิน 5",
+    "addr:subdistrict": "สามเสนใน",
+    "building": "commercial",
+    "name": "feast",
+    "phone": "66 82 874 1455",
+    "shop": "mall",
+    "website": "https://feastbkk.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1452541941,
+  "center": {
+    "lat": 13.7767227,
+    "lon": 100.5438415
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "Vanit Village",
+    "name:en": "Vanit Village",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1453806860,
+  "center": {
+    "lat": 13.7416399,
+    "lon": 100.5113351
+  },
+  "tags": {
+    "addr:postcode": "10100",
+    "addr:street": "531 ถ. เจริญกรุง แขวง",
+    "building": "commercial",
+    "name": "แอมไชน่าทาวน์",
+    "name:en": "I’m Chinatown",
+    "name:th": "แอมไชน่าทาวน์",
+    "opening_hours": "Mo-Fr 10:00-21:00; Su,Sa 10:00-22:00",
+    "shop": "mall",
+    "toilets": "yes",
+    "toilets:access": "yes",
+    "toilets:disposal": "flush",
+    "toilets:hands_drying": "yes",
+    "toilets:handwashing": "yes",
+    "toilets:paper_supplied": "yes",
+    "toilets:position": "seated;urinal",
+    "toilets:wheelchair": "limited",
+    "website": "https://iamchinatownbkk.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1490293227,
+  "center": {
+    "lat": 13.7803199,
+    "lon": 100.5351419
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Aree Garden",
+    "name:en": "Aree Garden",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1493003770,
+  "center": {
+    "lat": 13.8291576,
+    "lon": 100.6271372
+  },
+  "tags": {
+    "building": "yes",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1502429692,
+  "center": {
+    "lat": 13.7788508,
+    "lon": 100.5447555
+  },
+  "tags": {
+    "addr:district": "พญาไท",
+    "addr:postcode": "10400",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนพหลโยธิน",
+    "addr:subdistrict": "สามเสนใน",
+    "building": "retail",
+    "building:levels": "6",
+    "internet_access": "wlan",
+    "name": "Café Amazon Experience",
+    "name:en": "Café Amazon Experience",
+    "not:brand:wikidata": "Q43247503",
+    "opening_hours": "Mo-Su 07:00-20:00",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1562804273,
+  "center": {
+    "lat": 13.7514832,
+    "lon": 100.5423027
+  },
+  "tags": {
+    "addr:district": "ราชเทวี",
+    "addr:housenumber": "567",
+    "addr:place": "Ratchaprarop Rd",
+    "addr:postcode": "10400",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนราชปรารภ",
+    "addr:subdistrict": "มักกะสัน",
+    "building": "mall",
+    "layer": "1",
+    "name": "Watergate Pavillion",
+    "name:en": "Watergate Pavillion",
+    "name:th": "วอเตอร์เกท พาวิลเลียน​",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1565777151,
+  "center": {
+    "lat": 13.7529881,
+    "lon": 100.4890551
+  },
+  "tags": {
+    "addr:district": "พระนคร",
+    "addr:housenumber": "166",
+    "addr:postcode": "10200",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนมหาราช",
+    "addr:subdistrict": "พระบรมมหาราชวัง",
+    "building": "yes",
+    "building:levels": "3",
+    "email": "info@thaachang.com",
+    "name": "ท่าช้าง วังหลวง",
+    "name:en": "Thaachang Wangluang",
+    "name:th": "ท่าช้าง วังหลวง",
+    "phone": "+66 81-424-2898",
+    "shop": "mall",
+    "website": "https://www.thaachang.com/"
+  }
+},
+{
+  "type": "relation",
+  "id": 2939822,
+  "center": {
+    "lat": 13.7572639,
+    "lon": 100.5168383
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "ตลาดผลไม้สะพานขาว",
+    "name:en": "Saphan Khao Fruit Market",
+    "shop": "mall",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2939823,
+  "center": {
+    "lat": 13.7561719,
+    "lon": 100.5173822
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "ตลาดมหานาค",
+    "name:en": "Wang Mahanak Market",
+    "shop": "mall",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 10866861,
+  "center": {
+    "lat": 13.7444990,
+    "lon": 100.5444837
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:housenumber": "1027",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:street": "ถนนเพลินจิต",
+    "addr:subdistrict": "ลุมพินี",
+    "building": "yes",
+    "building:levels": "8",
+    "check_date": "2026-06-19",
+    "name": "Central Chidlom",
+    "name:el": "κεντρικό πολυκατάστημα",
+    "name:es": "Grandes Almacenes Centrales",
+    "name:ht": "Santral depatman magazen",
+    "name:ko": "중앙 백화점",
+    "name:lb": "Zentrallager",
+    "name:mn": "төвийн их дэлгүүр",
+    "name:ru": "Центральный Универмаг",
+    "name:th": "เซ็นทรัล ชิดลม",
+    "name:xh": "Kwisebe Eliphakathi",
+    "name:zh": "chitlom中心购物商圈",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "shop": "department_store",
+    "type": "multipolygon",
+    "wikidata": "Q5060540"
+  }
+},
+{
+  "type": "relation",
+  "id": 10915800,
+  "center": {
+    "lat": 13.7533867,
+    "lon": 100.5408981
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Indra Square",
+    "name:fa": "ایندرا بازار",
+    "shop": "mall",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 15688652,
+  "center": {
+    "lat": 13.7463194,
+    "lon": 100.5068662
+  },
+  "tags": {
+    "addr:district": "ป้อมปราบศัตรูพ่าย",
+    "addr:postcode": "10100",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ป้อมปราบ",
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "คลองถม เซ็นเตอร์",
+    "name:en": "Klongthom Center",
+    "name:th": "คลองถม เซ็นเตอร์",
+    "shop": "mall",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 19002023,
+  "center": {
+    "lat": 13.8037078,
+    "lon": 100.6142239
+  },
+  "tags": {
+    "addr:city": "กรุงเทพมหานคร",
+    "addr:housenumber": "69, 69/1-3",
+    "addr:postcode": "10230",
+    "addr:street": "ถนนประดิษฐ์มนูธรรม",
+    "building": "commercial",
+    "contact:email": "prom.pdt@centralpattana.co.th",
+    "contact:facebook": "https://www.facebook.com/CentralEastVilleFanpage",
+    "contact:phone": "+66 2 102 5000",
+    "contact:website": "https://shoppingcenter.centralpattana.co.th/th/branch/central-eastville",
+    "name": "เซ็นทรัล อีสต์วิลล์",
+    "name:en": "Central Eastville",
+    "name:th": "เซ็นทรัล อีสต์วิลล์",
+    "opening_hours": "Mo-Fr 10:30-22:00; Sa-Su 10:00-22:00",
+    "operator": "Central Pattana",
+    "operator:en": "Central Pattana",
+    "operator:th": "เซ็นทรัลพัฒนา",
+    "operator:wikidata": "Q5061633",
+    "shop": "mall",
+    "type": "multipolygon",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 20173918,
+  "center": {
+    "lat": 13.7452264,
+    "lon": 100.5407468
+  },
+  "tags": {
+    "addr:district": "ปทุมวัน",
+    "addr:postcode": "10330",
+    "addr:province": "กรุงเทพมหานคร",
+    "addr:subdistrict": "ลุมพินี",
+    "building": "yes",
+    "building:levels": "6",
+    "layer": "1",
+    "name": "Gaysorn Village",
+    "name:en": "Gaysorn Village",
+    "name:th": "เกษรวิลเลจ",
+    "name:zh": "盖颂广场",
+    "shop": "mall",
+    "type": "multipolygon",
+    "wikidata": "Q1021951",
+    "wikimedia_commons": "Category:Gaysorn Village",
+    "wikipedia": "en:Gaysorn Village"
+  }
+}
+
+  ]
+}

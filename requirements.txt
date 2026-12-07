@@ -1,0 +1,8 @@
+ultralytics
+pandas
+pyarrow
+opencv-python
+matplotlib
+ipykernel
+requests
+beautifulsoup4
