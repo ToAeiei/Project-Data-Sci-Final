@@ -14,7 +14,7 @@ st.set_page_config(page_title="Bangkok billboard planner", layout="wide")
 def read_data():
     sites = pd.read_csv(OUTPUT / "05_model/recommendations.csv")
     features = pd.read_csv(OUTPUT / "03_features/site_features.csv")
-    extra = ["heavy_share", "two_wheeler_share", "n_education", "n_hospital", "n_hotel"]
+    extra = ["location_camera_id", "heavy_share", "two_wheeler_share", "n_education", "n_hospital", "n_hotel"]
     sites = sites.merge(features[["site_id", *extra]], validate="one_to_one").set_index("site_id")
     hours = pd.read_csv(OUTPUT / "03_features/site_hourly_profile.csv")
     presets = pd.read_csv(APP / "data/campaign_shortlist.csv")
@@ -52,12 +52,13 @@ def site_detail(site_id):
     st.caption("An index of 1.0 is the camera’s usual count. Each point averages the available observations.")
     mix, nearby = st.columns(2)
     mix.markdown("**Vehicles in view**")
-    mix.table(pd.DataFrame({"Group": ["Cars", "Heavy vehicles", "Two-wheelers / people"],
+    mix.dataframe(pd.DataFrame({"Group": ["Cars", "Heavy vehicles", "Two-wheelers / people"],
                             "Share": [f"{v:.1%}" for v in [site.car_share, site.heavy_share, site.two_wheeler_share]]}),
               hide_index=True)
     nearby.markdown("**Places within 500 m**")
     nearby.write(f"{site.n_shop:.0f} shops · {site.n_restaurant:.0f} restaurants · {site.n_mall:.0f} malls")
     nearby.write(f"{site.n_office:.0f} offices · {site.n_education:.0f} education · {site.n_hospital:.0f} hospitals · {site.n_hotel:.0f} hotels")
+    nearby.caption(f"Map pin and nearby places use camera {int(site.location_camera_id)}.")
     nearby.write(f"Nearest rail station: {site.nearest_station} ({site.dist_station_m:,.0f} m)")
     st.write(f"**Site type:** {site.site_type}")
     st.caption(f"Camera review: {site.camera_flags}. Default rank: {int(site['rank'])} of {len(sites)}. "
