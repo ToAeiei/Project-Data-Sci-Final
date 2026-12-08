@@ -1,6 +1,45 @@
 # Bangkok Smart Billboard Intelligence | Project guide
 
-> Last updated: **Mon 7 Dec 2026** · Deadline: **Thu 10 Dec 2026** (MyCourseVille)
+> Last updated: **Tue 8 Dec 2026, 22:10** · Deadline: **Thu 10 Dec 2026** (MyCourseVille)
+
+---
+
+## 0. Read this first (status on Tue 8 Dec, night)
+
+**Where we are:** Steps 1–6 are done and verified. The dashboard (Step 7) was redesigned and checked on Tue 8 Dec. What's left is the **slides, the video and the submission** (§12).
+
+### ⚠️ Flags: things you must know
+
+| # | Flag | What to do |
+|---|---|---|
+| 1 | 🔴 **The new dashboard is on `main`** (merged as PR #4 on 8 Dec). | **Teammates: `git pull` on `main`, restart Streamlit, click through every page** and tell the team if anything looks wrong. |
+| 2 | 🔴 **Use the numbers in §0 "Official numbers" in the slides and the video.** | They are what the notebooks and the dashboard show. Don't copy numbers from older chats or drafts. |
+| 3 | 🟠 **Morning/evening peak count = 35 and 35 cameras** (of 95), using **07–09** and **16–18**. | An earlier dashboard version said 39 and 36 (it used 06–10 and 15–19). Fixed on 8 Dec so the dashboard matches `findings.md`. Don't use 39/36. |
+| 4 | 🟠 **Rain does not change traffic.** Use the *matched* comparison: 1.080× (rain) vs 1.098× (dry) usual, two-wheeler share 26% vs 26%. | An early draft claimed "motorbike share drops in rain". That was **wrong** (rainy hours happened at different times/cameras: confounding). Never use that claim. |
+| 5 | 🟠 **Random Forest: R² 0.36 vs baseline 0.34.** | It is *not* a good predictor and we don't say it is. The point: map + weather data can't replace cameras, so measuring traffic with CCTV is necessary. Removed from the main dashboard page (hard to read); explain it in the slides instead. |
+| 6 | 🟠 **Camera review was AI-assisted.** | Still open: **everyone flips through `output/01_counts/review/review_sheet_1..4.jpg`** and agrees with the 5 `poor` cameras (§6, Step 1). |
+| 7 | 🟡 **Say "potential exposure", never "impressions" or "ROI".** | We have no billboard locations, prices or passenger counts. |
+| 8 | 🟡 **After pulling dashboard changes, restart Streamlit** (Ctrl + C, then run again). | Streamlit keeps the old `app/common.py` in memory; a browser refresh is not enough. Symptom: `ImportError: cannot import name ...` or missing styling. |
+| 9 | 🟡 **The street map needs internet** (CARTO tiles). | Record the demo online, or the map shows dots without streets. Everything else runs offline. |
+| 10 | 🟡 **`scikit-learn` is pinned to 1.8.0.** | Other versions split the GroupKFold folds differently and give a slightly different R². |
+
+### Official numbers (all computed from `output/`, checked 8 Dec)
+
+| What | Number | Source file |
+|---|---|---|
+| Images / usable frames | 61,319 images, 99.2% usable | `01_counts/counts_clean.csv` |
+| Cameras → sites | 100 cameras → 85 sites; **81 ranked** (poor-only sites excluded) | `03_features/site_features.csv`, `05_model/recommendations.csv` |
+| External data | 18,688 POIs (OSM), hourly weather (Open-Meteo), 190 rail stations (Wikipedia) | `02_external/` |
+| **#1 site** | **Surasak, 89.4/100**, top 10 in **99.5%** of 1,000 random weightings | `05_model/recommendations.csv`, `model_summary.md` |
+| Robust sites | **8 sites** stay top 10 in ≥ 70% of weightings | `recommendations.csv` (`top10_share`) |
+| Weekday rush hours | **07:00 (1.33× usual)** and **17:00 (1.37×)** | `03_features/hourly_features.csv`, `findings.md` |
+| Weekend | **24% quieter** (76% of weekday), one peak at **12:00 (1.11×)** | same |
+| Peak hour per camera | **35** peak at 07–09, **35** at 16–18 (of 95 eligible cameras) | `03_features/camera_features.csv`, `findings.md` |
+| Traffic vs shops | barely related, Spearman **ρ = 0.15** | `recommendations.csv` |
+| Site types (K-Means, k = 3) | **46** Car commuter roads, **30** Commercial & motorbike streets, **5** Weekday office corridors | `05_model/cluster_profiles.csv` |
+| Rain (matched) | 1,380 rainy camera-hours: **1.080×** vs **1.098×** dry (−1.6%); two-wheeler share 26% vs 26% | `findings.md` |
+| Random Forest (held-out sites) | R² **0.36** vs daily-rhythm baseline **0.34** | `05_model/rf_results.json` |
+| Score weights | traffic 40%, shops & food 30%, offices & schools 20%, rail 10% (reproduce every score exactly) | `05_model/model_summary.md` |
 
 ---
 
@@ -53,8 +92,8 @@ We were given ~61,000 raw images from **100 BMA traffic cameras** (one week, 25�
 | 3. Integration + features | `03_integration_features.ipynb` | ✅ done | done |
 | 4. EDA + findings | `04_eda_insights.ipynb` | ✅ rerun from saved inputs | outputs verified |
 | 5. Modeling + recommendations | `05_modeling.ipynb` | ✅ rerun from saved inputs | outputs verified |
-| 6. Campaign recommendations | `06_recommendations.py` | Five ranked sites for each campaign, with hours | [CSV](app/data/campaign_shortlist.csv) |
-| 7. Streamlit dashboard | `app/app.py` | Conclusions with charts, campaign planner, site explorer, all charts | [Run locally](README.md#run-the-campaign-planner) |
+| 6. Campaign recommendations | `06_recommendations.py` | ✅ done: five ranked sites per campaign, with hours ([CSV](app/data/campaign_shortlist.csv)) | done |
+| 7. Streamlit dashboard | `app/app.py` | ✅ redesigned + checked 8 Dec, merged into `main` (PR #4) (§6, Step 7) | [Run locally](README.md#run-the-campaign-planner) |
 | 8. Slides (PDF) | | ⏳ to do (Tue–Wed) | |
 | 8. 15-min video + YouTube | | ⏳ to do (Wed 9 Dec) | |
 | 8. Drive folder + MCV + Discord | | ⏳ to do (Thu 10 Dec) | |
@@ -105,6 +144,18 @@ Data Sci project/
 ├── 03_integration_features.ipynb
 ├── 04_eda_insights.ipynb
 ├── 05_modeling.ipynb
+├── 06_recommendations.py          builds app/data/campaign_shortlist.csv (top 5 per campaign + hours)
+├── .streamlit/config.toml         dashboard theme (colours, font)
+├── app/                           Streamlit dashboard (Step 7)
+│   ├── app.py                     entry point: title, page menu
+│   ├── conclusions.py             Conclusions page (opens first)
+│   ├── planner.py                 Campaign planner page
+│   ├── explore.py                 Explore a site page
+│   ├── all_charts.py              All charts page (uses insights_charts.py)
+│   ├── insights_charts.py         the nine analysis charts
+│   ├── common.py                  data loading, colours, map, chart style
+│   ├── requirements.txt           dashboard packages (streamlit, plotly, pydeck, scipy…)
+│   └── data/campaign_shortlist.csv
 └── output/
     ├── 01_counts/
     │   ├── counts_clean.csv           1 row per image, vehicle counts + quality flags (main step-1 output)
@@ -242,6 +293,30 @@ Score = 100 × weighted sum.
 
 All randomness: `RANDOM_STATE = 42`.
 
+### Step 6: Campaign shortlist (`06_recommendations.py`)
+Takes the top five sites for each campaign preset from `preset_rankings.csv` and adds the three best weekday and weekend hours → `app/data/campaign_shortlist.csv`. The dashboard's Campaign planner reads this file (checked 8 Dec: all 25 rows match the model's preset rankings).
+
+### Step 7: Streamlit dashboard (`app/`)
+**Run:** `/usr/local/bin/python3 -m pip install -r app/requirements.txt`, then `/usr/local/bin/python3 -m streamlit run app/app.py` from the project folder.
+
+**Pages** (menu under the big "Bangkok Billboard Intelligence" title):
+
+| Page | File | What it shows |
+|---|---|---|
+| **Conclusions** (opens first) | `app/conclusions.py` | **Top 5 sites first** (#1 is the biggest card: score, robustness, best weekday/weekend hours, nearest rail) → six key-number cards → four evidence charts: what makes up the top 10, site types on a street map, weekday vs weekend hourly traffic, busiest hour per camera |
+| **Campaign planner** | `app/planner.py` | Pick a preset (or custom weights) → five sites with hours, on the map; CSV download |
+| **Explore a site** | `app/explore.py` | Any of the 81 sites: score, robustness, hourly rhythm, vehicle mix, places within 500 m, location map. `?site=<id>` links straight to a site |
+| **All charts** | `app/all_charts.py` + `app/insights_charts.py` | The nine analysis charts (teammate's work) and `findings.md` |
+
+Shared code: `app/common.py` (data loading, colours, map, chart style). Theme: `.streamlit/config.toml`. Title and menu styling live in `app/app.py`.
+
+**Design decisions and why**
+* The dashboard shows **conclusions + evidence**; the **story** (question → data → method → findings) goes in the **slides**. An earlier 6-chapter "story" page was dropped for this reason.
+* **Visual hierarchy:** the answer (top 5) comes first; the two most important findings (when, where) are in the accent colour, minor ones muted; ranks 6–10 are faded in the top-10 chart.
+* **Removed on purpose:** the rain chart and the Random Forest chart (hard to read; both results stay as number cards and belong in the slides), the data-scope line, page emoji.
+* **Every number is computed when the page loads** from `output/` and `app/data/`. No screenshots or typed-in results. Fixed method settings (40/30/20/10 weights, 1,000 weightings, 06:00–18:59 for best hours, 500 m radius) were checked against the notebooks.
+* A design mock-up exists on claude.ai (Toa's account). It was **not** applied; the dashboard is the source of truth.
+
 ---
 
 ## 7. Results
@@ -327,24 +402,28 @@ Claude (Anthropic) was used to:
 * do a first-pass visual review of the 100 camera views (**to be confirmed by the team**),
 * draft the README and this guide.
 
-OpenAI Codex revised and executed Steps 3–5 against the saved inputs and verified the generated outputs. It also built and tested the Step 6 shortlist and the Step 7 dashboard. Claude reviewed the dashboard, fixed the hourly chart axis and redesigned the dashboard around the conclusions (Conclusions, Campaign planner, Explore a site, All charts). Keep this section in the slides/report.
+OpenAI Codex revised and executed Steps 3–5 against the saved inputs and verified the generated outputs. It also built and tested the Step 6 shortlist and the Step 7 dashboard. Claude reviewed the dashboard, fixed the hourly chart axis, redesigned the dashboard around the conclusions (Conclusions, Campaign planner, Explore a site, All charts), and on 8 Dec checked that every dashboard number is computed from the output files (it found and fixed the 39/36 vs 35/35 peak-count mismatch). Keep this section in the slides/report.
 
 ---
 
 ## 12. What's left: checklist
 
 **Tue 8 Dec**
+- [x] New dashboard merged into `main` (PR #4)
+- [ ] 🔴 Teammates: `git pull`, restart Streamlit, click through every page
 - [ ] Everyone: flip through `output/01_counts/review/review_sheet_1..4.jpg` and agree with the camera flags
 - [x] Rerun Steps 3–5 from the saved datasets and verify outputs
 - [x] Create campaign shortlists with the three highest-index weekday and weekend hours
 - [x] Streamlit dashboard (`app/`): map, campaign planner (preset / weight sliders → top 5), site detail (hourly profile, vehicle mix, best hours), insights page
-- [x] Dashboard redesigned: opening **Conclusions** page (six conclusions, each with its chart, plus top 5 sites and hours), **Campaign planner**, **Explore a site**, **All charts**. Every number is computed from the output files. Files: `app/app.py`, `app/conclusions.py`, `app/planner.py`, `app/explore.py`, `app/all_charts.py`, `app/common.py`, `.streamlit/config.toml`
-- [ ] Slides carry the story (question → data → method → findings → recommendation); the dashboard is the evidence and the demo
-- [ ] Video demo = Conclusions page, then 2–3 campaigns in the planner, then one site in Explore
+- [x] Dashboard redesigned (8 Dec): **Conclusions** (top 5 first, key numbers, evidence charts), **Campaign planner**, **Explore a site**, **All charts** (§6, Step 7)
+- [x] Final check (8 Dec): every number computed from `output/`; peak counts aligned with `findings.md` (35/35)
+- [ ] Slides carry the story (question → data + 3 sources → method → findings → recommendation); use **§0 Official numbers**; explain the Random Forest result and the rain check there
+- [ ] Video demo (~4 min, **online** for the map, Streamlit restarted first): Conclusions page → 2–3 campaigns in the planner → Surasak in Explore a site
 - [ ] Start slides
 
 **Wed 9 Dec**
 - [ ] Finish slides → export **PDF**
+- [ ] Put the Gen AI disclosure (§11) in the slides
 - [ ] Record the **15-min video**: ~2 min problem · 3 min data + 3 sources · 5 min the 4 components + pipeline diagram · 4 min dashboard demo · 1 min conclusion + limitations
 - [ ] Upload to YouTube as **unlisted**
 
@@ -357,6 +436,10 @@ OpenAI Codex revised and executed Steps 3–5 against the saved inputs and verif
 ---
 
 ## 13. FAQ for teammates
+**The dashboard shows an error or old styling after I pulled.** Stop Streamlit (Ctrl + C) and start it again; Streamlit keeps old copies of imported files in memory.
+
+**Which numbers go in the slides?** The ones in §0 "Official numbers". If a number in a draft differs, the files in `output/` win.
+
 **Why aren't the images in GitHub?** 2 GB / 61k files: too big for git, not our data, and only step 1 needs them. Download from the course Drive.
 
 **Can I re-count vehicles with different thresholds?** Yes, without YOLO: use `output/01_counts/detections_raw.parquet` and the `count_image()` function in notebook 1 (thresholds in `THRESH`).
