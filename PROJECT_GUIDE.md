@@ -211,7 +211,7 @@ The most important idea of the project, **level vs shape**:
 Other decisions:
 * Images aggregated to **camera × date × hour** (≈6 images/hour); hours with < 3 valid images excluded before computing camera medians. The camera inventory records each exclusion count. Of 10,659 observed hours, 450 failed coverage and a further 510 came from poor views.
 * Camera **1589 has no English name** in the course file (Thai แยกแม้นศรี) → named "Maen Si Intersection" and given its own site. Final: **100 cameras → 85 sites**. A check makes sure no camera is ever silently dropped.
-* Site features: level, shape and mix use eligible observations. Poor-only sites retain metadata and have no traffic estimates. Weather joins use camera and local datetime. Missing precipitation has unknown rain status and drops out of rain comparisons.
+* Site features: level, shape and mix use eligible observations. The map pin, POIs and rail details use one recorded camera position per site. The camera with the most eligible hours supplies the location, with ties resolved by lowest camera ID (`location_camera_id`). Poor-only sites retain metadata and have no traffic estimates. Weather joins use camera and local datetime. Missing precipitation has unknown rain status and drops out of rain comparisons.
 * Step 3 uses deterministic aggregations.
 
 ### Step 4: EDA (`04_eda_insights.ipynb`)
