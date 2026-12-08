@@ -21,7 +21,8 @@ we_drop = 1 - hourly[hourly.is_weekend].traffic_index.mean() / hourly[~hourly.is
 
 ok = cams[cams.view_quality.ne("poor") & cams.peak_hour.notna()]
 peaks = ok.peak_hour.astype(int)
-am_n, pm_n = int(peaks.between(6, 10).sum()), int(peaks.between(15, 19).sum())
+# same windows as notebook 04 (findings.md): morning rush 07-09, evening rush 16-18
+am_n, pm_n = int(peaks.between(7, 9).sum()), int(peaks.between(16, 18).sum())
 
 rho = spearmanr(sites.n_shop + sites.n_restaurant, sites.traffic_level).statistic
 robust = sites[sites.top10_share >= .7]
@@ -126,7 +127,7 @@ NUMS = [
      f"Weekends: {we_drop:.0%} quieter, one peak at {we_h:02d}:00."),
     ("key", "Where", f"{len(robust)} sites", "Stay top 10 whatever the weights",
      f"Top 10 in at least 70% of 1,000 random weightings."),
-    ("", "Per site", f"{am_n} vs {pm_n}", "Morning vs evening-peak cameras",
+    ("", "Per site", f"{am_n} vs {pm_n}", "Cameras peaking 07–09 vs 16–18",
      "No single citywide slot: book hours per billboard."),
     ("", "Who", f"{len(clusters)} site types", "Match the campaign to the place",
      f"Traffic and shops barely overlap (ρ = {rho:.2f})."),
@@ -202,14 +203,14 @@ with c1:
 with c2:
     panel(4, "Roads peak at different hours")
     counts = peaks.value_counts().reindex(range(6, 21), fill_value=0)
-    colors = [WEEKDAY if x <= 10 else WEEKEND if 15 <= x <= 19 else GREY for x in counts.index]
+    colors = [WEEKDAY if 7 <= x <= 9 else WEEKEND if 16 <= x <= 18 else GREY for x in counts.index]
     fig = go.Figure(go.Bar(x=counts.index, y=counts.values, marker_color=colors,
                            hovertemplate="%{y} cameras peak at %{x}:00<extra></extra>"))
     fig.update_layout(**PLOT, height=330, bargap=.25, yaxis_title="Cameras",
                       xaxis=dict(title="Busiest hour", tickvals=list(range(6, 21, 2)),
                                  ticktext=[f"{x:02d}" for x in range(6, 21, 2)]))
     st.plotly_chart(fig, width="stretch", config=CFG)
-    st.caption(f"Blue = morning peak ({am_n} cameras) · orange = afternoon/evening peak ({pm_n}).")
+    st.caption(f"Blue = peak at 07–09 ({am_n} of {len(peaks)} cameras) · orange = peak at 16–18 ({pm_n}). Grey = other hours.")
 
 st.caption("Use **Campaign planner** for a shortlist by campaign type, or **Explore a site** for any single site.")
 
