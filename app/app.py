@@ -1,153 +1,34 @@
-"""Bangkok billboard campaign planner. Run with streamlit run app/app.py."""
-from pathlib import Path
+"""Bangkok Billboard Intelligence dashboard. Run from the repository root:
 
-import altair as alt
-import pandas as pd
+    python -m streamlit run app/app.py
+"""
 import streamlit as st
 
-from insights_charts import INSIGHT_CHARTS
+from common import style
 
-APP = Path(__file__).resolve().parent
-OUTPUT = APP.parent / "output"
-st.set_page_config(page_title="Bangkok billboard planner", layout="wide")
+st.set_page_config(page_title="Bangkok Billboard Intelligence", page_icon="📍", layout="wide")
+style()
 
+PAGES = [
+    st.Page("conclusions.py", title="Conclusions", default=True),
+    st.Page("planner.py", title="Campaign planner"),
+    st.Page("explore.py", title="Explore a site"),
+    st.Page("all_charts.py", title="All charts"),
+]
+current = st.navigation(PAGES, position="hidden")
 
-@st.cache_data
-def read_data():
-    sites = pd.read_csv(OUTPUT / "05_model/recommendations.csv")
-    features = pd.read_csv(OUTPUT / "03_features/site_features.csv")
-    extra = ["location_camera_id", "heavy_share", "two_wheeler_share", "n_education", "n_hospital", "n_hotel"]
-    sites = sites.merge(features[["site_id", *extra]], validate="one_to_one").set_index("site_id")
-    hours = pd.read_csv(OUTPUT / "03_features/site_hourly_profile.csv")
-    presets = pd.read_csv(APP / "data/campaign_shortlist.csv")
-    stations = pd.read_csv(OUTPUT / "02_external/stations.csv")
-    return sites, hours, presets, stations
+# Big app title, then the page menu under it. Styled here, not in common.py, so a browser refresh applies it.
+st.markdown("""<style>
+  header[data-testid="stHeader"] {display: none !important;}
+  .block-container {padding-top: 1.6rem !important;}
+  [data-testid="stHeading"] h1 {font-size: 1.9rem !important; padding-top: .3rem;}
+  .st-key-menu a[data-testid="stPageLink-NavLink"] {padding: .25rem .75rem; border-radius: .5rem;}
+  .st-key-menu a[data-testid="stPageLink-NavLink"]:hover {background: rgba(151,166,195,.15);}
+</style>
+<h1 style="font-size: 3.1rem; font-weight: 800; line-height: 1.1; margin: 0 0 .5rem; padding: 0;
+  letter-spacing: -0.01em">Bangkok Billboard Intelligence</h1>""", unsafe_allow_html=True)
+with st.container(horizontal=True, gap="small", key="menu"):
+    for p in PAGES:
+        st.page_link(p, label=p.title)
 
-
-sites, hours, presets, stations = read_data()
-st.title("Bangkok billboard planner")
-st.caption(f"25–31 August 2026 · {len(sites)} eligible sites · Bangkok local time")
-
-view = st.radio("View", ["Map", "Campaign planner", "Site detail", "Insights"],
-                horizontal=True, label_visibility="collapsed")
-
-
-def site_detail(site_id):
-    site = sites.loc[site_id]
-    st.subheader(site.site_name)
-    score, weekday, weekend = st.columns([1, 2, 2])
-    score.metric("Default score / 100", f"{site.score:.1f}")
-    weekday.markdown("**Best weekday hours**")
-    weekday.write(site.best_hours_weekday)
-    weekend.markdown("**Best weekend hours**")
-    weekend.write(site.best_hours_weekend)
-    st.caption("Hours are ordered by observed traffic index within the 06:00–18:59 window.")
-    profile = hours.loc[hours.site_id.eq(site_id)]
-    line = alt.Chart(profile).mark_line(point=True).encode(
-        x=alt.X("hour:Q", title="Hour in Bangkok", axis=alt.Axis(format="02d", tickMinStep=1)),
-        y=alt.Y("traffic_index:Q", title="Mean traffic index", scale=alt.Scale(zero=True)),
-        color=alt.Color("day_type:N", title="Day type", scale=alt.Scale(
-            domain=["weekday", "weekend"], range=["#087f80", "#b65725"])),
-        tooltip=["day_type", "hour", alt.Tooltip("traffic_index", format=".2f"), "n_obs"],
-    )
-    st.altair_chart(line.properties(height=260), width="stretch")
-    st.caption("An index of 1.0 is the camera’s usual count. Each point averages the available observations.")
-    mix, nearby = st.columns(2)
-    mix.markdown("**Vehicles in view**")
-    mix.dataframe(pd.DataFrame({"Group": ["Cars", "Heavy vehicles", "Two-wheelers / people"],
-                            "Share": [f"{v:.1%}" for v in [site.car_share, site.heavy_share, site.two_wheeler_share]]}),
-              hide_index=True)
-    nearby.markdown("**Places within 500 m**")
-    nearby.write(f"{site.n_shop:.0f} shops · {site.n_restaurant:.0f} restaurants · {site.n_mall:.0f} malls")
-    nearby.write(f"{site.n_office:.0f} offices · {site.n_education:.0f} education · {site.n_hospital:.0f} hospitals · {site.n_hotel:.0f} hotels")
-    nearby.caption(f"Map pin and nearby places use camera {int(site.location_camera_id)}.")
-    nearby.write(f"Nearest rail station: {site.nearest_station} ({site.dist_station_m:,.0f} m)")
-    st.write(f"**Site type:** {site.site_type}")
-    if isinstance(site.get("campaign_fit"), str) and site.campaign_fit:
-        st.caption(f"Suits {site.campaign_fit}.")
-    st.caption(f"Camera review: {site.camera_flags}. Default rank: {int(site['rank'])} of {len(sites)}. "
-               f"Top ten in {site.top10_share:.1%} of the weight trials.")
-    st.link_button("View this location on OpenStreetMap",
-                   f"https://www.openstreetmap.org/?mlat={site.latitude}&mlon={site.longitude}#map=17/{site.latitude}/{site.longitude}")
-
-
-def show_map():
-    st.subheader("Explore Bangkok sites")
-    st.write("Select a circle to see that site’s hours. Darker circles have higher default scores. Larger circles have more vehicles in view.")
-    points = sites.reset_index()
-    lon = [points.longitude.min() - .005, points.longitude.max() + .005]
-    lat = [points.latitude.min() - .005, points.latitude.max() + .005]
-    rails = stations.loc[stations.lon.between(*lon) & stations.lat.between(*lat)]
-    x_scale = alt.Scale(domain=lon, nice=False, zero=False)
-    y_scale = alt.Scale(domain=lat, nice=False, zero=False)
-    background = alt.Chart(rails).mark_point(shape="diamond", size=26, color="#626e7b").encode(
-        x=alt.X("lon:Q", scale=x_scale, title="Longitude (°E)"),
-        y=alt.Y("lat:Q", scale=y_scale, title="Latitude (°N)"),
-        tooltip=["station_en:N", "line:N"])
-    pick = alt.selection_point(name="site_pick", fields=["site_id"], toggle=False, clear=False)
-    dots = alt.Chart(points).mark_circle(stroke="white", strokeWidth=1, opacity=.88).encode(
-        x=alt.X("longitude:Q", scale=x_scale, title="Longitude (°E)"),
-        y=alt.Y("latitude:Q", scale=y_scale, title="Latitude (°N)"),
-        size=alt.Size("traffic_level:Q", title="Vehicles in view", scale=alt.Scale(range=[40, 520])),
-        color=alt.Color("score:Q", title="Score / 100", scale=alt.Scale(scheme="tealblues", domain=[0, 100])),
-        tooltip=["site_name:N", alt.Tooltip("score:Q", format=".1f"),
-                 alt.Tooltip("traffic_level:Q", title="Vehicles in view", format=".1f")],
-    ).add_params(pick)
-    chosen = st.altair_chart((background + dots).properties(height=440), key="site_map",
-                             width="stretch", on_select="rerun", selection_mode="site_pick")
-    st.caption("Diamonds mark rail stations. The map uses the coordinates saved with the project.")
-    selection = chosen.selection.get("site_pick", [])
-    if selection:
-        site_detail(selection[0]["site_id"])
-
-
-def planner():
-    st.subheader("Shortlist campaign sites")
-    st.write("Each campaign weights the same site factors differently. Scores run from 0 to 100.")
-    campaign = st.selectbox("Campaign", [*presets.preset.unique(), "Custom weights"])
-    if campaign == "Custom weights":
-        st.caption("Weights are relative. The planner divides each weight by their total.")
-        defaults = {"traffic": 40, "commercial": 30, "people": 20, "transit": 10, "car": 0}
-        cols = st.columns(len(defaults))
-        weights = {k: col.slider(k.capitalize(), 0, 100, value, key=f"weight_{k}")
-                   for col, (k, value) in zip(cols, defaults.items())}
-        if not sum(weights.values()):
-            st.info("Give at least one factor a weight above zero to see a shortlist.")
-            return
-        scores = sites[list(weights)].mul(pd.Series(weights)).sum(axis=1) * 100 / sum(weights.values())
-        table = sites.assign(score=scores).reset_index().sort_values(
-            ["score", "site_id"], ascending=[False, True]).head(5).copy()
-        table["rank"] = range(1, 6)
-    else:
-        table = presets.loc[presets.preset.eq(campaign)].sort_values("rank")
-    table = table[["rank", "site_name", "score", "best_hours_weekday", "best_hours_weekend"]]
-    table = table.rename(columns={"rank": "Rank", "site_name": "Site", "score": "Score",
-                                  "best_hours_weekday": "Weekday hours", "best_hours_weekend": "Weekend hours"})
-    st.dataframe(table, hide_index=True, column_config={"Score": st.column_config.NumberColumn(format="%.1f")})
-    st.download_button("Download shortlist", table.round({"Score": 1}).to_csv(index=False),
-                       "billboard_shortlist.csv", "text/csv")
-    st.caption("Commercial activity uses nearby shops, restaurants and malls. The people factor uses nearby offices, schools, hospitals and hotels as a proxy for activity.")
-
-
-def insights():
-    st.subheader("Traffic patterns and site types")
-    title = st.selectbox("Chart", list(INSIGHT_CHARTS))
-    INSIGHT_CHARTS[title]()
-    with st.expander("Read the findings from this week"):
-        report = (OUTPUT / "04_eda/findings.md").read_text()
-        st.markdown(report.partition("\n")[2].strip())
-
-
-if view == "Map":
-    show_map()
-elif view == "Campaign planner":
-    planner()
-elif view == "Site detail":
-    names = sites.site_name.sort_values()
-    selected = st.selectbox("Search for a site", names.index.tolist(), format_func=names.get)
-    site_detail(selected)
-else:
-    insights()
-
-st.divider()
-st.caption("The score estimates potential exposure from one week of CCTV observations. Camera angles and missed detections affect counts. Billboard availability, actual impressions, ad costs and returns require separate evidence.")
+current.run()
