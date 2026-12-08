@@ -5,6 +5,8 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
+from insights_charts import INSIGHT_CHARTS
+
 APP = Path(__file__).resolve().parent
 OUTPUT = APP.parent / "output"
 st.set_page_config(page_title="Bangkok billboard planner", layout="wide")
@@ -125,67 +127,12 @@ def planner():
     st.caption("Commercial activity uses nearby shops, restaurants and malls. The people factor uses nearby offices, schools, hospitals and hotels as a proxy for activity.")
 
 
-def hourly_traffic_chart():
-    hourly = pd.read_csv(OUTPUT / "03_features/hourly_features.csv",
-                         usecols=["hour", "is_weekend", "traffic_index"])
-    grouped = hourly.groupby(["hour", "is_weekend"]).traffic_index
-    summary = grouped.agg(mean_index="mean", observations="count")
-    summary["lower"] = grouped.quantile(.25)
-    summary["upper"] = grouped.quantile(.75)
-    summary = summary.reset_index()
-    summary["day_type"] = summary.is_weekend.map({False: "Weekday", True: "Weekend"})
-    summary["clock"] = summary.hour.map(lambda hour: f"{hour:02d}:00")
-
-    st.subheader("Hourly traffic on weekdays and weekends")
-    day = st.radio("Days to show", ["Both", "Weekday", "Weekend"], horizontal=True)
-    if day != "Both":
-        summary = summary.loc[summary.day_type.eq(day)]
-
-    x = alt.X("hour:Q", title="Hour in Bangkok", scale=alt.Scale(domain=[6, 21], nice=False),
-              axis=alt.Axis(values=list(range(6, 22)), format="02d"))
-    color = alt.Color("day_type:N", title=None, scale=alt.Scale(
-        domain=["Weekday", "Weekend"], range=["#22698a", "#bb5824"]),
-        legend=alt.Legend(orient="top"))
-    series = alt.Chart(summary).encode(x=x, color=color)
-    band = series.mark_area(opacity=.13).encode(y=alt.Y("lower:Q", title="Traffic index"), y2="upper:Q")
-    mean = series.mark_line(strokeWidth=2.5).encode(y=alt.Y("mean_index:Q", title="Traffic index"))
-    points = series.mark_circle(size=60).encode(y="mean_index:Q", tooltip=[
-        alt.Tooltip("clock:N", title="Local time"), alt.Tooltip("day_type:N", title="Days"),
-        alt.Tooltip("mean_index:Q", title="Mean index", format=".2f"),
-        alt.Tooltip("lower:Q", title="25th percentile", format=".2f"),
-        alt.Tooltip("upper:Q", title="75th percentile", format=".2f"),
-        alt.Tooltip("observations:Q", title="Camera-hours", format=",d")])
-    night = alt.Chart(pd.DataFrame({"start": [18.5], "end": [21]})).mark_rect(
-        color="#737b80", opacity=.08).encode(x="start:Q", x2="end:Q")
-    reference = alt.Chart(pd.DataFrame({"baseline": [1]})).mark_rule(
-        color="#737b80", strokeDash=[4, 4]).encode(y="baseline:Q")
-    chart = alt.layer(night, band, reference, mean, points).properties(height=340)
-    st.altair_chart(chart, width="stretch")
-    st.caption("Each point averages the eligible camera-hours. The bands cover the middle 50% of observations. "
-               "The dashed line marks each camera’s usual level (1.0). Detection falls after dark in the shaded hours from 19:00.")
-    st.caption("Source: Step 3 camera-hour data · 25–31 August 2026.")
-
-
 def insights():
     st.subheader("Traffic patterns and site types")
-    figures = OUTPUT / "04_eda/figures"
-    charts = {
-        "Day of the week": figures / "02_day_of_week.png",
-        "Peak hours": figures / "03_peak_hours.png",
-        "Rain and traffic": figures / "04_rain.png",
-        "Nearby places and traffic": figures / "05_pois_vs_traffic.png",
-        "Weekend activity": figures / "06_weekend_ratio.png",
-        "Site traffic map": figures / "07_site_traffic_map.png",
-        "Vehicle mix by site": figures / "08_site_vehicle_mix.png",
-        "Site clusters": OUTPUT / "05_model/figures/D_site_types.png",
-    }
-    title = st.selectbox("Chart", ["Hourly traffic", *charts])
-    if title == "Hourly traffic":
-        hourly_traffic_chart()
-    else:
-        st.image(str(charts[title]), width="stretch")
+    title = st.selectbox("Chart", list(INSIGHT_CHARTS))
+    INSIGHT_CHARTS[title]()
     with st.expander("Read the findings from this week"):
-        report = (figures.parent / "findings.md").read_text()
+        report = (OUTPUT / "04_eda/findings.md").read_text()
         st.markdown(report.partition("\n")[2].strip())
 
 
