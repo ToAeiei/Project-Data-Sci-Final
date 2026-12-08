@@ -96,6 +96,23 @@ def style():
 @media (max-width:800px){{.concl-grid{{grid-template-columns:1fr}}}}
 @media (max-width: 800px) {{ .kpis, .flow {{grid-template-columns: repeat(2, 1fr);}} }}
     </style>""", unsafe_allow_html=True)
+    st.markdown("""<style>
+      /* coloured top bar with button-style page links */
+      header[data-testid="stHeader"] {background: linear-gradient(90deg, #13263A, #1F5F73) !important;
+        box-shadow: 0 2px 10px rgba(19,38,58,.25);}
+      header[data-testid="stHeader"] [data-testid="stToolbar"] * {color: #fff !important;}
+      [data-testid="stTopNav"] {gap: 8px;}
+      a[data-testid="stTopNavLink"] {background: rgba(255,255,255,.10) !important; border: 1px solid rgba(255,255,255,.35);
+        border-radius: 8px; padding: .35rem .95rem !important; margin-right: 8px; cursor: pointer;
+        transition: background .15s, transform .15s, box-shadow .15s;}
+      a[data-testid="stTopNavLink"] p {color: #fff !important; font-weight: 600; font-size: .92rem;}
+      a[data-testid="stTopNavLink"]:hover {background: rgba(255,255,255,.24) !important; border-color: #fff;
+        transform: translateY(-1px); box-shadow: 0 3px 8px rgba(0,0,0,.2);}
+      a[data-testid="stTopNavLink"][aria-current="page"] {background: #E4572E !important; border-color: #E4572E;
+        box-shadow: 0 3px 10px rgba(228,87,46,.45);}
+      a[data-testid="stTopNavLink"][aria-current="page"] p {font-weight: 800;}
+      .block-container {padding-top: 3.6rem !important;}
+    </style>""", unsafe_allow_html=True)
 
 
 def chapter(num: int, title: str, lead: str):
