@@ -29,7 +29,8 @@ def hourly_traffic_chart():
     if day != "Both":
         summary = summary.loc[summary.day_type.eq(day)]
 
-    x = alt.X("hour:Q", title="Hour in Bangkok", scale=alt.Scale(domain=[6, 21], nice=False),
+    hour_scale = alt.Scale(domain=[6, 21], nice=False, zero=False)
+    x = alt.X("hour:Q", title="Hour in Bangkok", scale=hour_scale,
               axis=alt.Axis(values=list(range(6, 22)), format="02d"))
     color = alt.Color("day_type:N", title=None, scale=alt.Scale(
         domain=["Weekday", "Weekend"], range=["#22698a", "#bb5824"]),
@@ -44,7 +45,8 @@ def hourly_traffic_chart():
         alt.Tooltip("upper:Q", title="75th percentile", format=".2f"),
         alt.Tooltip("observations:Q", title="Camera-hours", format=",d")])
     night = alt.Chart(pd.DataFrame({"start": [18.5], "end": [21]})).mark_rect(
-        color="#737b80", opacity=.08).encode(x="start:Q", x2="end:Q")
+        color="#737b80", opacity=.08).encode(x=alt.X("start:Q", scale=hour_scale), x2="end:Q")
+    # The shading must share the 06-21 hour scale; without it the axis started at 0.
     reference = alt.Chart(pd.DataFrame({"baseline": [1]})).mark_rule(
         color="#737b80", strokeDash=[4, 4]).encode(y="baseline:Q")
     chart = alt.layer(night, band, reference, mean, points).properties(height=340)

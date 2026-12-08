@@ -234,7 +234,7 @@ Score = 100 × weighted sum.
 
 **C. Campaign presets.** Different weight sets per campaign: Mass awareness, Fashion & beauty, Food & beverage, Business/B2B, Automotive (adds car share).
 
-**D. K-Means site types.** 9 standardised features: morning/midday/evening peak, weekend ratio, car share, two-wheeler share, commercial, offices, station closeness. The highest silhouette over k = 3–6 selects the fit. Names describe the two largest standardised centroid differences from different feature families. See `cluster_selection.csv` and `cluster_profiles.csv`.
+**D. K-Means site types.** 9 standardised features: morning/midday/evening peak, weekend ratio, car share, two-wheeler share, commercial, offices, station closeness. The highest silhouette over k = 3–6 selects the fit. Each group gets a short name from rules on the cluster centres (lowest weekend ratio → *Weekday office corridor*, highest two-wheeler share → *Commercial & motorbike street*, highest car share → *Car commuter road*) plus a campaign fit. The automatic description (the two largest standardised centroid differences) is kept in `profile_description`. Current result: 46 Car commuter roads, 30 Commercial & motorbike streets, 5 Weekday office corridors. See `cluster_selection.csv` and `cluster_profiles.csv`.
 
 **E. Random Forest.** Target: `traffic_index` per camera-hour. Features: only things known *without* a camera (time, weather, POIs, stations); the cluster label is **not** used (leakage). **GroupKFold by site_id (5 folds)** holds co-located cameras together. The baseline uses training-fold hour/day-type means. Weather imputation is fitted on the training fold. `rf_oof_predictions.csv` records each held-out prediction and site fold. Importance is measured on held-out sites.
 
@@ -310,7 +310,7 @@ The [EDA findings](output/04_eda/findings.md) report measured hourly peaks, matc
 ## 10. How to run
 
 ```bash
-pip install -r requirements.txt        # also: scikit-learn, scipy, requests, beautifulsoup4
+pip install -r requirements.txt        # scikit-learn is pinned to 1.8.0: other versions split the Random Forest folds differently
 ```
 * Use **Python 3.13** (`/usr/local/bin/python3` on Toa's Mac). Avoid Homebrew 3.15 and Apple's 3.9.
 * Open the `Data Sci project` folder in VS Code and run notebooks **in order**. Each reads only the previous steps' `output/` files.

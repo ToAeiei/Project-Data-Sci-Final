@@ -63,6 +63,8 @@ def site_detail(site_id):
     nearby.caption(f"Map pin and nearby places use camera {int(site.location_camera_id)}.")
     nearby.write(f"Nearest rail station: {site.nearest_station} ({site.dist_station_m:,.0f} m)")
     st.write(f"**Site type:** {site.site_type}")
+    if isinstance(site.get("campaign_fit"), str) and site.campaign_fit:
+        st.caption(f"Suits {site.campaign_fit}.")
     st.caption(f"Camera review: {site.camera_flags}. Default rank: {int(site['rank'])} of {len(sites)}. "
                f"Top ten in {site.top10_share:.1%} of the weight trials.")
     st.link_button("View this location on OpenStreetMap",
