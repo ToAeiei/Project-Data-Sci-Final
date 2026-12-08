@@ -54,7 +54,7 @@ We were given ~61,000 raw images from **100 BMA traffic cameras** (one week, 25�
 | 4. EDA + findings | `04_eda_insights.ipynb` | ✅ rerun from saved inputs | outputs verified |
 | 5. Modeling + recommendations | `05_modeling.ipynb` | ✅ rerun from saved inputs | outputs verified |
 | 6. Campaign recommendations | `06_recommendations.py` | Five ranked sites for each campaign, with hours | [CSV](app/data/campaign_shortlist.csv) |
-| 7. Streamlit dashboard | `app/app.py` | Guided story, campaign planner, site explorer, all charts | [Run locally](README.md#run-the-campaign-planner) |
+| 7. Streamlit dashboard | `app/app.py` | Conclusions with charts, campaign planner, site explorer, all charts | [Run locally](README.md#run-the-campaign-planner) |
 | 8. Slides (PDF) | | ⏳ to do (Tue–Wed) | |
 | 8. 15-min video + YouTube | | ⏳ to do (Wed 9 Dec) | |
 | 8. Drive folder + MCV + Discord | | ⏳ to do (Thu 10 Dec) | |
@@ -327,7 +327,7 @@ Claude (Anthropic) was used to:
 * do a first-pass visual review of the 100 camera views (**to be confirmed by the team**),
 * draft the README and this guide.
 
-OpenAI Codex revised and executed Steps 3–5 against the saved inputs and verified the generated outputs. It also built and tested the Step 6 shortlist and the Step 7 dashboard. Claude reviewed the dashboard, fixed the hourly chart axis and redesigned the dashboard as a guided story (Story, Explore a site, All charts). Keep this section in the slides/report.
+OpenAI Codex revised and executed Steps 3–5 against the saved inputs and verified the generated outputs. It also built and tested the Step 6 shortlist and the Step 7 dashboard. Claude reviewed the dashboard, fixed the hourly chart axis and redesigned the dashboard around the conclusions (Conclusions, Campaign planner, Explore a site, All charts). Keep this section in the slides/report.
 
 ---
 
@@ -338,8 +338,9 @@ OpenAI Codex revised and executed Steps 3–5 against the saved inputs and verif
 - [x] Rerun Steps 3–5 from the saved datasets and verify outputs
 - [x] Create campaign shortlists with the three highest-index weekday and weekend hours
 - [x] Streamlit dashboard (`app/`): map, campaign planner (preset / weight sliders → top 5), site detail (hourly profile, vehicle mix, best hours), insights page
-- [x] Dashboard redesigned for storytelling: opening **Story** page in 6 chapters (question → rush hours → each road's rhythm → three kinds of place on a street map → top sites + robustness → campaign planner → how we know), **Explore a site**, **All charts**. Every number on the page is computed from the output files. Files: `app/app.py`, `app/story.py`, `app/explore.py`, `app/all_charts.py`, `app/common.py`, `.streamlit/config.toml`
-- [ ] Video demo = scroll the Story page top to bottom, then click 2–3 campaigns in chapter 5 and open one site in Explore
+- [x] Dashboard redesigned: opening **Conclusions** page (six conclusions, each with its chart, plus top 5 sites and hours), **Campaign planner**, **Explore a site**, **All charts**. Every number is computed from the output files. Files: `app/app.py`, `app/conclusions.py`, `app/planner.py`, `app/explore.py`, `app/all_charts.py`, `app/common.py`, `.streamlit/config.toml`
+- [ ] Slides carry the story (question → data → method → findings → recommendation); the dashboard is the evidence and the demo
+- [ ] Video demo = Conclusions page, then 2–3 campaigns in the planner, then one site in Explore
 - [ ] Start slides
 
 **Wed 9 Dec**

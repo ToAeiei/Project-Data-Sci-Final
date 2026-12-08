@@ -2,6 +2,7 @@
 from pathlib import Path
 
 import pandas as pd
+import pydeck as pdk
 import streamlit as st
 
 APP = Path(__file__).resolve().parent
@@ -84,7 +85,16 @@ def style():
       .flow {{display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: .6rem 0;}}
       .flow div {{background: #F4F6F9; border-radius: 12px; padding: .8rem; font-size: .88rem; color: {INK};}}
       .flow b {{display: block; color: {ACCENT}; font-size: .8rem; margin-bottom: .2rem;}}
-      @media (max-width: 800px) {{ .kpis, .flow {{grid-template-columns: repeat(2, 1fr);}} }}
+      .concl-grid{{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:.4rem 0 1.4rem}}
+.concl{{background:#F4F6F9;border-radius:12px;padding:.9rem 1.05rem;border-top:4px solid #E4572E}}
+.concl .tag{{font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#E4572E}}
+.concl h4{{margin:.25rem 0 .35rem;font-size:1.08rem;line-height:1.3}}
+.concl p{{margin:0;font-size:.88rem;color:#3C4757;line-height:1.45}}
+.ptitle{{font-weight:700;font-size:1.02rem;margin:.6rem 0 .2rem}}
+.ptitle span{{display:inline-block;background:#E4572E;color:#fff;border-radius:50%;width:1.45rem;height:1.45rem;
+ text-align:center;line-height:1.45rem;font-size:.8rem;margin-right:.45rem}}
+@media (max-width:800px){{.concl-grid{{grid-template-columns:1fr}}}}
+@media (max-width: 800px) {{ .kpis, .flow {{grid-template-columns: repeat(2, 1fr);}} }}
     </style>""", unsafe_allow_html=True)
 
 
@@ -116,3 +126,32 @@ def footer():
     st.caption("Potential exposure from one week of CCTV (25–31 Aug 2026, 06:00–21:00). Counts are vehicles in "
                "view and depend on each camera's angle; YOLO misses some small motorbikes and sees less after dark. "
                "Billboard availability, real impressions, prices and returns need separate evidence.")
+
+
+PLOT = dict(template="plotly_white", font=dict(family="Inter, Segoe UI, sans-serif", size=13, color=INK),
+            margin=dict(l=10, r=10, t=30, b=10), hoverlabel=dict(bgcolor="white"))
+
+
+def bangkok_map(df, height=470, highlight=None):
+    """Street basemap (CARTO, no key needed) with sites coloured by type and sized by traffic.
+    highlight: optional DataFrame with site_id + rank, drawn as numbered rings."""
+    d = df.copy()
+    d["color"] = d.site_type.map(lambda t: hex_to_rgb(type_color(t)))
+    d["radius"] = 90 + 22 * d.traffic_level.fillna(d.traffic_level.median())
+    d["score_txt"] = d.score.round(1)
+    d["traffic_txt"] = d.traffic_level.round(1)
+    layers = [pdk.Layer("ScatterplotLayer", d, get_position=["longitude", "latitude"], get_fill_color="color",
+                        get_radius="radius", pickable=True, stroked=True, get_line_color=[255, 255, 255],
+                        line_width_min_pixels=1, opacity=0.85)]
+    if highlight is not None:
+        h = d.drop(columns="rank").merge(highlight[["site_id", "rank"]], on="site_id")
+        h["label"] = h["rank"].map(lambda r: f"#{r}")
+        layers += [pdk.Layer("ScatterplotLayer", h, get_position=["longitude", "latitude"], get_radius=330,
+                             filled=False, stroked=True, get_line_color=hex_to_rgb(INK, 255), line_width_min_pixels=3),
+                   pdk.Layer("TextLayer", h, get_position=["longitude", "latitude"], get_text="label", get_size=15,
+                             get_color=[27, 36, 48], get_pixel_offset=[0, -24])]
+    view = pdk.ViewState(latitude=13.755, longitude=100.535, zoom=11.2, pitch=0)
+    tip = {"html": "<b>#{rank} {site_name}</b><br/>{site_type}<br/>Score {score_txt}/100 · "
+                   "{traffic_txt} vehicles in view on average", "style": {"fontSize": "13px"}}
+    st.pydeck_chart(pdk.Deck(layers=layers, initial_view_state=view, tooltip=tip, map_provider="carto",
+                             map_style=pdk.map_styles.CARTO_LIGHT), height=height, width="stretch")

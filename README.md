@@ -18,7 +18,7 @@ The [project guide](PROJECT_GUIDE.md) covers the data, notebooks and dashboard.
 | 4 | `04_eda_insights.ipynb` | 8 charts, including site traffic and vehicle mix, with computed findings | `output/04_eda/findings.md` |
 | 5 | `05_modeling.ipynb` | Potential Score + sensitivity analysis, campaign presets, K-Means site types, Random Forest, best hours | `output/05_model/recommendations.csv` |
 | 6 | `06_recommendations.py` | Combines the top five sites per campaign with weekday and weekend hours | [Campaign shortlist](app/data/campaign_shortlist.csv) |
-| 7 | [Streamlit dashboard](app/app.py) | Guided story (6 chapters), campaign planner, site explorer, all charts | Interactive app |
+| 7 | [Streamlit dashboard](app/app.py) | Conclusions with supporting charts, campaign planner, site explorer, all charts | Interactive app |
 
 ```
 CCTV images ─► [1] YOLO + cleaning ─┐
@@ -71,7 +71,8 @@ python -m streamlit run app/app.py
 
 The shortlist is already committed, so the dashboard can also start directly. It has three pages:
 
-* **The story** (opening page): six chapters that follow the presentation: the question, Bangkok's rush hours, each road's own rhythm, the three kinds of place on a street map, the top sites and their robustness, a campaign planner (preset or custom weights → five sites with hours, downloadable), and how we know / limitations.
+* **Conclusions** (opening page): our six conclusions (where, when, per-site hours, which campaign fits which place, rain, why cameras are needed), each backed by its chart, then the top five sites with hours to book.
+* **Campaign planner**: a preset campaign or custom weights → five sites with their best hours on a street map, downloadable as CSV.
 * **Explore a site**: score, robustness, best hours, hourly rhythm, vehicle mix, places within 500 m and a location map for any ranked site (`?site=<id>` links straight to a site).
 * **All charts**: the nine analysis charts and the written findings.
 
@@ -85,4 +86,4 @@ The street basemap (CARTO, no key) needs an internet connection; everything else
 
 ## Use of generative AI
 
-Claude (Anthropic) was used to help write and debug the notebooks, review the camera views and draft documentation. OpenAI Codex revised and reran Steps 3–5 using the saved inputs, then checked the generated tables, metrics and figures. Codex also built and tested the campaign shortlist and dashboard. Claude reviewed the dashboard, fixed the hourly chart axis and redesigned the dashboard as a guided story (Story, Explore a site, All charts).
+Claude (Anthropic) was used to help write and debug the notebooks, review the camera views and draft documentation. OpenAI Codex revised and reran Steps 3–5 using the saved inputs, then checked the generated tables, metrics and figures. Codex also built and tested the campaign shortlist and dashboard. Claude reviewed the dashboard, fixed the hourly chart axis and redesigned the dashboard around the conclusions (Conclusions, Campaign planner, Explore a site, All charts).
