@@ -8,7 +8,7 @@ Each camera has its own reference level. An index of 1.0 is its usual hourly cou
 4. Of 95 eligible cameras, 35 peak at 07–09 and 35 at 16–18.
 5. Traffic index averaged 1.080 over 1,380 rainy camera-hours and 1.098 during dry hours at the same cameras, times and day types.
 6. Two-wheeler/person share averaged 0.256 over 1,377 rainy camera-hours and 0.256 during dry hours at the same cameras, times and day types.
-7. Across 81 eligible sites, the rank correlation between shops plus restaurants and traffic level is 0.14 (Spearman ρ).
+7. Across 81 eligible sites, the rank correlation between shops plus restaurants and traffic level is 0.15 (Spearman ρ).
 8. Weekend-to-weekday ratios range from 19% at Footbridge Near Soi Narathiwas 20 On Narathiwas Road to 110% at Sao Chingcha Intersection.
 9. The highest mean count in view is 18.7 at Near The Police Box On Thiam Ruam Mit Road. Site car shares range from 30% to 85%.
 

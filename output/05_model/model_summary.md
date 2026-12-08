@@ -8,8 +8,8 @@ Surasak Intersection ranks first at 89.4/100 with the default weights (40% traff
 
 - Surasak Intersection
 - Footbridge Near Soi Rang Nam On Phayathai Road
-- In Front Of Bangkokbank Worachak Branch On Worachak Road
 - Silom-Naradhiwas Intersection
+- In Front Of Bangkokbank Worachak Branch On Worachak Road
 - Footbridge Near Entrance To Soi Convent On South Sathorn Road
 - Pra Tu Num Intersection
 - Footbridge Near Soi Ratchaprarop 3 On Ratchaprarop Road
@@ -17,11 +17,11 @@ Surasak Intersection ranks first at 89.4/100 with the default weights (40% traff
 
 ## How do the sites differ?
 
-K-Means selected 3 groups. Its silhouette score was 0.195 on a scale from −1 to 1. The labels describe how each group differs from the average site.
+K-Means selected 3 groups. Its silhouette score was 0.196 on a scale from −1 to 1. Each group has a short name plus the two features that most separate it from the average site.
 
-- Higher car share / Lower office/education/health POIs (46 sites)
-- Higher two-wheeler/person share / Higher commercial POIs (30 sites)
-- Higher evening index / Lower weekend ratio (5 sites)
+- **Car commuter road** (46 sites): Higher car share / Lower office/education/health POIs. Suits automotive, insurance, property and audio streaming (mostly people in cars).
+- **Commercial & motorbike street** (30 sites): Higher two-wheeler/person share / Higher commercial POIs. Suits fashion, beauty, food & drink and mass-market brands (many shops, more two-wheelers and pedestrians).
+- **Weekday office corridor** (5 sites): Higher evening index / Lower weekend ratio. Suits B2B, finance, careers and other weekday-only campaigns (strong evening peak, quiet at weekends).
 
 ## Can the model estimate traffic at another intersection?
 

@@ -6,5 +6,5 @@ matplotlib
 ipykernel
 requests
 beautifulsoup4
-scikit-learn>=1.2
+scikit-learn==1.8.0  # pinned: GroupKFold splits differ between versions, which changes the Random Forest results
 scipy

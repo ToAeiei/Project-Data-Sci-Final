@@ -16,7 +16,7 @@ We were given ~61,000 raw images from **100 BMA traffic cameras** (one week, 25�
 |---|---|---|
 | 1. Data Engineering | cleaning + preparation (scraping does **not** count here) | Steps 1 and 3 |
 | 2. Data Science | analytical methods for patterns / insights | Steps 4 and 5 |
-| 3. Visualization | Streamlit or a BI dashboard | Step 6 (dashboard), **to do** |
+| 3. Visualization | Streamlit or a BI dashboard | Step 7, [Streamlit dashboard](app/app.py) |
 | 4. Insights | the outcome of the analysis | `findings.md`, `model_summary.md`, recommendations |
 | **Required extra task** | data from **≥3 additional sources** via scraping/APIs | Step 2: OpenStreetMap, Open-Meteo, Wikipedia |
 
@@ -53,10 +53,11 @@ We were given ~61,000 raw images from **100 BMA traffic cameras** (one week, 25�
 | 3. Integration + features | `03_integration_features.ipynb` | ✅ done | done |
 | 4. EDA + findings | `04_eda_insights.ipynb` | ✅ rerun from saved inputs | outputs verified |
 | 5. Modeling + recommendations | `05_modeling.ipynb` | ✅ rerun from saved inputs | outputs verified |
-| 6. Streamlit dashboard | `app/` | ⏳ **to do (Tue 8 Dec)** | |
-| 7. Slides (PDF) | | ⏳ to do (Tue–Wed) | |
+| 6. Campaign recommendations | `06_recommendations.py` | Five ranked sites for each campaign, with hours | [CSV](app/data/campaign_shortlist.csv) |
+| 7. Streamlit dashboard | `app/app.py` | Map, planner, site detail and insights | [Run locally](README.md#run-the-campaign-planner) |
+| 8. Slides (PDF) | | ⏳ to do (Tue–Wed) | |
 | 8. 15-min video + YouTube | | ⏳ to do (Wed 9 Dec) | |
-| 9. Drive folder + MCV + Discord | | ⏳ to do (Thu 10 Dec) | |
+| 8. Drive folder + MCV + Discord | | ⏳ to do (Thu 10 Dec) | |
 
 ---
 
@@ -81,7 +82,7 @@ We were given ~61,000 raw images from **100 BMA traffic cameras** (one week, 25�
       findings.md)               K-Means, Random Forest, best hours
              └────────────┬────────────┘
                           ▼
-                 6. Streamlit dashboard  ──►  insights for the client
+                 6. Campaign shortlist  ──►  7. Streamlit dashboard
 ```
 
 Each step only reads the **output files** of the previous steps, so you can re-run any later step without re-running YOLO.
@@ -210,7 +211,7 @@ The most important idea of the project, **level vs shape**:
 Other decisions:
 * Images aggregated to **camera × date × hour** (≈6 images/hour); hours with < 3 valid images excluded before computing camera medians. The camera inventory records each exclusion count. Of 10,659 observed hours, 450 failed coverage and a further 510 came from poor views.
 * Camera **1589 has no English name** in the course file (Thai แยกแม้นศรี) → named "Maen Si Intersection" and given its own site. Final: **100 cameras → 85 sites**. A check makes sure no camera is ever silently dropped.
-* Site features: level, shape and mix use eligible observations. Poor-only sites retain metadata and have no traffic estimates. Weather joins use camera and local datetime. Missing precipitation has unknown rain status and drops out of rain comparisons.
+* Site features: level, shape and mix use eligible observations. The map pin, POIs and rail details use one recorded camera position per site. The camera with the most eligible hours supplies the location, with ties resolved by lowest camera ID (`location_camera_id`). Poor-only sites retain metadata and have no traffic estimates. Weather joins use camera and local datetime. Missing precipitation has unknown rain status and drops out of rain comparisons.
 * Step 3 uses deterministic aggregations.
 
 ### Step 4: EDA (`04_eda_insights.ipynb`)
@@ -233,7 +234,7 @@ Score = 100 × weighted sum.
 
 **C. Campaign presets.** Different weight sets per campaign: Mass awareness, Fashion & beauty, Food & beverage, Business/B2B, Automotive (adds car share).
 
-**D. K-Means site types.** 9 standardised features: morning/midday/evening peak, weekend ratio, car share, two-wheeler share, commercial, offices, station closeness. The highest silhouette over k = 3–6 selects the fit. Names describe the two largest standardised centroid differences from different feature families. See `cluster_selection.csv` and `cluster_profiles.csv`.
+**D. K-Means site types.** 9 standardised features: morning/midday/evening peak, weekend ratio, car share, two-wheeler share, commercial, offices, station closeness. The highest silhouette over k = 3–6 selects the fit. Each group gets a short name from rules on the cluster centres (lowest weekend ratio → *Weekday office corridor*, highest two-wheeler share → *Commercial & motorbike street*, highest car share → *Car commuter road*) plus a campaign fit. The automatic description (the two largest standardised centroid differences) is kept in `profile_description`. Current result: 46 Car commuter roads, 30 Commercial & motorbike streets, 5 Weekday office corridors. See `cluster_selection.csv` and `cluster_profiles.csv`.
 
 **E. Random Forest.** Target: `traffic_index` per camera-hour. Features: only things known *without* a camera (time, weather, POIs, stations); the cluster label is **not** used (leakage). **GroupKFold by site_id (5 folds)** holds co-located cameras together. The baseline uses training-fold hour/day-type means. Weather imputation is fitted on the training fold. `rf_oof_predictions.csv` records each held-out prediction and site fold. Importance is measured on held-out sites.
 
@@ -309,7 +310,7 @@ The [EDA findings](output/04_eda/findings.md) report measured hourly peaks, matc
 ## 10. How to run
 
 ```bash
-pip install -r requirements.txt        # also: scikit-learn, scipy, requests, beautifulsoup4
+pip install -r requirements.txt        # scikit-learn is pinned to 1.8.0: other versions split the Random Forest folds differently
 ```
 * Use **Python 3.13** (`/usr/local/bin/python3` on Toa's Mac). Avoid Homebrew 3.15 and Apple's 3.9.
 * Open the `Data Sci project` folder in VS Code and run notebooks **in order**. Each reads only the previous steps' `output/` files.
@@ -326,7 +327,7 @@ Claude (Anthropic) was used to:
 * do a first-pass visual review of the 100 camera views (**to be confirmed by the team**),
 * draft the README and this guide.
 
-OpenAI Codex revised and executed Steps 3–5 against the saved inputs and verified the generated outputs. Keep this section in the slides/report.
+OpenAI Codex revised and executed Steps 3–5 against the saved inputs and verified the generated outputs. It also built and tested the Step 6 shortlist and the Step 7 dashboard. Keep this section in the slides/report.
 
 ---
 
@@ -335,7 +336,8 @@ OpenAI Codex revised and executed Steps 3–5 against the saved inputs and verif
 **Tue 8 Dec**
 - [ ] Everyone: flip through `output/01_counts/review/review_sheet_1..4.jpg` and agree with the camera flags
 - [x] Rerun Steps 3–5 from the saved datasets and verify outputs
-- [ ] Streamlit dashboard (`app/`): map, campaign planner (preset / weight sliders → top 5), site detail (hourly profile, vehicle mix, best hours), insights page
+- [x] Create campaign shortlists with the three highest-index weekday and weekend hours
+- [x] Streamlit dashboard (`app/`): map, campaign planner (preset / weight sliders → top 5), site detail (hourly profile, vehicle mix, best hours), insights page
 - [ ] Start slides
 
 **Wed 9 Dec**
