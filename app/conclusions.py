@@ -212,19 +212,6 @@ with c2:
     st.plotly_chart(fig, width="stretch", config=CFG)
     st.caption(f"Blue = morning peak ({am_n} cameras) · orange = afternoon/evening peak ({pm_n}).")
 
-# ---------------------------------------------------------------- row 3: rain
-c1, _ = st.columns([1.2, 1], gap="large")
-with c1:
-    panel(5, "Rain barely changes traffic")
-    fig = go.Figure()
-    for lab, vals, col in [("Dry", [dry_ti, dry_tw], "#9DB4C8"), ("Raining", [rain_ti, rain_tw], "#22698A")]:
-        fig.add_trace(go.Bar(x=["Traffic vs usual", "Two-wheeler share"], y=vals, name=lab, marker_color=col,
-                             text=[f"{v:.3f}" if i == 0 else f"{v:.0%}" for i, v in enumerate(vals)], textposition="outside"))
-    fig.update_layout(**PLOT, height=300, barmode="group", legend=dict(orientation="h", y=1.12, x=0),
-                      yaxis=dict(range=[0, max(dry_ti, rain_ti) * 1.25], showticklabels=False))
-    st.plotly_chart(fig, width="stretch", config=CFG)
-    st.caption(f"{len(rain):,} rainy camera-hours (at least 1 mm/h), each compared with dry hours at the same camera, hour and day type.")
-
 st.caption("Use **Campaign planner** for a shortlist by campaign type, or **Explore a site** for any single site.")
 
 n_poor = int(cams.view_quality.eq("poor").sum())
