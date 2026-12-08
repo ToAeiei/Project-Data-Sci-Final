@@ -93,8 +93,7 @@ def robust_badge(share: float) -> str:
 
 # ---------------------------------------------------------------- header (one line, low weight)
 st.markdown(f"""<div class="pagehead"><h1>Where and when to put a billboard in Bangkok</h1>
-<div class="scope">{D['n_images']:,} CCTV images · 100 cameras · 25–31 Aug 2026<br/>
-YOLO counts + OpenStreetMap, Open-Meteo, Wikipedia · {len(sites)} sites ranked</div></div>""",
+</div>""",
             unsafe_allow_html=True)
 
 # ---------------------------------------------------------------- 1. the answer: top 5
