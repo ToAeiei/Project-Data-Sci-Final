@@ -212,8 +212,8 @@ with c2:
     st.plotly_chart(fig, width="stretch", config=CFG)
     st.caption(f"Blue = morning peak ({am_n} cameras) · orange = afternoon/evening peak ({pm_n}).")
 
-# ---------------------------------------------------------------- row 3: rain + prediction
-c1, c2 = st.columns(2, gap="large")
+# ---------------------------------------------------------------- row 3: rain
+c1, _ = st.columns([1.2, 1], gap="large")
 with c1:
     panel(5, "Rain barely changes traffic")
     fig = go.Figure()
@@ -224,15 +224,6 @@ with c1:
                       yaxis=dict(range=[0, max(dry_ti, rain_ti) * 1.25], showticklabels=False))
     st.plotly_chart(fig, width="stretch", config=CFG)
     st.caption(f"{len(rain):,} rainy camera-hours (at least 1 mm/h), each compared with dry hours at the same camera, hour and day type.")
-with c2:
-    panel(6, "Without cameras, traffic can't be predicted")
-    fig = go.Figure(go.Bar(y=["Daily rhythm only", "Random Forest<br>(map + time + weather)"],
-                           x=[rf.baseline_r2, rf.rf_r2], orientation="h", marker_color=[GREY, "#E4572E"],
-                           text=[f"{rf.baseline_r2:.0%}", f"{rf.rf_r2:.0%}"], textposition="outside"))
-    fig.update_layout(**PLOT, height=300, xaxis=dict(title="Traffic variation explained (R²)",
-                      range=[0, .5], tickformat=".0%"))
-    st.plotly_chart(fig, width="stretch", config=CFG)
-    st.caption("Tested on sites the model never saw (GroupKFold by site).")
 
 st.caption("Use **Campaign planner** for a shortlist by campaign type, or **Explore a site** for any single site.")
 
